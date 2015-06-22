@@ -1,5 +1,7 @@
 Technology is cultural & it's good legalism.
 
+Online Anonymity is the closest thing we have comparably to John Rawls' Veil of Ignorance, a thought experiment. Facts such as race, gender, social or economic background is arbitrary from a moral point of view. Anonymity allows us to gather on voluntary terms for a collection of individual wills to form online cultures based purely on interests. If online privacy is at stake, anonymity is priceless.
+
 > Source code is written in PHP and Javascript. It requires MySQL Database.
 
 > CloudOsys is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website, but also supports other file types. File sharing technology is built-in enabling your users to post comments on, and _share photos, videos and music_ with ease. 
@@ -20,6 +22,6 @@ Technology is cultural & it's good legalism.
 
 * A very, very important message from Apple Inc. [06/20/2016]: https://www.apple.com/privacy/
 
-* "Estimates of the economic value that the Internet of Things will generate range from 300 billion to 19 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
+* "Estimates of the economic value that the Internet of Things will generate range from $300 billion to $19 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
 
 ![](http://freeallsoftwares.com/wp-content/uploads/2012/09/cloudosys.jpg)
