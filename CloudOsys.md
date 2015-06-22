@@ -20,6 +20,6 @@ Technology is cultural & it's good legalism.
 
 * A very, very important message from Apple Inc. [06/20/2016]: https://www.apple.com/privacy/
 
-* "Estimates of the economic value that the Internet of Things will generate range from 00 billion to 9 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
+* "Estimates of the economic value that the Internet of Things will generate range from 300 billion to 19 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
 
 ![](http://freeallsoftwares.com/wp-content/uploads/2012/09/cloudosys.jpg)
