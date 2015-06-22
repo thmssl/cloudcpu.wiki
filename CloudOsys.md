@@ -1,8 +1,10 @@
 Source code is written in PHP and Javascript. It requires MySQL Database.
 
-CloudOsys is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website. File sharing technology is built-in to enabling your users to comment on, and _share photos, videos and music_ with ease. The script simulates a virtual desktop environment rendering through any browser, featuring rich user interface in Javascript so that users may interact with files by drag and drop. This script is for you to provide your own online file sharing "Webware" application to form your own online community.
+CloudOsys is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website, but also supports other file types. File sharing technology is built-in enabling your users to post comments on, and _share photos, videos and music_ with ease. 
 
-It works with other APIs to search files in the Cloud and able attach comments onto files or linking to meta data, or onto other users within a network through the software. "Big Data" is the nature of internet and it really is about building around data with the advantage of arbitrary, Cloud endpoints.
+The script simulates a virtual desktop environment which renders through any modern browser, featuring rich user interface in Javascript so that users may interact with files by drag and drop. This script is for you to provide your own online file sharing "Webware" application to form your own online community.
+
+It works with other APIs to search files in the Cloud and able to attach comments on files linking them to meta data about where those files are on the internet, or onto other users within a network through the software. "Big Data" is the nature of internet and it really is about building around data with the advantage of arbitrary, Cloud endpoints.
 
 This script is for you to provide your own online file sharing web application and to offer SaaS.
 
