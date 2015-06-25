@@ -20,7 +20,7 @@ Online Anonymity is the closest thing we have comparably to John Rawls' Veil of 
 
 * Important information about internet privacy and IoT: http://www.theglobeandmail.com/report-on-business/rob-commentary/how-we-can-maintain-privacy-in-the-era-of-the-internet-of-things/article24700062/
 
-* A very, very important message from Apple Inc. [06/20/2016]: https://www.apple.com/privacy/
+* A very, very important message from Apple Inc. [06/20/2015]: https://www.apple.com/privacy/
 
 * "Estimates of the economic value that the Internet of Things will generate range from $300 billion to $19 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
 
