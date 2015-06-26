@@ -1,3 +1,12 @@
+> I think there is the rumination about IoT mainly with what’s happening with it.
+
+> Some traditional data formats probably won’t change as much. If you consider legal documents or employment applications that are also used for gathering data, those won’t change as much or influence much in adding new value in a certain sense.
+
+> Again, there might be another paradigm shift now that to build something useful it requires reassessing
+ all the data out there to create meaningful tools in order tap in, and to accentuate new value from raw data as insightful things tend to bubble up from doing that. Therefore, rather than having the software that creates data which seems to be the traditional vision of how things progress, mining for the data out there and building tools for it will be a better approach probably. So in this sense software is becoming arbitrary from application standpoint, while “Big Data” is the main source of value, and there are many things available for discovery.
+
+> Before, programmers with vision built software which generated all this data, if I’m not mistaken. Today, data is in abundance and it will take different analytic skills to assess what the data is for and to make sense of its value in order to build software around that. Things have turned around because of IoT... I mean, when 2 or more devices are connected, what is the data for? Obviously the software is for generating data, but think about this in reverse. The relationship between devices are clear, but relationships alone tell us nothing about the variables and I think it's left for users to define their values.
+
 Technology is cultural & it's good legalism.
 
 Online Anonymity is the closest thing we have comparably to John Rawls' Veil of Ignorance, a thought experiment. Facts such as race, gender, social or economical background is arbitrary from a moral point of view. Anonymity allows us to gather on voluntary terms populating a collection of individual wills to form online cultures based purely on interests. If online privacy is at stake, anonymity is priceless.
