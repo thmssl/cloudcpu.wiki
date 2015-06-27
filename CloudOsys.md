@@ -1,3 +1,5 @@
+* https://atom.io/ <3
+
 > I think there is the rumination about IoT mainly with what’s happening with it.
 
 > Some traditional data formats probably won’t change as much. If you consider legal documents or employment applications that are also used for gathering data, those won’t change as much or influence much in adding new value in a certain sense.
