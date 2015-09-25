@@ -25,7 +25,7 @@ Online Anonymity is the closest thing we have comparably to John Rawls' Veil of 
 
 * Homepage: http://www.cloudcpu.net/
 
-* Source Code: https://code.google.com/p/cloudosys/
+* Source Code: https://code.google.com/archive/p/cloudosys/
 
 * What is Cloud Computing? Read more at: http://www.examiner.com/article/cloud-computing-3
 
