@@ -15,7 +15,7 @@ Online Anonymity is the closest thing we have comparably to John Rawls' Veil of 
 
 > Source code is written in PHP and Javascript. It requires MySQL Database.
 
-> CloudOsys is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website, but also supports other file types. File sharing technology is built-in enabling your users to post comments on, and _share photos, videos and music_ with ease. 
+> CloudOsys is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website, but also supports other file types. File sharing technology is built-in enabling your users to post comments on, and _share photos, videos and music_ with ease. This application has a low learning curve and that is good because users will not have to spend much time figuring out anything new. 
 
 > The script simulates a virtual desktop environment which renders through any modern browser, featuring rich user interface in Javascript so that users may interact with files by drag and drop. This script is for you to provide your own online file sharing "Webware" application to form your own online community.
 
