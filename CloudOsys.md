@@ -33,7 +33,7 @@ Online Anonymity is the closest thing we have comparably to John Rawls' Veil of 
 
 * A very, very important message from Apple Inc. [06/20/2015]: https://www.apple.com/privacy/
 
-* "Estimates of the economic value that the Internet of Things will generate range from $300 billion to $19 trillion." Read more at: https://www.ibm.com/cloud/resourcecenter/content/45
+* "Estimates of the economic value that the Internet of Things will generate range from $300 billion to $19 trillion." Read more at: http://data-informed.com/webinar-perfect-storm-data-cloud-internet-things-navigate-challenges-capitalize-opportunity/
 
 * "Big data has even bigger potential" http://hvrd.me/Tvfoi 
 
