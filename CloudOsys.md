@@ -1,5 +1,11 @@
 * https://atom.io/ <3
 
+* A very, very important message from Apple Inc. [02/16/2016]: http://www.apple.com/customer-letter/
+
+* Headlines failed to capture Bill Gates' views, and he clarifies in this video: https://www.youtube.com/watch?v=EbVFRL-qA_E Also, read more at: http://recode.net/2016/02/22/bill-gates-is-backing-the-fbi-in-its-case-against-apple/
+
+* What privacy means according to Apple: http://recode.net/2016/02/21/heres-what-steve-jobs-had-to-say-about-apple-and-privacy-in-2010/
+
 > I think there is the rumination about IoT mainly with what’s happening with it.
 
 > Some traditional data formats probably won’t change as much. If you consider legal documents or employment applications that are also used for gathering data, those won’t change as much or influence much in adding new value in a certain sense.
