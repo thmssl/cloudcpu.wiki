@@ -11,7 +11,7 @@
 * Tim Cook is the man: http://abcnews.go.com/WNT/video/exclusive-apple-ceo-tim-cook-sits-david-muir-37174976
 
 * I wrote the script for this: http://go.juniper.net/us/en/index.html?sectors=Enterprise&program=DataCenter&campaign=Cloud&aoi=Virtualize&stage=Education&assetname=A2&cid=701C0000000rYg7&LNS=AMER#
-![](blob:https://drive.google.com/a7155b63-b3bf-4b7b-9d2e-d542f22652b5)
+![](https://drive.google.com/file/d/0BxT_0498se4GQXc5cjZlTXpYajQ/view?usp=sharing)
 
 > I think there is the rumination about IoT mainly with what’s happening with it.
 
