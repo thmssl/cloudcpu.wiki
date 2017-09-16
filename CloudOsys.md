@@ -1,3 +1,7 @@
+> Relative to the size of human heart throughout it’s development, there must be a corresponding signature for this… Heartbeat signature is governed by natural law (frequency) ever since birth that must always correspond to the time we all share in the universe so that this satisfies a superset of time. Given any group of 100,000 humans sharing the same age for the sake of the physical size of the human heart, there must also be at least two or more people that share the same heartbeat frequency… Greater than 2, less than 100,000. 
+
+> What find interesting is that there must be a limit to time at the universal scale, so that there must be a superset of time which serves as a container and we are using math to calculate time that corresponds to a subset of time derived from it… We live in a subset of time.
+
 > Two people can’t navigate one body, down to the molecular level, it’s how the human brain works... like a CPU
 ...Also, it’s not possible to program culture shorter than the time it takes to live through it. What I mean is it's not possible to program culture in a shorter amount of time than it takes to live through it...
 
