@@ -1,5 +1,5 @@
 > Two people can’t navigate one body, down to the molecular level, it’s how the human brain works... like a CPU
-...Also, it’s not possible to program culture shorter than the time it takes to live through it.
+...Also, it’s not possible to program culture shorter than the time it takes to live through it. What I mean is it's not possible to program culture in a shorter amount of time than it takes to live through it...
 
 > I've been thinking why the human brain probably is not mysterious... It has to do with how language, the most basic kind is mapped out with 1-to-1 correspondences, so for example, when someone senses something like pain or pleasure for any particular region of the human body, it's not mapped out randomly when it's learned. So this correspondence is probably fixed for everyone, the nerve path to the brain region. So one syllable of sound has its place in the brain, the same place for everyone. The reason why I think this is interesting is because when something is learned it's not some random place in the brain, the shortest route on availability. So for every thought, or anything a person can feel, there is a pulse associated with the brain activity. So the same frequency would oscillate that same, particular, brain region fixed for any person, for every person. 
 
