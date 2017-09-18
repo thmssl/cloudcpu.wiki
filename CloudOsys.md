@@ -4,6 +4,8 @@
 
 ...Because moral relativism means anything goes.
 
+I  wrote.
+
 A Question of Ethics
 
 	Whatever the books on Hinduism, Buddhism, and Christianity offers must target an audience seeking to know, and seeking to ease the “soul”(Augustine 17).  So, in order to seek what is healthy, we need a model basing on what we are.  We may have often been presented with textbooks containing homogenized knowledge, chunks that can sometimes be categorized “religion,” which described inside their covers a grandiose elucidation on what is human.  Often, we seek this particular knowledge when we are in dis-ease, to learn the coping methods of other people and their religion, but I would argue that “dis-ease” and “corruption” are linked directly to the individual and are related symptoms stemming from personal issues, thus, “religions” cannot provide solutions.  One way of underpinning this argument would be to view religious figures, such as the Buddha and St. Augustine, as persons with petty issues of their own and understanding that the religious ethics (solutions) that work for them do not work necessarily for us.
