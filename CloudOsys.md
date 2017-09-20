@@ -4,7 +4,7 @@
 
 ...Because moral relativism means anything goes.
 
-I  wrote.
+I  wrote this essay.
 
 A Question of Ethics
 
@@ -19,8 +19,6 @@ A Question of Ethics
 	What is “modernity?”  It is something unnecessarily challenging pre-existing moral values.  Modernity is a foreign particularity not accepted as a part of Dharma: something beyond the working moral system that requires caution.  The problem is that we find modernity as a part of totality of new and fonder values, but if we were to remove mainstream religions (challenged moral values) from this context, it is not such a crisis.  An individual might find pre-existing moral values useless not pertaining that individual.  How are ethics useful in solving any issues in this context when it is dissected into boundaries, and these boundaries are barriers that do not compromise to our needs and grow away from us, leaving our personal issues unsatisfied?  Anyone bold enough to challenge this would be a “nuisance”(Bondurant 165).
 	There is a barrier restricting penetration of particular boundaries that discriminates new values or other ones.  I cannot see how we can possibly adopt new values that do not work for us.  Ethics seems to be structured in layers: there are conservative boundaries shaping from religion, individual, and the “soul’s anguish”(Bondurant 166).  We consider the “dynamism” in this interaction, but we fail to see that suffering is not homogenized and cannot be solved by “religions.”  Thus, a person may get a stronger sense of ethics (solutions) by experiencing the similar life conditions and experience of a group in common, and register how one’s own genuine experience contrasts a society with a common dis-ease.
 	However, “religion” works, if people are persuaded to believe that they are common, facing a common enemy, such as “Evil”(Ford 68).  Such religious notions as “suffering” and “evil” is in favor of its particular religion, and it is beneficial for its ambiguity; we can interpret Evil in many ways in that anything challenging faith is Evil.  Thus, it brings people together to believing that they have a common symptom.  This may work for a larger, tenacious group pacing slower in adapting to what it really needs.  However, we are individuals with personal issues needing solutions of our own.  So, I can now safely state that “religion” is obviously a grand method of constructing a ‘strawman-opponent’ that can be easily struck down. Religion attempts to impress upon people to have a common dis-ease, but leaves personal issues unsatisfied.  How does “religion” provide us with any substantial solutions?  Religion tends to avoid significant problems, but express dis-ease and corruption with immediate structured solutions to foreign dis-eases.
-
-O.o
 
 >  Lately, I've realized that I'm living this... state of nature and assuming societies seamlessly ..
 > “Otherwise what awaits us is a "state of nature" that closely resembles civil war – a situation of ... powers, when the basic assumption is that we all share the same entitlements? ... Society was divided religiously, economically, and by region.” http://www.iep.utm.edu/hobmoral/
