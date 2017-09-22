@@ -1,5 +1,5 @@
 * An individual imposes personal values, new or old, changing the meaning of a symbol
-* Religion as a way of life, not just... 
+* Religion as a way of life, and not just... 
 * Updating, integration and what values to keep
 * Human autonomy
 * Autonomous society
