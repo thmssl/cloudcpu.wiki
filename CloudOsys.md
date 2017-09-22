@@ -1,3 +1,12 @@
+* An individual imposes personal values, new or old, changing the meaning of a symbol
+* Religion as a way of life, not just 
+* Updating, integration and what values to keep
+* Human autonomy
+* Autonomous society
+* Voluntary conception of the self
+* Investment through voluntary means
+* Dignity is inviolable as individuals are not means to an end, but ends themselves
+
 > Posted 9/18/2017
 
 > Pope Benedict XVI - “He was originally a liberal theologian, but adopted conservative views after 1968.[3] His prolific[4] writings defend traditional Catholic doctrine and values. During his papacy, Benedict XVI advocated a return to fundamental Christian values to counter the increased secularisation of many Western countries. He views relativism's denial of objective truth, and the denial of moral truths in particular, as the central problem of the 21st century. He taught the importance of both the Catholic Church and an understanding of God's redemptive love.[5] Pope Benedict also revived a number of traditions, including elevating the Tridentine Mass to a more prominent position.[6] He strengthened the relationship between the Catholic Church and art, promoted the use of Latin,[7] and reintroduced traditional papal garments, for which reason he was called "the pope of aesthetics".[8] He has been described as "the main intellectual force in the Church" since the mid-1980s.[9]” - https://en.wikipedia.org/wiki/Pope_Benedict_XVI
