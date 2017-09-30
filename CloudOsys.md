@@ -1,7 +1,8 @@
 * An individual imposes personal values, new or old, changing the meaning of a symbol
 * Religion as a way of life, and not just... 
 * Updating, integration and what values to keep
-* Human autonomy - the Bible has moral content, but doesn't contain moral law. (on the surface  this may sound like a war against the Bible, but it isn't). Search "personal autonomy" http://www.iep.utm.edu/autonomy/
+* Human autonomy - the Bible has moral content, but doesn't contain moral law. (on the surface  this may sound like a war against the Bible, but it isn't). Search "personal autonomy" http://www.iep.utm.edu/autonomy/ 
+* Note: The occurring events from the perspective of an author is arbitrary from a moral point of view regardless of “the agent’s idea of the moral good.” According to this insight, a person is a Christian not necessarily because of the 10 Commandments, for example. It’s also important to think about Kant’s practical deliberation. Also, a person does not need to be a Catholic to pray the Rosary.
 * Autonomous society
 * Voluntary conception of the self
 * Investment through voluntary means
