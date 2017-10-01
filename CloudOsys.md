@@ -7,8 +7,7 @@
 *In Kantian sense, one imposes moral law onto oneself.
 *I want to address the two worlds antagonizing relationship between personal theory and the empirical world.
 *There’s a chronological gap between events described in historical texts and personal theory in practice today. * A person may have personal values imposing onto traditional symbolic meaning, therefore we can only be sure that we share the perspective in theory only. For example, we weren’t there when Jesus died.
-*I think this distinguishes private prayer, …”Hallowed be thy name…” and not in the sense that it’s secret, but in terms of personal. That is without doxology  - https://en.wikipedia.org/
-wiki/Lord%27s_Prayer 
+*I think this distinguishes private prayer, …”Hallowed be thy name…” and not in the sense that it’s secret, but in terms of personal. That is without doxology - https://en.wikipedia.org/wiki/Lord%27s_Prayer
 *Also, https://en.wikipedia.org/wiki/Book_of_Common_Prayer 
 
 * An individual imposes personal values, new or old, changing the meaning of a symbol
