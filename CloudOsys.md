@@ -1,6 +1,6 @@
 * Reincarnation - There are many life forms on Earth today. We can view them as countably finite. Therefore, we can narrow down the count to 2 of the same species (of any species) by shifting the logic backward, to a hypothetical situation involving no other species. If any new species are born into existence, who has died to assume this new form of life?
 Keeping count, if the total count of species is 3, nothing having died to assume the second species, then there's some overlap.
-If the count started with two, and accumulated so that the total count remains 2 including 2 or more different species, something must have been conserved in nature, whether it’s through creation or evolution in order to proliferate.
+If the count started with two, and accumulated so that the total count remains 2 including at least 2 or more different species, something must have been conserved in nature, whether it’s through creation or evolution in order to proliferate.
 * Plato - Someone at the other end of the world communicates to Plato that during the day he wrote during the night. Plato looks up at the moon and it's round.
 * Kantian supreme moral principle... collection of individual wills.
 * From my experience, people have difficulty in distinguishing evidence from a proof. And dictionary definition is little to no help.
