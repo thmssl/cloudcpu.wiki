@@ -5,7 +5,7 @@ If the count started with two, and accumulated so that the total count remains 2
 * Kantian supreme moral principle... collection of individual wills.
 * From my experience, people have difficulty in distinguishing evidence from a proof. And dictionary definition is little to no help.
 * John Rawls - The veil of ignorance is a thought experiment. For a just society, (well...  maybe not a just society) everyone needs the same starting place, from where at this hypothetical position an individual’s contingencies such as facts, natural abilities, inclinations, and social class are “omitted,” or rather that we ought to be ignorant of these empirical facts. Rawls makes a powerful argument that such facts are arbitrary from a moral point of view. According to Michael Sandel,  however, criticism against this is that we are to certain extent born into families and other facts that we have no choice over, therefore we are mired in these contingencies. https://en.wikipedia.org/wiki/Veil_of_ignorance
-* Note: To clarify, the marriage of the two arguments is that arbitrary facts ought to be evaluated, in essence a person's ability in doing so is a part of these contingencies.
+* Note: To clarify, the marriage of the two arguments is that arbitrary facts ought to be evaluated, in essence a person's ability in doing so is also a part of these contingencies.
 * Empirical
 *  Morality polices itself
 * How technology influences this in a transparent world
