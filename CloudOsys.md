@@ -1,3 +1,5 @@
+* I think elements were here prior to it, but the Big Bang could have given the universe momentum... 
+
 * Therefore, wouldn't it take zero energy relative to what's calculated here on Earth for the big bang to occur where gravitational mass is nothing?
 
 * The amount of energy that's required to cause a fission reaction in a place somewhere distant where there is less gravitational mass given equal volumes of the same element, it's probably less energy relative to what's calculated here on Earth. I could be wrong, though. If we can compress gas, isn't exothermic reaction the opposite of that?
