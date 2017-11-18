@@ -1,3 +1,5 @@
+* I'm thinking every Big Bang occurs when the universe is stretched to a point where gravitational mass is nothing taking exactly zero energy to cause another Big Bang.
+
 * I think elements were here prior to it, but the Big Bang could have given the universe momentum... 
 
 * Therefore, wouldn't it take zero energy relative to what's calculated here on Earth for the big bang to occur where gravitational mass is nothing?
