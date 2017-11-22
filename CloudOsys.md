@@ -1,4 +1,4 @@
-* For the probability distribution of electrons as wave function, how's it possible to understand the same frame of reference if the velocity equals 0 in considering its displacement? - https://en.wikipedia.org/wiki/Atomic_orbital
+* For the probability distribution of electrons as wave function, how's it possible to understand the same frame of reference if the velocity equals 0 in considering its displacement arriving at mass equivalence E=mc2? - https://en.wikipedia.org/wiki/Atomic_orbital
 
 * I think what happened before the Big Bang is what existed as heat and time moving faster, or energy independent of matter. I don't think it requires any matter for the Big Bang to occur. For example, objects in hotter regions move faster so time slows down relative to areas where time move faster, I think...
 
