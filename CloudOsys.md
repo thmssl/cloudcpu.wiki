@@ -1,3 +1,5 @@
+> So for the two-slit experiment is that the detector changes dimension of the thing, light, or atom traveling, meaning the metaphysics of it changes, and since the volume changes, so does the displacement of the particle.
+
 * If I reason with you don't you think that's excessive amount of energy, just to place the sun at a convenient location?
 
 * The point is 1/J=, I think. so a cubic meter is 4.2e-20 meters so that the volume of the universe shares the same energy.
