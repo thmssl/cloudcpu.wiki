@@ -1,4 +1,4 @@
-> The 4 dimensional cube -0.5 < w < 0.5 ... What is it? So it's one thing represented as something else, but why should such a thing be taken "morally and metaphysically seriously" from the "critical standpoint it provides," ... it "is no more worthy valid of distinction" as they are "governed by the same contingencies." -Books
+> The 4 dimensional cube -0.5 < w < 0.5 ... What is it? So it's one thing represented as something else, but why should such a thing be taken "morally and metaphysically seriously" from the "critical standpoint it provides," ... it "is no more worthy or valid of distinction" as they are "governed by the same contingencies." -Books
 
 > So for the two-slit experiment is that the detector changes the dimension of the thing by orders of 1, light, or atom traveling, meaning the metaphysics of it changes, and since the volume changes, so does the displacement of the particle.
 
