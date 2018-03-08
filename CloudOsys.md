@@ -1,3 +1,5 @@
+> This must mean charges are independent of matter.
+
 * Inclusions embedded in diamonds probably do not move.
 
 * Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges? I'm saying the photo electric effect must be a photon of positive charge.
