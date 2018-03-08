@@ -1,3 +1,5 @@
+* There is no such thing as division and subtraction, only multiplication addition. You can only multiply the same thing, not two different things, I think.
+
 > The power of 2 implies 2 of the same thing, the two objects being added. Power of 3 implies 3 of the same thing when the equation is the addition of 2 things (of the same base), so the summation is always larger of the two things (of base) when the power is raised to 3 of that same thing.
 
 > If the cube is a result, it should be equal to the summation of its parts. However, it's not. Forget A squared + B squared for a moment. If you take the result, whatever that is, it can be a big cube or a small cube, take that and divide it into two, one for each slot a and b. Then with the parts, cube those parts. The added dimension to the two parts already implies that cubing the cubic parts will always be larger than the summation... So in this sense, we should re-visit math class. There is order of operation. Do we multiply first, then add? Or Add first, then multiply? Note: It's not possible to dissect a cube into 3 equal parts...
