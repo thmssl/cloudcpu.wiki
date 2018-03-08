@@ -1,4 +1,4 @@
-* Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges?
+* Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges? I'm saying the photo electric effect must be a photon of positive charge.
 
 * Same charges repel, I think...
 
