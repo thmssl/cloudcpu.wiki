@@ -1,4 +1,4 @@
-* There is no such thing as division and subtraction, only multiplication and addition. You can only multiply the same thing, not two different things, I think.
+* There is no such thing as division and subtraction, only multiplication and addition. You can only multiply the same thing, not two different things, I think. Fermat's Last theorem is a counting problem. And this becomes apparent if we are counting the same thing.
 
 > The power of 2 implies 2 of the same thing, the two objects being added. Power of 3 implies 3 of the same thing when the equation is the addition of 2 things (of the same base), so the summation is always larger of the two things (of base) when the power is raised to 3 of that same thing.
 
