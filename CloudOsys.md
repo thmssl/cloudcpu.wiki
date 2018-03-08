@@ -1,3 +1,5 @@
+* Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges?
+
 * Same charges repel, I think...
 
 * Statistical surface or are the surfaces determined? https://www.sciencedirect.com/science/article/pii/0039602869901484
