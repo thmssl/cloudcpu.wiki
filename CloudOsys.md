@@ -1,3 +1,5 @@
+> var e .= {,} [3/7/2018]
+
 > This must mean both charges + and - are independent of matter.
 
 * Inclusions embedded in diamonds probably do not move.
