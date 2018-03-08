@@ -1,3 +1,5 @@
+* Statistical surface or are the surfaces determined? https://www.sciencedirect.com/science/article/pii/0039602869901484
+
 * From the two slit experiment, I think we can also know that atoms share electrons and a shared electron is the same as n squared. I could be wrong.
 
 > A wind-up time machine, imagine the user-interface for one of those from the perspective of tech companies.
