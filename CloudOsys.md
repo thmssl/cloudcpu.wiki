@@ -1,4 +1,4 @@
-> This must mean both charges are independent of matter.
+> This must mean both charges + and - are independent of matter.
 
 * Inclusions embedded in diamonds probably do not move.
 
