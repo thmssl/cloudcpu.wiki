@@ -1,3 +1,5 @@
+* Arithmetic homotopy to the study of Diophantine problems https://en.wikipedia.org/wiki/Minhyong_Kim
+
 > var e .= {,} [3/7/2018]
 
 > This must mean both charges + and - are independent of matter.
