@@ -1,3 +1,5 @@
+* From the two slit experiment, I think we can also know that atoms share electrons and a shared electron is the same as n squared. I could be wrong.
+
 > A wind-up time machine, imagine the user-interface for one of those from the perspective of tech companies.
 
 * So for the two-slit experiment, the time interval between unplugging the machine separates the unit of measure of ANY mass with velocity. The difference in the distance traveled due to the energy transfer variable is the measured result of different volume changes, changes in distance. So the two directions is one being a positive or negative pull from the cathode, I guess, and the velocity or trajectory combined.
