@@ -1,4 +1,4 @@
-> Therefore the divided cube can only be each squared to equal any larger cube. However, the condition is n>2.
+> Therefore the divided cube can only be each squared to equal any larger cube. However, the condition is n>2. For any case n>2, there is only one thing that is the same thing, the set itself, so the linear equation is an empty set since the cardinality or the size of the two sets added together is always larger than the size of the set itself, that is the set of any case of n where n>2.
 * There is no such thing as division and subtraction, only multiplication and addition. You can only multiply the same thing, not two different things, I think. Fermat's Last theorem is a counting problem. And this becomes apparent if we are counting the same thing. Note: When we are dealing with the same things, the addition of it is the very last order bit.
 
 > The power of 2 implies 2 of the same thing, the two objects being added. Power of 3 implies 3 of the same thing when the equation is the addition of 2 things (of the same base), so the summation is always larger of the two things (of base) when the power is raised to 3 of that same thing.
