@@ -1,4 +1,5 @@
 > Henceforth, the carbon-ness.
+
 > I think the reason why adding more atoms to the same shared space doesn't effect frequency threshold is because they aren't additive, meaning the summation of 2 or more atoms will never equal the sum of its parts because it's the same thing. 
 
 > I think "color" is what exists inside of "light."
