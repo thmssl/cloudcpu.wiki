@@ -1,4 +1,5 @@
 > I think the reason why adding more atoms to the same shared space doesn't effect frequency threshold is because they aren't additive, meaning summation of 2 or more atoms will never equal the sum of its parts because it's the same thing. 
+
 > I think "color" is what exists inside of "light."
 > I think light is larger in mass by nature. 1.5091902x10e33 cubic meters. So does that mean since a light source is shorter in distance, "ether" or not, is light interfering with itself, every second interval? I could be wrong. But, we do know that when a larger mass passes through something roughly the size of its wavelength, it interferes with itself, or sometimes cancels itself out. ...so frequency is what must be shorter in length due to the size of the atom occupying the same space? so 1.5091902x10e33 minus 1 atom at nth energy level, I guess. If that large space is the size of "light," the 1 atom occupying it must effect it somehow that results to 1 photon...
 
