@@ -1,4 +1,4 @@
-* Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely.
+* Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely. Note: 1 person corresponds to another regardless of race.
 
 > Henceforth, the carbon-ness.
 
