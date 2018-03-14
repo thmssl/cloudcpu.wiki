@@ -1,3 +1,5 @@
+* Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely.
+
 > Henceforth, the carbon-ness.
 
 > I think the reason why adding more atoms to the same shared space doesn't effect frequency threshold is because they aren't additive, meaning the summation of 2 or more atoms will never equal the sum of its parts because it's the same thing. Note: This is supported by the multiplicative nature of the thing in itself, and it directly implies that "adding them" is not possible, since atoms exist in nature as ratios only (whole number ratios).
