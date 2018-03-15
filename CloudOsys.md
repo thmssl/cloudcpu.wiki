@@ -1,3 +1,5 @@
+> Does inside of a polygon count as a denomination? A square has 1 common face corresponding to the thing itself. A cube has 3 common faces that corresponding to the thing itself. That is, sharing the same side. If the inside of a polygon _does_ count, then it would be 2-1, and 6-1. However, I don't think inside, meaning the reverse side of the face is counted.
+
 > I think Pythagoras derived the triples theorem from a triangle or at least from some form of measure. I don't think it's the same case for Fermat in deriving n>2.
 
 * Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely. Note: 1 person corresponds to another regardless of race.
