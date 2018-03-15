@@ -1,3 +1,5 @@
+> I think Pythagoras derived the triples theorem from a triangle or at least from some form of measure. I don't think it's the same case for Fermat in deriving n>2.
+
 * Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely. Note: 1 person corresponds to another regardless of race.
 
 > Henceforth, the carbon-ness.
