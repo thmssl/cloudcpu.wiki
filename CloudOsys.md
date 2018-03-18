@@ -1,3 +1,5 @@
+> It's the same plane divided into cubic volumes. The square of the thing doesn't draw boundaries between volumes. When x,y and z are initially 0 and incremented by x, the dimensions are added. So set B increases to 2 if the theorem is n=2, and increments by orders of n>2. This is one property of n=2, which is unique compared to n>2. If n>2, then there are no diagonal relation on A, B and C. If diagonal relations on A exists, then it exists for B and C as well.
+
 > There is no "diagonal relation" on A for set S. https://en.wikipedia.org/wiki/Ternary_relation
 
 > Does inside of a polygon count as a denomination? A square has 1 common face corresponding to the thing itself. A cube has 3 common faces corresponding to the thing itself. That is, sharing the same side. If the inside of a polygon _does_ count, then it would be 2-1, and 6-1. However, I don't think inside, meaning the reverse side of the face is counted.
