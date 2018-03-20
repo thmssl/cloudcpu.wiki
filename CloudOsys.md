@@ -1,3 +1,7 @@
+> I don't there is a surface on an electron bound atom if the frequency threshold is too small or too large.
+
+* Note: If a failing grade of F counts as 1 in the grading scale, an A counting as 5, cubing or squaring F is still F. If I cube a D however...
+
 > It's the same plane divided into cubic volumes. The square of the thing doesn't draw boundaries between volumes. When x, y and z are initially 0 and incremented by x, the dimensions are added. So set B increases to 2 if the theorem is n=2, and increments by orders of n>2. This is one property of n=2, which is unique compared to n>2. If n>2, then there are no diagonal relation on A, B and C. If diagonal relation on A exists, then it exists for B and C as well.
 
 > There is no "diagonal relation" on A for set S. https://en.wikipedia.org/wiki/Ternary_relation
