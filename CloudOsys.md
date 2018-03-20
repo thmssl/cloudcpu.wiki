@@ -1,4 +1,4 @@
-> I don't there is a surface on an electron bound atom if the frequency threshold is too small or too large.
+> I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.
 
 * Note: If a failing grade of F counts as 1 in the grading scale, an A counting as 5, cubing or squaring F is still F. If I cube a D however...
 
