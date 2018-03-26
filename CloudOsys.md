@@ -1,4 +1,4 @@
-> I think the diagonal relation on a and b defined in the Pythagorean theorem are vertices of two distinct objects that really are infinitesimally small, and therefore they are not the same thing (its relation to c), that is if you test the logic to the "fullest extent." https://en.wikipedia.org/wiki/Angle#adjacent
+> I think the diagonal relation on a and b defined in the Pythagorean theorem are vertices of two distinct objects that really are infinitesimally small in difference (relative complement), and therefore they are not the same thing (its relation to c), that is if you test the logic to the "fullest extent." https://en.wikipedia.org/wiki/Angle#adjacent
 
 > I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.
 
