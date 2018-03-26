@@ -1,3 +1,5 @@
+> I think the diagonal relation on a and b defined in Pythagorean theorem are vertices of two distinct objects that are really Infinitesimally small, and therefore they are not the same thing, that is if you test the logic to the "fullest extent."
+
 > I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.
 
 * Note: If a failing grade of F counts as 1 in the grading scale, an A counting as 5, cubing or squaring F is still F. If I cube a D however...
