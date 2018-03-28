@@ -1,4 +1,4 @@
-> A precise depiction would be to include adjacent degrees which aren't integers, so the thing itself isn't composed of any nth integer values.... The error would be to assume that since n is a positive integer it corresponds to, or is equivalent to the theorem at the wholistic level. So there are absolutely no positive integer _solutions_ that corresponds to the theorem or that drawing.
+> A precise depiction would be to include adjacent degrees which aren't integers, so the thing itself isn't composed of any n-th integer values.... The error would be to assume that since n is a positive integer it corresponds to, or is equivalent to the theorem at the wholistic level. Therefore, there absolutely are no positive integer _solutions_ that corresponds to the theorem or that drawing.
 
 * Note: So it seems to me very clear that although the count is mathematically sound, it's not in reality counting the same things. So by this logic it's really the account of R real numbers, not found and not existing it nature. This is because the Pythagorean theorem itself really isn't the equivalence to whole number ratios.
 
