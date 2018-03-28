@@ -1,3 +1,5 @@
+> I guess if you want to marry philosophy and math, math is good at telling us the _relationship_ between things, but tells us nothing meaningful what that thing is...
+
 > A precise depiction would be to include adjacent degrees which aren't integers, so the thing itself isn't composed of any n-th integer values.... The error would be to assume that since n is a positive integer it corresponds to, or is equivalent to the theorem at the wholistic level. Therefore, there absolutely are no positive integer _solutions_ that corresponds to the theorem or that drawing. The alternative lens of interpretation of the theorem would be that there are positive integer solutions if and only if it's not counting the same things and therefore the theorem is correct. However, it fails for the same things.
 
 * Note: So it seems to me very clear that although the count is mathematically sound, it's not in reality counting the same things. So by this logic it's really the account of R real numbers, not found and not existing it nature. This is because the Pythagorean theorem itself really isn't the equivalence to whole number ratios.
