@@ -1,3 +1,5 @@
+* "Fermat wrote that he had "assuredly found an admirable proof of this..." https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
+
 > I guess if you want to marry philosophy and math, math is good at telling us the _relationship_ between things, but tells us nothing meaningful what that thing is... So lawyers and philosophers for the win?
 
 > A precise depiction would be to include adjacent degrees which aren't integers, so the thing itself isn't composed of any n-th integer values.... The error would be to assume that since n is a positive integer it corresponds to, or is equivalent to the theorem at the wholistic level. Therefore, there absolutely are no positive integer _solutions_ that corresponds to the theorem or that drawing. The alternative lens of interpretation of the theorem would be that there are positive integer solutions if and only if it's not counting the same things and therefore the theorem is correct. However, it fails for the same things.
