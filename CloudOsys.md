@@ -1,74 +1,431 @@
 <blockquote>
 <p>I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.</p>
 </blockquote>
-
-* Fermat wrote that he had "assuredly found an admirable proof of this..." https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
-
-> I guess if you want to marry philosophy and math, math is good at telling us the _relationship_ between things, but tells us nothing meaningful what that thing is... So lawyers and philosophers for the win?
-
-> A precise depiction would be to include adjacent degrees which aren't integers, so the thing itself isn't composed of any n-th integer values.... The error would be to assume that since n is a positive integer it corresponds to, or is equivalent to the theorem at the wholistic level. Therefore, there absolutely are no positive integer _solutions_ that corresponds to the theorem or that drawing. The alternative lens of interpretation of the theorem would be that there are positive integer solutions if and only if it's not counting the same things and therefore the theorem is correct. However, it fails for the same things.
-
-* Note: So it seems to me very clear that although the count is mathematically sound, it's not in reality counting the same things. So by this logic it's really the account of R real numbers, not found and not existing it nature. This is because the Pythagorean theorem itself really isn't the equivalence to whole number ratios.
-
-> I think the diagonal relation on a and b defined in the Pythagorean theorem are vertices of two distinct objects that really are infinitesimally small in difference (relative complement), and therefore they are not the same thing (its relation to c), that is if you test the logic to the "fullest extent." So they are incidental locations within disjunct subsets each corresponding to each integer. That would be within some range (n + .x) and (n - .x) well within each discrete unit (in this case integers) https://en.wikipedia.org/wiki/Angle#adjacent Also, I think if the infinitesimally small in difference is x degree, then each solution for the theorem are mutually disjoint by x. The object of measure could be "crude" so imagine if the values shift by x as they become precise...
-
-> I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.
-
-* Note: If a failing grade of F counts as 1 in the grading scale, an A counting as 5, cubing or squaring F is still F. If I cube a D however...
-
-> It's the same plane divided into cubic volumes. The square of the thing doesn't draw boundaries between volumes. When x, y and z are initially 0 and incremented by x, the dimensions are added. So set B increases to 2 if the theorem is n=2, and increments by orders of n>2. This is one property of n=2, which is unique compared to n>2. If n>2, then there are no diagonal relation on A, B and C. If diagonal relation on A exists, then it exists for B and C as well.
-
-> There is no "diagonal relation" on A for set S. https://en.wikipedia.org/wiki/Ternary_relation
-
-> Does inside of a polygon count as a denomination? A square has 1 common face corresponding to the thing itself. A cube has 3 common faces corresponding to the thing itself. That is, sharing the same side. If the inside of a polygon _does_ count, then it would be 2-1, and 6-1. However, I don't think inside, meaning the reverse side of the face is counted.
-
-> I think Pythagoras derived the triples theorem from a triangle or at least from some form of measure. I don't think it's the same case for Fermat in deriving n>2.
-
-* Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely. Note: 1 person corresponds to another regardless of race.
-
-> Henceforth, the carbon-ness.
-
-> I think the reason why adding more atoms to the same shared space doesn't effect frequency threshold is because they aren't additive, meaning the summation of 2 or more atoms will never equal the sum of its parts because it's the same thing. Note: This is supported by the multiplicative nature of the thing in itself, and it directly implies that "adding them" is not possible, since atoms exist in nature as ratios only (whole number ratios).
-
-> I think "color" is what exists inside of "light."
-> I think light is larger in mass by nature. 1.5091902x10e33 cubic meters. So does that mean since a light source is shorter in distance, "ether" or not, is light interfering with itself, every second interval? I could be wrong. But, we do know that when a larger mass passes through something roughly the size of its wavelength, it interferes with itself, or sometimes cancels itself out. ...so frequency is what must be shorter in length due to the size of the atom occupying the same space? so 1.5091902x10e33 minus 1 atom at nth energy level, I guess. If that large space is the size of "light," the 1 atom occupying it must effect it somehow that results to 1 photon... What I mean is that if that large cubic meter is designated to space and exactly 1 atom is occupying the same space, the difference. 
-
-> Fermat's theorem and Kant... approximately the same time period. https://en.wikipedia.org/wiki/A_priori_and_a_posteriori
-
-> To divide a cube into two means to re-rewrite as a sum of, it implies an additive already joined into those two parts (I mean in 2 parts, if and only if it's from the same thing), a prescription, already given non-integer of a shared dimension existing and antecedently describing the thing in itself. That thing that describes it, the cube-ness, the nth-ness, is true for all cases n where n>2, when it is written into two additive parts from the same thing. Therefore, the theorem describes a resultant that is logically disjunct from the two parts that objectively _are_ different in nature, the nature of the thing, the resultant, and when they are written linearly, then the summation will compare with the extra shared dimension, that is the extra non-integer. This being added uniquely is implicit _with_ the descriptive exponents for each of their additive parts _a priori_ to... This disjunction is what changes the "essential nature of" the resultant compared to its additive parts. Since the left side of the equation having this extra dimension (implicitly added, a non-integer) will never equal the right side of the equation for _any_ case n where n>2, there exists no positive integers for _all_ case n where n>2 that satisfies the theorem.
-* The function in the computer software which returns the n>2, should return false or null if the order of operation is to get another result before executing the left side of the linear equation, so solving for the power of the variable should never precede the order of operation that is the left side of the equation. The software to run the combinatorics for the n>2 for the theorem wasn't written this way. Or there might be a problem prioritizing it, I think.
-> Therefore the divided cube can only be each squared to equal any larger cube. However, the condition is n>2. For any case n>2, there is only one thing that is the same thing, the set itself, so the linear equation must be an empty set since the cardinality or the size of the two sets added together containing 1 or more, non-empty set, is always larger than the size of the set itself, that is the set of any case of n where n>2 containing one or more element. The square of the thing is a one-to-one correspondence of that thing, and the cube of the thing is a 3-to-1 correspondence of that thing. So the set itself is the only thing of the set that corresponds to the size of itself. Meaning there can be no subsets that can add up to the size of the set, therefore the set is empty. Only 1-1 correspondence that results equally from adding two of the same sets, is the set itself n>2 with no elements, with size 0. {}+{}={} the brackets denote sets for any case n>2.
-* There is no such thing as division and subtraction, only multiplication and addition. You can only multiply the same thing, not two different things, I think. Fermat's Last theorem is a counting problem. And this becomes apparent if we are counting the same thing. Note: When we are dealing with the same things, the addition of it is the very last order bit.
-
-> The power of 2 implies 2 of the same thing, the two objects being added. Power of 3 implies 3 of the same thing when the equation is the addition of 2 things (of the same base), so the summation is always larger of the two things (of base) when the power is raised to 3 of that same thing.
-
-> If the cube is a result, it should be equal to the summation of its parts. However, it's not. Forget A squared + B squared for a moment. If you take the result, whatever that is, it can be a big cube or a small cube, take that and divide it into two, one for each slot a and b. Then with the parts, cube those parts. The antecedent and added dimension to the two parts already implies that cubing the cubic parts will always be larger than the summation... So in this sense, we should re-visit math class. There is order of operation. Do we multiply first, then add? Or Add first, then multiply? Note: It's not possible to dissect a cube into 3 equal parts... https://en.wikipedia.org/wiki/Antecedent_(logic) The two things are already cubed, so adding them together will never result as another multiple (though a cubic unit) in linear progression, the result will be a summation, not power of. This is another reason why the summation of 2 cubes will never equal the sum of its parts, meaning summation isn't a product (in the most explicit sense).
-
-* My proof of Fermat's Last theorem that it's an empty set - Consider the cube, then take half of it. Cubing half from the sum of any of its parts will always be greater as a volume and as a product than the addition of the two parts. This is different from the n<2 case, where n is the multiple of itself, that the superset could contain two equal parts of the same thing, adding up to the sum of itself, itself being a bigger c n<2. The cube is geometrically different in proportion. Any n>2 will always be geometrically different than the sum of its parts (this part is inferred). This implies that n>2 has a greater summation than the addition of two parts never sharing the same dimension, I think... Divide the cube in half.
-https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem
-
-* Arithmetic homotopy to the study of Diophantine problems https://en.wikipedia.org/wiki/Minhyong_Kim
-
-> var e .= {,} [3/7/2018]
-
-> This must mean both charges + and - are independent of matter.
-
-* Inclusions embedded in diamonds probably do not move.
-
-* Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges? I'm saying the photo electric effect must be a photon of positive charge.
-
-* Same charges repel, I think...
-
-* Statistical surface or are the surfaces determined? https://www.sciencedirect.com/science/article/pii/0039602869901484
-
-* From the two slit experiment, I think we can also know that atoms share electrons and a shared electron is the same as n squared. I could be wrong.
-
-> A wind-up time machine, imagine the user-interface for one of those from the perspective of tech companies.
-
-* So for the two-slit experiment, the time interval between unplugging the machine separates the unit of measure of ANY mass with velocity. The difference in the distance traveled due to the energy transfer variable is the measured result of different volume changes, changes in distance. So the two directions is one being a positive or negative pull from the cathode, I guess, and the velocity or trajectory combined.
-
-* In regard the doppler effect, I argue that a quantized packet of a photon which is 1 discrete measure of a unit moves just like any other mass, therefore that same photon traveling in one direction cannot reach the observer's retina without changing its velocity, therefore the distance of it traveling is the same. To suggest that the same photon is in two velocities is to mean that they are in two distinct places at one moment in time, means the velocities of the two at c is 0, then the photon at any moment in time isn't moving. Therefore the observer MUST be observing another photon, a totally different photon. Not the same one traveling back and forth from the origin to the traveler then back to the observer.
-
-> I don't attribute a roll of a die to probability, but rather to the number of sides increasing the destination to the objective, and these depend on the nature of the objective to achieve satisfaction from the perspective of success or failure. Without the sides it will no longer be a die, and it definitely changes the nature of the objective.
-
-> I kinda have to disagree that we live in 4 dimension, that being 3 dimensions of space and 1 dimension of time. I think heat, kinetic, electricity, etc are forms of energy, just as mass, time, energy are forms of space. It would be logical to say th
+<ul>
+<li>Note: If a failing grade of F counts as 1 in the grading scale, an A counting as 5, cubing or squaring F is still F. If I cube a D however...</li>
+</ul>
+<blockquote>
+<p>It's the same plane divided into cubic volumes. The square of the thing doesn't draw boundaries between volumes. When x, y and z are initially 0 and incremented by x, the dimensions are added. So set B increases to 2 if the theorem is n=2, and increments by orders of n&gt;2. This is one property of n=2, which is unique compared to n&gt;2. If n&gt;2, then there are no diagonal relation on A, B and C. If diagonal relation on A exists, then it exists for B and C as well.</p>
+</blockquote>
+<blockquote>
+<p>There is no "diagonal relation" on A for set S. <a href="https://en.wikipedia.org/wiki/Ternary_relation" rel="nofollow">https://en.wikipedia.org/wiki/Ternary_relation</a></p>
+</blockquote>
+<blockquote>
+<p>Does inside of a polygon count as a denomination? A square has 1 common face corresponding to the thing itself. A cube has 3 common faces corresponding to the thing itself. That is, sharing the same side. If the inside of a polygon <em>does</em> count, then it would be 2-1, and 6-1. However, I don't think inside, meaning the reverse side of the face is counted.</p>
+</blockquote>
+<blockquote>
+<p>I think Pythagoras derived the triples theorem from a triangle or at least from some form of measure. I don't think it's the same case for Fermat in deriving n&gt;2.</p>
+</blockquote>
+<ul>
+<li>Since individuals have this irreducible nature of the thing in itself, racism is wrong precisely. Note: 1 person corresponds to another regardless of race.</li>
+</ul>
+<blockquote>
+<p>Henceforth, the carbon-ness.</p>
+</blockquote>
+<blockquote>
+<p>I think the reason why adding more atoms to the same shared space doesn't effect frequency threshold is because they aren't additive, meaning the summation of 2 or more atoms will never equal the sum of its parts because it's the same thing. Note: This is supported by the multiplicative nature of the thing in itself, and it directly implies that "adding them" is not possible, since atoms exist in nature as ratios only (whole number ratios).</p>
+</blockquote>
+<blockquote>
+<p>I think "color" is what exists inside of "light."
+I think light is larger in mass by nature. 1.5091902x10e33 cubic meters. So does that mean since a light source is shorter in distance, "ether" or not, is light interfering with itself, every second interval? I could be wrong. But, we do know that when a larger mass passes through something roughly the size of its wavelength, it interferes with itself, or sometimes cancels itself out. ...so frequency is what must be shorter in length due to the size of the atom occupying the same space? so 1.5091902x10e33 minus 1 atom at nth energy level, I guess. If that large space is the size of "light," the 1 atom occupying it must effect it somehow that results to 1 photon... What I mean is that if that large cubic meter is designated to space and exactly 1 atom is occupying the same space, the difference.</p>
+</blockquote>
+<blockquote>
+<p>Fermat's theorem and Kant... approximately the same time period. <a href="https://en.wikipedia.org/wiki/A_priori_and_a_posteriori" rel="nofollow">https://en.wikipedia.org/wiki/A_priori_and_a_posteriori</a></p>
+</blockquote>
+<blockquote>
+<p>To divide a cube into two means to re-rewrite as a sum of, it implies an additive already joined into those two parts (I mean in 2 parts, if and only if it's from the same thing), a prescription, already given non-integer of a shared dimension existing and antecedently describing the thing in itself. That thing that describes it, the cube-ness, the nth-ness, is true for all cases n where n&gt;2, when it is written into two additive parts from the same thing. Therefore, the theorem describes a resultant that is logically disjunct from the two parts that objectively <em>are</em> different in nature, the nature of the thing, the resultant, and when they are written linearly, then the summation will compare with the extra shared dimension, that is the extra non-integer. This being added uniquely is implicit <em>with</em> the descriptive exponents for each of their additive parts <em>a priori</em> to... This disjunction is what changes the "essential nature of" the resultant compared to its additive parts. Since the left side of the equation having this extra dimension (implicitly added, a non-integer) will never equal the right side of the equation for <em>any</em> case n where n&gt;2, there exists no positive integers for <em>all</em> case n where n&gt;2 that satisfies the theorem.</p>
+</blockquote>
+<ul>
+<li>The function in the computer software which returns the n&gt;2, should return false or null if the order of operation is to get another result before executing the left side of the linear equation, so solving for the power of the variable should never precede the order of operation that is the left side of the equation. The software to run the combinatorics for the n&gt;2 for the theorem wasn't written this way. Or there might be a problem prioritizing it, I think.</li>
+</ul>
+<blockquote>
+<p>Therefore the divided cube can only be each squared to equal any larger cube. However, the condition is n&gt;2. For any case n&gt;2, there is only one thing that is the same thing, the set itself, so the linear equation must be an empty set since the cardinality or the size of the two sets added together containing 1 or more, non-empty set, is always larger than the size of the set itself, that is the set of any case of n where n&gt;2 containing one or more element. The square of the thing is a one-to-one correspondence of that thing, and the cube of the thing is a 3-to-1 correspondence of that thing. So the set itself is the only thing of the set that corresponds to the size of itself. Meaning there can be no subsets that can add up to the size of the set, therefore the set is empty. Only 1-1 correspondence that results equally from adding two of the same sets, is the set itself n&gt;2 with no elements, with size 0. {}+{}={} the brackets denote sets for any case n&gt;2.</p>
+</blockquote>
+<ul>
+<li>There is no such thing as division and subtraction, only multiplication and addition. You can only multiply the same thing, not two different things, I think. Fermat's Last theorem is a counting problem. And this becomes apparent if we are counting the same thing. Note: When we are dealing with the same things, the addition of it is the very last order bit.</li>
+</ul>
+<blockquote>
+<p>The power of 2 implies 2 of the same thing, the two objects being added. Power of 3 implies 3 of the same thing when the equation is the addition of 2 things (of the same base), so the summation is always larger of the two things (of base) when the power is raised to 3 of that same thing.</p>
+</blockquote>
+<blockquote>
+<p>If the cube is a result, it should be equal to the summation of its parts. However, it's not. Forget A squared + B squared for a moment. If you take the result, whatever that is, it can be a big cube or a small cube, take that and divide it into two, one for each slot a and b. Then with the parts, cube those parts. The antecedent and added dimension to the two parts already implies that cubing the cubic parts will always be larger than the summation... So in this sense, we should re-visit math class. There is order of operation. Do we multiply first, then add? Or Add first, then multiply? Note: It's not possible to dissect a cube into 3 equal parts... <a href="https://en.wikipedia.org/wiki/Antecedent_(logic)" rel="nofollow">https://en.wikipedia.org/wiki/Antecedent_(logic)</a> The two things are already cubed, so adding them together will never result as another multiple (though a cubic unit) in linear progression, the result will be a summation, not power of. This is another reason why the summation of 2 cubes will never equal the sum of its parts, meaning summation isn't a product (in the most explicit sense).</p>
+</blockquote>
+<ul>
+<li>
+<p>My proof of Fermat's Last theorem that it's an empty set - Consider the cube, then take half of it. Cubing half from the sum of any of its parts will always be greater as a volume and as a product than the addition of the two parts. This is different from the n&lt;2 case, where n is the multiple of itself, that the superset could contain two equal parts of the same thing, adding up to the sum of itself, itself being a bigger c n&lt;2. The cube is geometrically different in proportion. Any n&gt;2 will always be geometrically different than the sum of its parts (this part is inferred). This implies that n&gt;2 has a greater summation than the addition of two parts never sharing the same dimension, I think... Divide the cube in half.
+<a href="https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem" rel="nofollow">https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem</a></p>
+</li>
+<li>
+<p>Arithmetic homotopy to the study of Diophantine problems <a href="https://en.wikipedia.org/wiki/Minhyong_Kim" rel="nofollow">https://en.wikipedia.org/wiki/Minhyong_Kim</a></p>
+</li>
+</ul>
+<blockquote>
+<p>var e .= {,} [3/7/2018]</p>
+</blockquote>
+<blockquote>
+<p>This must mean both charges + and - are independent of matter.</p>
+</blockquote>
+<ul>
+<li>
+<p>Inclusions embedded in diamonds probably do not move.</p>
+</li>
+<li>
+<p>Therefore any ionizing radiation, like photon must be the opposite charge. So could there be frequencies (photons) of both positive and negative charges? I'm saying the photo electric effect must be a photon of positive charge.</p>
+</li>
+<li>
+<p>Same charges repel, I think...</p>
+</li>
+<li>
+<p>Statistical surface or are the surfaces determined? <a href="https://www.sciencedirect.com/science/article/pii/0039602869901484" rel="nofollow">https://www.sciencedirect.com/science/article/pii/0039602869901484</a></p>
+</li>
+<li>
+<p>From the two slit experiment, I think we can also know that atoms share electrons and a shared electron is the same as n squared. I could be wrong.</p>
+</li>
+</ul>
+<blockquote>
+<p>A wind-up time machine, imagine the user-interface for one of those from the perspective of tech companies.</p>
+</blockquote>
+<ul>
+<li>
+<p>So for the two-slit experiment, the time interval between unplugging the machine separates the unit of measure of ANY mass with velocity. The difference in the distance traveled due to the energy transfer variable is the measured result of different volume changes, changes in distance. So the two directions is one being a positive or negative pull from the cathode, I guess, and the velocity or trajectory combined.</p>
+</li>
+<li>
+<p>In regard the doppler effect, I argue that a quantized packet of a photon which is 1 discrete measure of a unit moves just like any other mass, therefore that same photon traveling in one direction cannot reach the observer's retina without changing its velocity, therefore the distance of it traveling is the same. To suggest that the same photon is in two velocities is to mean that they are in two distinct places at one moment in time, means the velocities of the two at c is 0, then the photon at any moment in time isn't moving. Therefore the observer MUST be observing another photon, a totally different photon. Not the same one traveling back and forth from the origin to the traveler then back to the observer.</p>
+</li>
+</ul>
+<blockquote>
+<p>I don't attribute a roll of a die to probability, but rather to the number of sides increasing the destination to the objective, and these depend on the nature of the objective to achieve satisfaction from the perspective of success or failure. Without the sides it will no longer be a die, and it definitely changes the nature of the objective.</p>
+</blockquote>
+<blockquote>
+<p>I kinda have to disagree that we live in 4 dimension, that being 3 dimensions of space and 1 dimension of time. I think heat, kinetic, electricity, etc are forms of energy, just as mass, time, energy are forms of space. It would be logical to say that space contains time/mass/energy, but not that smaller parts contain something larger in volume. These parts are all contingent and are governed by the same contingencies. Math calculates and measure things, but if logic doesn't agree with it, then it's not demonstrating a proof. I'm no expert in writing proofs for theorems, but to say time dilation is true despite logical contraction, is suggesting to me that this therefore is true doesn't imply action. I think it's just like implying evidence without demonstration. I think the confusion is from misunderstanding how energy works, the difference between chemical, electrical, and mechanical, that somehow they cheat the laws of cause and effect, and to imagine a wind-up (manually) time traveling machine moves forward what logic behind it doesn't...</p>
+</blockquote>
+<blockquote>
+<p>The 4 dimensional cube -0.5 &lt; w &lt; 0.5 ... What is it? So it's one thing represented as something else, but why should such a thing be taken "morally and metaphysically seriously" from the "critical standpoint it provides," ... it "is no more worthy or valid of distinction" as they are "governed by the same contingencies." -Books</p>
+</blockquote>
+<blockquote>
+<p>So for the two-slit experiment is that the detector changes the dimension of the thing by orders of 1, light, or atom traveling, meaning the metaphysics of it changes, and since the volume changes, so does the displacement of the particle. It's also evident from its power consumption.</p>
+</blockquote>
+<ul>
+<li>
+<p>If I reason with you don't you think that's excessive amount of energy, just to place the sun at a convenient location?</p>
+</li>
+<li>
+<p>The point is 1/J=, I think. so a cubic meter is 4.2e-20 meters so that the volume of the universe shares the same energy.</p>
+</li>
+</ul>
+<blockquote>
+<p>Compare E=mc2 and E=hc/λ <a href="https://en.wikipedia.org/wiki/Planck_constant" rel="nofollow">https://en.wikipedia.org/wiki/Planck_constant</a> E=hc/λ represents... E=hc² because that's volume per square and not moving. Then what does h look like? That's mass, J square meters in 2 dimensions. Then energy J is one dimension, add one more dimension so it becomes E = cubic volume in meters. Literally E = mass. So doesn't that define mass is something of a 3 dimension made up of Joule<em>meter</em>second Why does it say photon has no rest mass? <a href="https://en.wikipedia.org/wiki/Photon" rel="nofollow">https://en.wikipedia.org/wiki/Photon</a>
+I undertand why it says 0 mass, but why is it considered a particle? Photon is a discrete unit of measure, but but it's part of mass isn't it? When you turn the lights on objects the "light" or these energy packets causes an atom's electron to go to a higher state as it absorbs it, then releases a frequency when the electron returns to the ground state. So why isn't it convenient to just say when you turn on a switch, it takes c interval from the source for all the objects in your room to emit the release of frequency? and this is what we see as animals. Instead of light reflecting off mirrors why don't we say the mirror reverses this effect? Isn't it more intuitive to think that the image of it's source is more of an accurate frame of reference from the hubris of the light?
+I think humans are different, we say point it to, as we think of light as a tool, and the location is more important, and it's not normal to think that location is less important than what the light is doing. So if ether if not anything else, is this exact path? Meaning it has density in a sense where it's nearer the origin of the path of light before light scatters? So this "ether" is dependent of the light source, and is present at a distance only from the light source to the atom, before it emits it.
+In considering the two-slit experiment, it could be that the detector opens an energy path or field for another "path" for "ether" and this creates the interference pattern, in such a way that it cancels out.</p>
+</blockquote>
+<ul>
+<li>
+<p>The misconception would be to place the reference frame on the relative motion of the persons at c, in a way that all other objects move around at relative constant speed of c. To illustrate this misconception is to replace the light bulbs with photon A and photon B at speed of light in m/s. This does not mean the observer or the traveler are any more or less displaced respect to one another in the reference of the photons. To suggest that time changes independently from person to person would suggest a massless universe, with no definite volume. E=mc2. 0=0xc2. Infinite = 0. To suggest the universe is infinite would suggest that there is no universe... If you sit next to Einstein and suggest to him that there is no universe, and that it only exist for now until it perishes, he'd tell you to go find the location of the library. If you persist that time dilation is true, he will say that you are infinitely distant from knowledge.</p>
+</li>
+<li>
+<p>If space expands then the volume containing it must be larger in volume. If space expands then ether or aether moves, distorts, do all kinds of things and the ether isn't stationary. If light propagates through this medium (ether) then the speed of light isn't constant in the universe as we know it as there could be more forces at work beyond it. Does the expansion of space dictate the properties of light? It could be that if space stops expanding then the ether is stationary and we can know more if the expansion space has something to do in influencing the behavior of light.  However, if the behavior of light changes by distance in space, then this guy is right about the hubris of light as a constant in assuming it has the same measured speed from any corner of the universe. <a href="https://www.youtube.com/watch?v=Wmr4laNUeGc" rel="nofollow">https://www.youtube.com/watch?v=Wmr4laNUeGc</a>
+This guy isn't wrong because he bases physics based on agreeable terms, in terms of what can be measured, and sticking to that as that's all we can know for sure instead of assumptions. So, mass, energy, doesn't dictate the terms for the observers' agreement on time. What he's really saying is that the agreement of the observers, or more the agreements of many objects in the universe is more important that the value of what we measure, whatever we measure. Note: In the drawings, "ether" is ignored, instead mass is considered, E=mc2. I think mass deserves to be acknowledged since we are dealing with volume, and yes volume corresponds to location. And the mass doesn't replace something that is ignored, which is "ether." The reason why those time dilation videos with the train moving is incorrect, I think, because the explanation is an incorrectly staged situation where the two people always have some kind of net velocity, when in reality the inertial frames of reference for all observers has  the same constant velocity so that the difference is 0. <a href="https://en.wikipedia.org/wiki/Inertial_frame_of_reference" rel="nofollow">https://en.wikipedia.org/wiki/Inertial_frame_of_reference</a> meaning they shouldn't be displaced, but constantly is with respect to one another, although they are "moving, or traveling" in a sense.</p>
+</li>
+<li>
+<p>My abstraction or fantasy of nature is the tendency that it seems to do things the most efficient and brainless ways. You know those antennas, say you put two antennas side by side, if you oscillate one the other would oscillate at the same frequency. This is how a transmitter and receiver works. I think gravity is the smaller mass trying to "copy" or become the same as the bigger mass in the same location, the tendency... the force you feel as weight is the obstruction due to the arrangements in nature. Simply, even smaller masses don't get what they want.</p>
+</li>
+<li>
+<p>The misconception is that the person traveling experiences laws of physics AS the stationary observer, and this doesn't make time slow down in reality, since the traveler must experience laws of physics at the location of now. From the perspective of the traveler the stationary observer is the proxy.</p>
+</li>
+<li>
+<p>I think the drawings suggest that the laws of physics are the same and valid for all frames of reference so that cause and effect happen at one moment in time. I think the misunderstanding is with the axiom or postulate that the speed of light is constant throughout the universe, therefore there is a parabola vs. not. But what I am saying by constant c is that it strictly means that the speed of light here on Earth is the same as anywhere else in the universe regardless of a parabola, so the value is independent of a moving reference. So the origin of the light source is constant, so we measure physics based on the speed of light. But I understand the argument why the speed of light shouldn't be more important than other things. But we don't know how gravity works or what gravity is throughout the universe. This is why I think it's more accurate to create the schema based on c. I personally don't believe in time dilation and I don't know how people came to understand that time slows down in terms of laws of physics slowing down. However, this is different than saying some cause of effect takes longer to happen in any given distance relative to the origin, so that the event of the cause slows down given a distance... The relative times mean the laws of physics happened or will happen given a distance.</p>
+</li>
+<li>
+<p>Let's say all edges of a triangle are the same length c, the speed of light, so that a person traveling from point A and point B arrive at one end of the light bulb the distance of speed of light c. The observer stands at length c apart from A and B. If the two light bulbs go off at the same time a person takes off from point A to reach point B at the speed of light, did the person traveling see the two light photons or waves from the bulbs go off when he was at point A or when he reaches point B? Did it happened at point A and B at the same time? Since the observer's distance from point A and point B is both exactly length c, wouldn't the observer see both lights reach the traveller at both point A and point B, as the same for the person traveling? I think the point is that it's when the light bulbs go off is the area of agreement/dispute, since if a person traveling any fraction of c would see the light bulb from A go off first since that would be the shortest distance. For the traveler going at the speed c, both light photon or wave reaches him only at point B. Since perception doesn't dictate time, it's easier to agree on the universal constant speed of light than relative times of both the persons, although both the traveler and the observer agree on the 2 locations that they correspond at the same time. Note: I think the velocity is 0. The thing is since speed of light c is in m/s it only tells the speed and the person traveling is c length so does that mean the observer doesn't see a displacement, therefore velocity of 0? Or is it that the person traveling really does get displaced at c length but there's no way for us to tell? Both photon/wave from A and B reaches the observer at the same time, at only one point where the observer is standing. So, if the two people's speeds are relative to each other, is the value c arbitrary for the twins? I would think not because the one traveling would be more massive, therefore the force of traveler would be different than the force of the observer. If the forces are the same, then the value of c would be arbitrary I think, and in that case both light bulbs went off at the same time regardless of who saw the light first. However, the problem is not the case. The person traveling toward the light definitely saw the light first so everything dictates around the traveler and the world revolves around the traveler, as this would set the cause and effect. ...The most massive of the two would react to one photon of light first, I think... and it balances out by all the energy it requires to produce that one photon that gets to the traveler exactly first.</p>
+</li>
+<li>
+<p>By the pursuit of the good, I do mean from the individual's moral perspective of evaluating things such as happiness, risk, opportunity cost, and other facts having arbitrary values, not the "political" one according to Rawls' theory of a just society dealing with competing goods among individuals, or groups of individuals with different moral perspectives with the problem of the irreducible nature of autonomy. That's if I'm correct. If happiness is a byproduct of helping others, that's a great thing.</p>
+</li>
+<li>
+<p>If the pursuit of the good, non-tangible, such as happiness is arbitrary from a moral point of view, I think this explains altruistic behavior such as moral actions for helping others in need that could be detrimental to the self, not necessarily in the sense that helping others makes one feel good about themselves or in any way self-fulfilling. It's an action of mercy for the weak, in the context of helping others. Therefore, helping others is a moral thing to do that isn't an arbitrary pursuit of something illusory, but one that's detrimental to the self in exchange for payment as we are indebted. Happiness cannot be bought as well as the place in Heaven.</p>
+</li>
+<li>
+<p>Would it be acknowledged by other sovereign states, if diasporas share the same culture, having cultural, economic, and family ties to other states, but remain private citizens elsewhere other than the geographic region that populates to be a sovereign state without a permanent residence there? Would it be the case of adopting? Also, especially in the case for the Hip Hip culture, would every sovereign state adopt every persons of Hip Hop identity, or rather acknowledge the Hip Hop people as a sovereign state without the need for a centralized government? When I fill out an application, could I check Hip Hop, rather than, say, Korean? <a href="https://en.wikipedia.org/wiki/Sovereign_state" rel="nofollow">https://en.wikipedia.org/wiki/Sovereign_state</a> I think there are similarities with the Vatican City State, which is an enclave within Rome, with peoples of all races, cultures that share the same belief across borders, with this identity, and therefore to some degree share the same protection. Using Hi Power Entertainment as an example, the music, the dance, the attitudes, and the lifestyle of people is distinctively Hip Hop as it is the positive spirit of the people, and another sovereign state giving acknowledgement to those people, the Pope's engagement through sign language that communicates, with his spoken words and intended meaning of course...</p>
+</li>
+<li>
+<p>Protected State: <a href="https://en.wikipedia.org/wiki/Protectorate" rel="nofollow">https://en.wikipedia.org/wiki/Protectorate</a></p>
+</li>
+<li>
+<p>Incorporating a state, in distinguishing a corporate entity from a human individual we can deduce quantitative reasoning from the quote "marriage is between one man and one woman." Strictly speaking, over 2,000 years ago it was understood that one sperm and one egg produced one offspring, not two sperms uniting with one egg. It becomes a quantitative question when two kings claim 50% fatherhood of one offspring as their heir, or in trying to settle for a 50% ownership of a kingdom as sires. It contrasts with the question when more than 1 egg shares the same genealogy of the sperm. Note: I say this because it's often thought that corporations are individuals, and treat corporations de jure in the same esteem as individuals composing it, that overlooks human ancestry and our history, and politics... Also, I think when we cannot reason further for the progenitor, as in the case for the two kings, the genealogy begins with the mother.</p>
+</li>
+<li>
+<p>Hypothetically, even if the state remains neutral on an individual's aspects such as gender, culture, tradition or religious beliefs, it doesn't seem to omit on moral grounds that these are the identities of groups of people. I would categorize physical items such as a person's ligaments not as a pursuit of the moral good to acquire in all particular cases of severed hands, fingers, or hair strands, but that these are inclusive to identity, even if non-tangible facts such as gender, race, social class, education level, or love are reduced for the lack of having the ability for better understanding that these are identities as well. In a certain sense, lacking this ability is a reduction in itself...</p>
+</li>
+<li>
+<p>New alphabets for pre-existing spoken language and the problems that occur if the spoken language is not phonetic.</p>
+</li>
+<li>
+<p>It seems to me that it's often misinterpreted, the word "Machiavellism," as something more of practice than effect of symbols of allusion of sorts. This particularly relates to old kingdoms that remain dormant surviving through it. Although using Machiavelli himself may be a poor example, anyone born into position of power may experience the effect ascribed to "Machiavellism." "Extending over a broad territory," significant strutures emboding personal meanings to the population have influence on culture who kept through discretion the "Machiavellian" point of view. Certain laws survive along with anachronisms that are arbitrary from a true "Machiavellian" point of view that these anacrhonisms are not merely allegories, but a result of the isolation of the self, and in this sense an unencumbered self is born, and the rebirth of a state. This is particularly true to "old kingdoms" and so "Machiavellism" doesn't seem to prescribe moral relativism that anything goes. However, his expression in achieving it is a different matter, and this is a question of when is something a modern state in distinguishing from meritocracy?</p>
+</li>
+<li>
+<p>In regard the controversy with the "compatibilist picture" claiming autonomy is irreducible and therefore "we need not believe that we or others really are free, in any deep metaphysical sense," the meaning behind it difficult to grasp is that we cannot reduce another individual's conception of the moral good while deliberating our own, I think, and this raises controversies. In fact, others are likely determined by natural causes such as their pursuit of the moral good. When we judge in this intelligible world we need not believe others are really free because they aren't determined by natural causes such as their own conceptions of the moral good, however, through deliberation our understanding allows us to progress our ability to make informed choices by sharing such facts and other conceptions of the sensible world having those ideas derived, from corresponding empirical facts. Therefore, since these are one in the same, it is compatible, the self and relationships with others...  Relational ties are consistent even when "accrued rights and privileges" are duties, a reason, good judgement and a moral not to ignore these as someone else's moral good, or pursuit of the good of their belonging... This ought to be true even in the case of someone's birth, passing it down generations, or the deceased in such case the sensible world no longer exist for the dead, nor the latter contingency assigning obligations. This compatibility is evident every day. We postpone paying taxes, and we pay taxes when we're dead, and something like land an property taxes...</p>
+</li>
+<li>
+<p>I guess the difference in mass between two of the same atoms, one with one more electron has the value of velocity squared and therefore energy, but I think the value has to be very small for it to contribute in total adding up to a whole number integer energy level. I think the values of energy and relative mass is much larger than its velocity so does this mean for electrons the velocity is near 0 or is 0 from our frame of reference? I guess the question is whether energy levels displace electrons at all if it's not ionized. Therefore before it's ionized, is there such thing as an electron prior to it leaving the system in the causal speed limit of 3x10e8 (speed of light) which has velocity in m/s? We don't know where it is, just a probability of where it could be so does that mean that any additive energy such as temperature is just the mass of the atom getting larger in whole number units. I guess my question is about our understanding of the atomic model. Heavier gases push other gases up so other gases gain kinetic energy. In thermodynamics, this isn't the same as hot air balloons where heating the balloon splits gases into lighter things, therefore altering the surroundings where gases get relatively heavier outside the system.</p>
+</li>
+<li>
+<p>For the probability distribution of electrons as wave function, how's it possible to understand the same frame of reference if the velocity equals 0 in considering its displacement arriving at mass equivalence E=mc2? - <a href="https://en.wikipedia.org/wiki/Atomic_orbital" rel="nofollow">https://en.wikipedia.org/wiki/Atomic_orbital</a></p>
+</li>
+<li>
+<p>I think what happened before the Big Bang is what existed as heat and time moving faster, or energy independent of matter. I don't think it requires any matter for the Big Bang to occur. For example, objects in hotter regions move faster so time slows down relative to areas where time move faster, I think...</p>
+</li>
+<li>
+<p>I'm thinking every Big Bang occurs when the universe is stretched to a point where gravitational mass is nothing taking exactly zero energy to cause another Big Bang.</p>
+</li>
+<li>
+<p>I think elements were here prior to it, but the Big Bang could have given the universe momentum...</p>
+</li>
+<li>
+<p>Therefore, wouldn't it take zero energy relative to what's calculated here on Earth for the big bang to occur where gravitational mass is nothing?</p>
+</li>
+<li>
+<p>The amount of energy that's required to cause a fission reaction in a place somewhere distant where there is less gravitational mass given equal volumes of the same element, it's probably less energy relative to what's calculated here on Earth. I could be wrong, though. If we can compress gas, isn't exothermic reaction the opposite of that?</p>
+</li>
+<li>
+<p>What I'm thinking is that the property of carbon is the same elsewhere, but energy required to move an electron from n=1 to n=2 is relative. That's gravitational mass effecting electrons having an influence on the Coulomb force. "This says that the ratio of gravitational to inertial mass of any object is equal to some constant K if and only if all objects fall at the same rate in a given gravitational field. This phenomenon is referred to as the "universality of free-fall". (In addition, the constant K can be taken to be 1 by defining our units appropriately.)" So according to this energy is a variable independent of mass... -<a href="https://en.wikipedia.org/wiki/Mass#Inertial_vs._gravitational_mass" rel="nofollow">https://en.wikipedia.org/wiki/Mass#Inertial_vs._gravitational_mass</a> ...One example of objects falling is heat energy where heavier gases tend to fall below less heavier gases if and only if heat is uniformly distributed throughout.</p>
+</li>
+<li>
+<p>Whatever the ratio of carbon is here on Earth between all the other elements found on the periodic table, 183.9045x10^-42 m/s must be the wavelength signature from a distant galaxy where gravity acts on carbon in having the same gravitational mass, same as here on Earth.</p>
+</li>
+<li>
+<p>Carbon is found on Earth and the atomic mass is 12.01017 amu. If the energy is 0.1080963x10^16 Joules, then 12.01017 amu (carbon) corresponds to 183.9045x10^-42 m/s. If the energy is 89.253x10^16 Joules, then 9.917 kg/mol corresponds to 222.7x10^-45 m/s. m=hc/λc².</p>
+</li>
+<li>
+<p>I think DNA strands for all life forms present today, in concerning their complex structure found no where else in nature, the creation must have needed some laws of physics being a property of dark matter and dark energy is when time, including matter, dark matter and dark energy were compressed somewhere between the Big Bang and Earth’s formation only possible at a specific point in the entire universe. The rest of the universe is full of hydrogen and other things abundantly wasteful in nature. Scientific achievement allowed us to gather long term data. The most powerful argument is that there must be alien life in some distant galaxy, purely by chance in having formed due to the sheer quantity of stars in the observable universe. Therefore we look, gaze, stare, whatever... I want to argue from a simple perspective that we are alone using simple math since science seem destined to a determined future. Einstein said God does not play dice with the universe. The beauty of E=mc^2 is its simplicity. And I will have to rely on cause and effect, the Big Bang theory. We should think from the perspective when the universe was young, that is, before life on Earth when the planet was formed. If and only if all activity in the observable universe is a linear progression so that life progressed congruently throughout, there must be the first planet. I think that is Earth. I know this may sound overly simple. However, the beauty is that we aren’t looking into a sad future, that we didn’t wipe each other out, though it is a possibility, but at least we are one of them. Finally, in the distant future, life forms will no longer be a rarity.</p>
+</li>
+</ul>
+<blockquote>
+<p>So there are certain birth rights in this country. However, this has been violated since birth within specific terms so that the arrangement omitted the essential ability to make informed choices, resulting with one's "legitimate expectations being severely disappointed." There is no freedom. -###</p>
+</blockquote>
+<blockquote>
+<p>If companies pay taxes, there must be an incentive for them to spend whatever the allotted amount to insure basic individual rights as their duty, that I can criticize this ought to take priority over other things among their spending patterns. Simply, it’s better for the state and the relationship with the Federal government in concerning this. From the perspective of the Federal government, it may appear that giving companies the freedom to choose on behalf of others by granting companies freedom to do so <em>as</em> this is a function of governments. However, as citizens, it jeopardizes our relationship with the Federal government. The intrinsic value at stake is the reproductive rights, congruent with individual rights, in concerning how employees are treated fairly, in specific terms allowing sexual monopoly over individuals, and their relationships with the broader arrangements with the rest of the country. I’m from California…
+<a href="https://plato.stanford.edu/entries/justice-distributive/" rel="nofollow">https://plato.stanford.edu/entries/justice-distributive/</a></p>
+</blockquote>
+<blockquote>
+<p>My uncle wrote this: <a href="https://www.scribd.com/document/295353201/Extravagance-and-Authenticity-Kim-Uchang" rel="nofollow">https://www.scribd.com/document/295353201/Extravagance-and-Authenticity-Kim-Uchang</a></p>
+</blockquote>
+<ul>
+<li>
+<p>Reincarnation - There are many life forms on Earth today. We can view them as countably finite. Therefore, we can narrow down the count to 2 of the same species (of any species) by shifting the logic backward, to a hypothetical situation involving no other species. If any new species are born into existence, who has died to assume this new form of life?
+Keeping count, if the total count of species is 3, nothing having died to assume the second species, then there's some overlap.
+If the count started with two, and accumulated so that the total count remains 2 including at least 2 or more different species, something must have been conserved in nature, whether it’s through creation or evolution in order to proliferate.</p>
+</li>
+<li>
+<p>Plato - Someone at the other end of the world communicates to Plato that during the day he wrote during the night. Plato looks up at the moon and it's round.</p>
+</li>
+<li>
+<p>Kantian supreme moral principle... collection of individual wills.</p>
+</li>
+<li>
+<p>From my experience, people have difficulty in distinguishing evidence from a proof. And dictionary definition is little to no help.</p>
+</li>
+<li>
+<p>John Rawls - The veil of ignorance is a thought experiment. For a just society, (well...  maybe not a just society) everyone needs the same starting place, from where at this hypothetical position an individual’s contingencies such as facts, natural abilities, inclinations, and social class are “omitted,” or rather that we ought to be ignorant of these empirical facts. Rawls makes a powerful argument that such facts are arbitrary from a moral point of view. According to Michael Sandel,  however, criticism against this is that we are to certain extent born into families and other facts that we have no choice over, therefore we are mired in these contingencies. <a href="https://en.wikipedia.org/wiki/Veil_of_ignorance" rel="nofollow">https://en.wikipedia.org/wiki/Veil_of_ignorance</a></p>
+</li>
+<li>
+<p>Note: To clarify, the marriage of the two arguments is that arbitrary facts ought to be evaluated, in essence a person's ability in doing so is also a part of these contingencies.</p>
+</li>
+<li>
+<p>Empirical</p>
+</li>
+<li>
+<p>Morality polices itself</p>
+</li>
+<li>
+<p>How technology influences this in a transparent world</p>
+</li>
+<li>
+<p>Shared perspective</p>
+</li>
+<li>
+<p>a priori</p>
+</li>
+<li>
+<p>If certain theories existed then, it must also exist today, transcending across individuals and down generations.</p>
+</li>
+<li>
+<p>In Kantian sense, one imposes moral law onto oneself.</p>
+</li>
+<li>
+<p>I want to address the two worlds antagonizing relationship between personal theory and the empirical world.</p>
+</li>
+<li>
+<p>There’s a chronological gap between events described in historical texts and personal theory in practice today.</p>
+</li>
+<li>
+<p>A person may have personal values imposing onto traditional symbolic meaning, therefore we can only be sure that we share the perspective in theory only. For example, we weren’t there when Jesus died. (In this sense, this should be held to the same degree of respect to "scientific" theories.)</p>
+</li>
+<li>
+<p>I think this distinguishes private prayer, …”Hallowed be thy name…” and not in the sense that it’s secret, but in terms of personal. That is without doxology - <a href="https://en.wikipedia.org/wiki/Lord%27s_Prayer" rel="nofollow">https://en.wikipedia.org/wiki/Lord%27s_Prayer</a></p>
+</li>
+<li>
+<p>Also, <a href="https://en.wikipedia.org/wiki/Book_of_Common_Prayer" rel="nofollow">https://en.wikipedia.org/wiki/Book_of_Common_Prayer</a></p>
+</li>
+<li>
+<p>An individual imposes personal values, new or old, changing the meaning of a symbol</p>
+</li>
+<li>
+<p>Religion as a way of life, and not just... (this is who they are)</p>
+</li>
+<li>
+<p>Updating, integration and what values to keep</p>
+</li>
+<li>
+<p>Human autonomy - the Bible has moral content, but doesn't contain moral law. (on the surface  this may sound like a war against the Bible, but it isn't). Search "personal autonomy" <a href="http://www.iep.utm.edu/autonomy/" rel="nofollow">http://www.iep.utm.edu/autonomy/</a></p>
+</li>
+<li>
+<p>Note: The occurring events from the perspective of an author is arbitrary from a moral point of view regardless of “the agent’s idea of the moral good.” According to this insight, a person is a Christian not necessarily because of the 10 Commandments, for example. It’s also important to think about Kant’s practical deliberation. Also, a person does not need to be a Catholic to pray the Rosary. <a href="https://plato.stanford.edu/entries/kant-moral/" rel="nofollow">https://plato.stanford.edu/entries/kant-moral/</a></p>
+</li>
+<li>
+<p>Autonomous society</p>
+</li>
+<li>
+<p>Voluntary conception of the self</p>
+</li>
+<li>
+<p>Investment through voluntary means</p>
+</li>
+<li>
+<p>Dignity is inviolable as individuals are not means to an end, but ends themselves</p>
+</li>
+</ul>
+<blockquote>
+<p>Posted 9/18/2017</p>
+</blockquote>
+<blockquote>
+<p>Pope Benedict XVI - “He was originally a liberal theologian, but adopted conservative views after 1968.[3] His prolific[4] writings defend traditional Catholic doctrine and values. During his papacy, Benedict XVI advocated a return to fundamental Christian values to counter the increased secularisation of many Western countries. He views relativism's denial of objective truth, and the denial of moral truths in particular, as the central problem of the 21st century. He taught the importance of both the Catholic Church and an understanding of God's redemptive love.[5] Pope Benedict also revived a number of traditions, including elevating the Tridentine Mass to a more prominent position.[6] He strengthened the relationship between the Catholic Church and art, promoted the use of Latin,[7] and reintroduced traditional papal garments, for which reason he was called "the pope of aesthetics".[8] He has been described as "the main intellectual force in the Church" since the mid-1980s.[9]” - <a href="https://en.wikipedia.org/wiki/Pope_Benedict_XVI" rel="nofollow">https://en.wikipedia.org/wiki/Pope_Benedict_XVI</a></p>
+</blockquote>
+<p>...Because moral relativism means anything goes.</p>
+<p>I  wrote this essay.</p>
+<p>A Question of Ethics</p>
+<pre><code>Whatever the books on Hinduism, Buddhism, and Christianity offers must target an audience seeking to know, and seeking to ease the “soul”(Augustine 17).&nbsp; So, in order to seek what is healthy, we need a model basing on what we are.&nbsp; We may have often been presented with textbooks containing homogenized knowledge, chunks that can sometimes be categorized “religion,” which described inside their covers a grandiose elucidation on what is human.&nbsp; Often, we seek this particular knowledge when we are in dis-ease, to learn the coping methods of other people and their religion, but I would argue that “dis-ease” and “corruption” are linked directly to the individual and are related symptoms stemming from personal issues, thus, “religions” cannot provide solutions.&nbsp; One way of underpinning this argument would be to view religious figures, such as the Buddha and St. Augustine, as persons with petty issues of their own and understanding that the religious ethics (solutions) that work for them do not work necessarily for us.
+We would agree with the Buddha’s “Noble Truth” of human suffering by understanding it objectively through recognition of suffering in others.&nbsp; An example of this is “objective diagnosis.”&nbsp; It appears ambiguous, the Buddha’s own suffering in the midst of all the disturbed human condition beyond his “palace walls”(Keown 21).&nbsp; However, he is too young and naïve at this point, and this is symbolic in context of innocence, the lack of knowledge about human suffering he then only innocently discovers it as he calls it, a “realization.”&nbsp; He was not the one to suffer just yet, so it is very clear that when we accept his teachings, then we are applying the notion of suffering onto ourselves while adopting other problems, just as the Buddha’s acknowledgement of suffering in others through “objectively” understanding it.&nbsp; How can “religion” provide solutions, when in actuality, it gives us even more problems, that is, other problems when we justify it objectively?&nbsp; In the same effect, the Buddha, shortly after gaining consciousness of suffering, he began practicing “austerities”(Keown 21).&nbsp; Again, a ‘healthy’ human being (what is human) is not defined objectively, deduced from the suffering in the world, but would be understood better from the disturbed or dis-eased human condition that is the relevant personal issues of an individual person.&nbsp; Thus, personal issues could be the empirical foundation of ethics.
+How in particular are the individual person’s problems – and deeply personal at that?&nbsp; It is evident in the types of questions they ask according to their assumed particular dis-ease.&nbsp; St. Augustine states: “I intend to remind myself of my past foulnesses and carnal corruptions, not because I love them but so that I may love you, my God.”&nbsp; When evil and corruption challenges the faith in God, one mentions an “art of recollection”(Augustine 24).&nbsp; So, how in particular are personal issues?&nbsp; This is evident when we compare: St. Augustine struggles quite a bit debating back and forth regarding his particular human condition (dis-ease) – his questionable faith – opposed to someone who starves seeking immediate hunger relief.&nbsp; Now I ask whether it is the same kind of suffering between these two individuals.&nbsp; In this case, we can view St. Augustine’s questions as an item of luxury.&nbsp; Similarly, it is ironic that a prince, such as the young Buddha seeks “austerities.”&nbsp; Does this make any sense?&nbsp; The young Buddha does not suffer unconditionally, but suffer at his own will, which persuades me to think that it is more a personal pursuit compared to suffering from unconditional hunger.&nbsp; Questions and solutions revolve around personal issues in that they would ask questions and seek answers according to the particular worldview of their assumed human condition.&nbsp; We must not be reeled in by these types of dangerous questions, and most certainly not ask questions regarding dis-eases that we do not have.&nbsp; Otherwise, we would end up with solutions to problems that we do not have and then it will not make any sense.&nbsp;
+These immediate solutions (religious ethics) are more apparent when we experience foreign religions.&nbsp; Christian practices such as “faith” ignores the “society as a whole”(Ford 19). &nbsp; Our superficiality in comprehending only actions during religious rituals prevents us from involving ourselves to a “community as a whole” because the actions will seem unnecessary to our particular life conditions.&nbsp; As an example, a person seeking hunger relief will not debate about faith, but rather need to satisfy his immediate symptom, hunger.&nbsp; This hungry person being foreign to Christianity, it would seem useless to adopt the religion, in this particular situation.&nbsp; The unfamiliarity in religious rituals might make us giggle or interpret it as ridiculous or something merely intriguing, and misunderstand the intangible concepts justifying ethical actions.&nbsp; In other words, it is hard to grasp the metaphysics underlying ethical actions because we lack similar personal issues, and ponder: What do ethical actions justify?
+How the world religions such as “Hinduism,” “Buddhism,” and “Christianity” can be a solution to human dis-ease is a widely accepted idea.&nbsp; How can religion in this case be a solution to a collective society as a whole?&nbsp; The problem would be the popular false notion of “religion” to the mass of people and their imminence of applying onto oneself the problems objectively that lie beyond their particular boundaries of their personal issues, just as the Buddha’s aforementioned irony.&nbsp; As mentioned earlier, Buddhism adopts the suffering in common. This may seem off the subject, but the idea of personal issues being the backbone of religion will be evident once we contrast Gandhi’s satyagraha to the solution of mainstream religions; it will become clear when we look at the difference between Gandhi’s solution and solution that targets the ‘general’ population.
+Gandhi’s practical solution to suffering as a scientific one that “experiments with truth” is misleading.&nbsp; Gandhi’s distinctive methods of satyagraha contrast with the Buddha’s objective diagnosis.&nbsp; Let me explain.&nbsp; Bondurant claims that Gandhi “experiments with truth,” but also mentions that Gandhi’s methods are “a transformation of traditional concepts in such a way that only the symbols remained familiar.”&nbsp; It seems to me that Gandhi’s practical solution to suffering stemmed from something deeper than mere human suffering.&nbsp; His “dis-ease” with the traditional moral values is transformed through satyagraha to satisfy one’s personal issues (“truth”) abandoning the “symbols” now useless.&nbsp; This is where he did an absolutely brilliant job in providing us a method where we can get away with solutions to our individual issues.&nbsp; He could have been very keen to understand that what works for one person would not work for another, and provided us a method that cures the particular individual!&nbsp; Thus, his method would not appear “in terms of theory or of practical master-planning”(Bondurant 7).&nbsp; He appears as a “practical philosopher” justifying his issues. Thus, satyagraha distinguishes particular dis-ease from the common dis-ease.
+Now, when we consider religions of mainstream value, such as Buddhism, Hinduism, Christianity, we cannot consider just a single individual, but rather the collective community.&nbsp; This would be complicated with the “dynamism” in religious cultures along with the innumerable persons in dis-ease.&nbsp; We cannot fully understand Hinduism, according to Parish, unless we are immersed in the dynamic Hindu culture.&nbsp; According to Parish, every culture “contains these dynamic possibilities within itself, since culture is the historical product of human thought and action.”&nbsp; In other words, we cannot define what means to be a human being in a homogenized formula because the possibilities are too great to comprehend, and even large texts of substantial lengths will not justify the diverse interpretation on what is human through “elucidations”(Augustine 71).&nbsp; Any attempt would result in shame and it is sacrilegious – and in that we become our own critics to know what is human.&nbsp; More specifically, we merely assume to know can be our own solutions to our personal issue, our dis-ease.
+In this essay I have described two types of “dis-eases.”&nbsp; There is the dis-ease assumed by mainstream (common) “religions,” and a more specific dis-ease belonging to a particular individual.&nbsp; For analytical purposes, distinguishing the two dis-eases helps us understand more clearly on what can be a ‘healthy’ human, but it complicates ethics in context.&nbsp; According to Parish, the definition of human being is diverse and dynamic.&nbsp; The problem is also related to how different people view the idea of a ‘healthy’ human being.&nbsp; For an example, one person’s version of suffering would be different from another.&nbsp; It seems to me that ethics are concerns of something beyond basic needs as hunger.&nbsp; Ethics tends to lead us into the complexities of modernity.
+What is “modernity?”&nbsp; It is something unnecessarily challenging pre-existing moral values.&nbsp; Modernity is a foreign particularity not accepted as a part of Dharma: something beyond the working moral system that requires caution.&nbsp; The problem is that we find modernity as a part of totality of new and fonder values, but if we were to remove mainstream religions (challenged moral values) from this context, it is not such a crisis.&nbsp; An individual might find pre-existing moral values useless not pertaining that individual.&nbsp; How are ethics useful in solving any issues in this context when it is dissected into boundaries, and these boundaries are barriers that do not compromise to our needs and grow away from us, leaving our personal issues unsatisfied?&nbsp; Anyone bold enough to challenge this would be a “nuisance”(Bondurant 165).
+There is a barrier restricting penetration of particular boundaries that discriminates new values or other ones.&nbsp; I cannot see how we can possibly adopt new values that do not work for us.&nbsp; Ethics seems to be structured in layers: there are conservative boundaries shaping from religion, individual, and the “soul’s anguish”(Bondurant 166).&nbsp; We consider the “dynamism” in this interaction, but we fail to see that suffering is not homogenized and cannot be solved by “religions.”&nbsp; Thus, a person may get a stronger sense of ethics (solutions) by experiencing the similar life conditions and experience of a group in common, and register how one’s own genuine experience contrasts a society with a common dis-ease.
+However, “religion” works, if people are persuaded to believe that they are common, facing a common enemy, such as “Evil”(Ford 68).&nbsp; Such religious notions as “suffering” and “evil” is in favor of its particular religion, and it is beneficial for its ambiguity; we can interpret Evil in many ways in that anything challenging faith is Evil.&nbsp; Thus, it brings people together to believing that they have a common symptom.&nbsp; This may work for a larger, tenacious group pacing slower in adapting to what it really needs.&nbsp; However, we are individuals with personal issues needing solutions of our own.&nbsp; So, I can now safely state that “religion” is obviously a grand method of constructing a ‘strawman-opponent’ that can be easily struck down. Religion attempts to impress upon people to have a common dis-ease, but leaves personal issues unsatisfied.&nbsp; How does “religion” provide us with any substantial solutions?&nbsp; Religion tends to avoid significant problems, but express dis-ease and corruption with immediate structured solutions to foreign dis-eases.
+</code></pre>
+<blockquote>
+<p>Lately, I've realized that I'm living this... state of nature and assuming societies seamlessly ..
+“Otherwise what awaits us is a "state of nature" that closely resembles civil war – a situation of ... powers, when the basic assumption is that we all share the same entitlements? ... Society was divided religiously, economically, and by region.” <a href="http://www.iep.utm.edu/hobmoral/" rel="nofollow">http://www.iep.utm.edu/hobmoral/</a></p>
+</blockquote>
+<blockquote>
+<p>This seems to be regional, form of experience, extreme individualization, isolation, proximity, at least two or more economic point of views, shared entitlement, and consumption... I need time to gather my thoughts...</p>
+</blockquote>
+<blockquote>
+<p>Considering the size of the human heart throughout it’s development, there must be a corresponding signature for this… (many to 1, or 1-to-1) Heartbeat signature is governed by natural law (frequency) ever since birth that must always correspond to the time we all share in the universe so that this satisfies a superset of time. Given any group of 100,000 humans sharing the same age for the sake of the physical size of the human heart, there must also be at least two or more people that share the same heartbeat frequency… Greater than 2, less than 100,000.</p>
+</blockquote>
+<blockquote>
+<p>What find interesting is that there must be a limit to time at the universal scale, so that there must be a superset of time which serves as a container and we are using math to calculate time that corresponds to a subset of time derived from it… We live in a subset of time.</p>
+</blockquote>
+<blockquote>
+<p>Two people can’t navigate one body, down to the molecular level, it’s how the human brain works... like a CPU
+...Also, it’s not possible to program culture shorter than the time it takes to live through it. What I mean is it's not possible to program culture in a shorter amount of time than it takes to live through it...</p>
+</blockquote>
+<blockquote>
+<p>I've been thinking why the human brain probably is not mysterious... It has to do with how language, the most basic kind is mapped out with 1-to-1 correspondences, so for example, when someone senses something like pain or pleasure for any particular region of the human body, it's not mapped out randomly when it's learned. So this correspondence is probably fixed for everyone, the nerve path to the brain region. So one syllable of sound has its place in the brain, the same place for everyone. The reason why I think this is interesting is because when something is learned it's not some random place in the brain, the shortest route on availability. So for every thought, or anything a person can feel, there is a pulse associated with the brain activity. So the same frequency would oscillate that same, particular, brain region fixed for any person, for every person.</p>
+</blockquote>
+<blockquote>
+<p>I think it’s impossible to time travel (living things) because even if you go through a wormhole you’re going to be old at the other end. Plus, all food and sustenance rotten.  Unless time has nothing to do with space/distance, so that time is a subset of something else. How do you get a subset of infinity? To be clear I think my question is how do you get a subset of time from infinity that corresponds to this…
+So, light from carbon, light from nitrogen, light from carbon, etc, convert them to frequency to find what element. I doubt morse code is possible, if it is it's not from the origin so that even sending bits of information wouldn't make any sense, since time shares the same origin at least. Problem solving using light from a distant star to know what element it's composed, mass/frequency of Earth, the more massive the object vibrating less, etc... So I think Planck's constant is in there and it's important. <a href="https://simple.wikipedia.org/wiki/Planck_constant" rel="nofollow">https://simple.wikipedia.org/wiki/Planck_constant</a></p>
+</blockquote>
+<blockquote>
+<p>I think that means it requires very little to no time to get old fast (wormhole). So this solves the duality problem, and time dilation?</p>
+</blockquote>
+<blockquote>
+<p>So there is a wormhole, and my question is, in this particular case what happens to time? Is time compressed? If time is compressed, then the result is the same as I mentioned, I think… If there is time dilation, then…</p>
+</blockquote>
+<blockquote>
+<p>Two-slit experiment... So far I think there is a problem with the experiment itself which doesn’t correspond to the assumption or hypothesis the experiment is expected to yield. So I think it has to do with accuracy and precision which are not the same, for example, something can be accurate, but not precise. 1/1, 1/2, 2/2, 1/3, 2/3, 3/3, and so on… Some of the light in terms of frequency, adding up to energy and mass is absorbed by the camera, detector, or another slit, since for a detector to work there must be some energy transfer. Therefore, from observation at least, the slit, or a detector share the same property influencing the result. I think examining different accumulation of atom by mass is important. I’m not sure if the accumulation is the same or different as the "end" isn't determined from the perspective of probability. I think it has to do with ratios, and acceleration. I think the detector “acts” as another slit. I need to take a look at "redshift," as it’s a different frequency of light, but I don't think it matters much in this experiment. What matters are whole numbers, for example, how may cycles in a frequency for a summation of a whole number…</p>
+</blockquote>
+<ul>
+<li>
+<p><a href="https://atom.io/" rel="nofollow">https://atom.io/</a> &lt;3</p>
+</li>
+<li>
+<p><a href="https://jujucharms.com" rel="nofollow">https://jujucharms.com</a> &lt;3</p>
+</li>
+<li>
+<p>A very, very important message from Apple Inc. [02/16/2016]: <a href="http://www.apple.com/customer-letter/" rel="nofollow">http://www.apple.com/customer-letter/</a></p>
+</li>
+<li>
+<p>Headlines failed to capture Bill Gates' views, and he clarifies in this video: <a href="https://www.youtube.com/watch?v=EbVFRL-qA_E" rel="nofollow">https://www.youtube.com/watch?v=EbVFRL-qA_E</a> Also, read more at: <a href="http://recode.net/2016/02/22/bill-gates-is-backing-the-fbi-in-its-case-against-apple/" rel="nofollow">http://recode.net/2016/02/22/bill-gates-is-backing-the-fbi-in-its-case-against-apple/</a></p>
+</li>
+<li>
+<p>What privacy means according to Apple: <a href="http://recode.net/2016/02/21/heres-what-steve-jobs-had-to-say-about-apple-and-privacy-in-2010/" rel="nofollow">http://recode.net/2016/02/21/heres-what-steve-jobs-had-to-say-about-apple-and-privacy-in-2010/</a></p>
+</li>
+<li>
+<p>Tim Cook is the man: <a href="http://abcnews.go.com/WNT/video/exclusive-apple-ceo-tim-cook-sits-david-muir-37174976" rel="nofollow">http://abcnews.go.com/WNT/video/exclusive-apple-ceo-tim-cook-sits-david-muir-37174976</a></p>
+</li>
+<li>
+<p>I wrote the script for this: <a href="http://go.juniper.net/us/en/index.html?sectors=Enterprise&amp;program=DataCenter&amp;campaign=Cloud&amp;aoi=Virtualize&amp;stage=Education&amp;assetname=A2&amp;cid=701C0000000rYg7&amp;LNS=AMER#" rel="nofollow">http://go.juniper.net/us/en/index.html?sectors=Enterprise&amp;program=DataCenter&amp;campaign=Cloud&amp;aoi=Virtualize&amp;stage=Education&amp;assetname=A2&amp;cid=701C0000000rYg7&amp;LNS=AMER#</a></p>
+</li>
+<li>
+<p><a href="https://drive.google.com/file/d/0BxT_0498se4GQXc5cjZlTXpYajQ/view?usp=sharing" rel="nofollow">https://drive.google.com/file/d/0BxT_0498se4GQXc5cjZlTXpYajQ/view?usp=sharing</a></p>
+</li>
+</ul>
+<blockquote>
+<p>I think there is the rumination about IoT mainly with what’s happening with it.</p>
+</blockquote>
+<blockquote>
+<p>Some traditional data formats probably won’t change as much. If you consider legal documents or employment applications that are also used for gathering data, those won’t change as much or influence much in adding new value in a certain sense.</p>
+</blockquote>
+<blockquote>
+<p>Again, there might be another paradigm shift now that to build something useful it requires reassessing
+all the data out there to create meaningful tools in order tap in, and to accentuate new value from raw data as insightful things tend to bubble up from doing that. Therefore, rather than having the software that creates data which seems to be the traditional vision of how things progress, mining for the data out there and building tools for it will be a better approach probably. So in this sense software is becoming arbitrary from a standpoint of already having data, since “Big Data” is the main source of value, and there are many things available for discovery.</p>
+</blockquote>
+<blockquote>
+<p>Before, programmers with vision built software which generated all this data, if I’m not mistaken. Today, data is in abundance and it will take different analytic skills to assess what the data is for and to make sense of its value in order to build software around that. Things have turned around because of IoT... I mean, when 2 or more devices are connected, what is the data for? Obviously the software is for generating data, but think about this in reverse. The relationship between devices are clear, but relationships alone tell us nothing about the variables and I think it's left for users to define their values.</p>
+</blockquote>
+<p>Technology is cultural &amp; it's good legalism.</p>
+<p>Online Anonymity is the closest thing we have comparably to John Rawls' Veil of Ignorance, a thought experiment. Facts such as race, gender, social or economical background is arbitrary from a moral point of view. Anonymity allows us to gather on voluntary terms populating a collection of individual wills to form online cultures based purely on interests. If online privacy is at stake, anonymity is priceless.</p>
+<blockquote>
+<p>Source code is written in PHP and Javascript. It requires MySQL Database.</p>
+</blockquote>
+<blockquote>
+<p><b style="color:#000;background:#66ffff">CloudOsys</b> is a PHP file manager software, backend coding written in PHP and Javascript that allows your visitors to upload files such as media content directly to your website, but also supports other file types. File sharing technology is built-in enabling your users to post comments on, and <em>share photos, videos and music</em> with ease. This application has a low learning curve and that is good because users will not have to spend much time figuring out anything new.</p>
+</blockquote>
+<blockquote>
+<p>The script simulates a virtual desktop environment which renders through any modern browser, featuring rich user interface in Javascript so that users may interact with files by drag and drop. This script is for you to provide your own online file sharing "Webware" application to form your own online community.</p>
+</blockquote>
+<blockquote>
+<p>It works with other APIs to search files in the Cloud and able to attach comments on files linking them to meta data about where those files are on the internet, or onto other users within a network through the software. "Big Data" is the natural environment of the internet and it really is about building around data with the advantage of arbitrary, Cloud endpoints.</p>
+</blockquote>
+<blockquote>
+<p>This script is for you to provide your own online file sharing web application and to offer SaaS.</p>
+</blockquote>
+<ul>
+<li>
+<p>Homepage: <a href="http://www.cloudcpu.net/" rel="nofollow">http://www.cloudcpu.net/</a></p>
+</li>
+<li>
+<p>Source Code: <a href="https://code.google.com/archive/p/cloudosys/" rel="nofollow">https://code.google.com/archive/p/<b style="color:#000;background:#66ffff">cloudosys</b>/</a></p>
+</li>
+<li>
+<p>What is Cloud Computing? Read more at: <a href="http://www.examiner.com/article/cloud-computing-3" rel="nofollow">http://www.examiner.com/article/cloud-computing-3</a></p>
+</li>
+<li>
+<p>Important information about internet privacy and IoT: <a href="http://www.theglobeandmail.com/report-on-business/rob-commentary/how-we-can-maintain-privacy-in-the-era-of-the-internet-of-things/article24700062/" rel="nofollow">http://www.theglobeandmail.com/report-on-business/rob-commentary/how-we-can-maintain-privacy-in-the-era-of-the-internet-of-things/article24700062/</a></p>
+</li>
+<li>
+<p>A very, very important message from Apple Inc. [06/20/2015]: <a href="https://www.apple.com/privacy/" rel="nofollow">https://www.apple.com/privacy/</a></p>
+</li>
+<li>
+<p>"Estimates of the economic value that the Internet of Things will generate range from $300 billion to $19 trillion." Read more at: <a href="http://data-informed.com/webinar-perfect-storm-data-cloud-internet-things-navigate-challenges-capitalize-opportunity/" rel="nofollow">http://data-informed.com/webinar-perfect-storm-data-cloud-internet-things-navigate-challenges-capitalize-opportunity/</a></p>
+</li>
+<li>
+<p>"Big data has even bigger potential" <a href="http://hvrd.me/Tvfoi" rel="nofollow">http://hvrd.me/Tvfoi</a></p>
+</li>
+</ul>
+<p><img src="https://camo.githubusercontent.com/256d4dbbc23060d8f08e61c93e4c6023d353d3b0/687474703a2f2f636c6f75646f7379732e736f6674776172652e722d74742e636f6d2f73637265656e2f66756c6c2f37633833346163612d613865362d343934392d613232352d343538666630363635666131" alt="" data-canonical-src="http://cloudosys.software.r-tt.com/screen/full/7c834aca-a8e6-4949-a225-458ff0665fa1"></p>
