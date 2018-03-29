@@ -1,3 +1,7 @@
+<blockquote>
+<p>I don't think there is a surface on an electron bound atom if the frequency threshold is too small or too large.</p>
+</blockquote>
+
 * Fermat wrote that he had "assuredly found an admirable proof of this..." https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
 
 > I guess if you want to marry philosophy and math, math is good at telling us the _relationship_ between things, but tells us nothing meaningful what that thing is... So lawyers and philosophers for the win?
