@@ -1,3 +1,5 @@
+> Note: I think there might have been $_POST variables, 9,957 + and maybe some identifier exceeded the default character limit of 10,000? https://www.vbulletin.com/forum/forum/vbulletin-4/vbulletin-4-questions-problems-and-troubleshooting/399617-how-do-you-increase-the-number-of-characters-you-can-post-post-length However, I don't know why it was verified before the DB update, meaning splitting before and that it was saved at all... Unless the texts are looped through for each 10,000 so there might have been two chunks from the server's side that are added dynamically... that might explain the 43?
+
 * Fermat wrote that he had "assuredly found an admirable proof of this..." https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
 
 > I guess if you want to marry philosophy and math, math is good at telling us the _relationship_ between things, but tells us nothing meaningful what that thing is... So lawyers and philosophers for the win?
