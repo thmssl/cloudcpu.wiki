@@ -1,3 +1,5 @@
+> If all objects fall at the same rate, a rocket with limited fuel will travel upwards faster than it takes to fall. If the fuel doesn't run out it it will never fall.
+
 * Note: I think we're all electrical puppets.
 
 > Do you know how much light is required to move someone back in terms of mass? It's interesting, when an unsuspecting person is flashed by a light source, they react to it, something about the sudden-ness that small photons (weighing very little) of light can "move" or "push" someone weighing the size of a human (in a gravitational field)... I think since mass is energy, it doesn't take much to displace the same thing, because it's of the same thing...
