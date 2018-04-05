@@ -1,9 +1,3 @@
-> Margin of error doesn't correspond to when, to time. Therefore, this graph doesn't correspond to supply (when) or demand (when)... In short, it's disjunct. https://en.wikipedia.org/wiki/Supply_and_demand
-
-> I think there's no such thing as a parabola, and so the quadratic formula is a human construct based on legal agreements tediously arranged, and also the stock market exchange doesn't fluctuate in a parabola. I don't understand how a universally constant 3rd dimension effect supply and demand curve. https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
-
-> I don't think gravity exists in 2D. So I don't think parabola's exist in 2D. So I'm not sure if that variable a, where y = ax^2 is not actually curve represented in 2D, but the z coordinate, or third dimension squeezed into a flat space. So the real line is actually straight and not a curve. So I don't think there actually is a curve and that anything that has to do with parabolas are incorrect. It's really a 3-dimension of something represented in 2-dimension, so although the ratios may be correct, nothing looks like that in reality. I'm not sure, but I have to think about this. Billiard balls all travel in a straight line regardless of speed. The newtonian thing is correct, because the cannon ball travels just like a pool ball, but the ground is reduced relative to constant gravity. https://en.wikipedia.org/wiki/Parabola
-
 * Note: I think we're all electrical puppets.
 
 > Do you know how much light is required to move someone back in terms of mass? It's interesting, when an unsuspecting person is flashed by a light source, they react to it, something about the sudden-ness that small photons (weighing very little) of light can "move" or "push" someone weighing the size of a human (in a gravitational field)... I think since mass is energy, it doesn't take much to displace the same thing, because it's of the same thing...
