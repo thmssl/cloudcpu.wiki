@@ -1,3 +1,5 @@
+> Do you know how much light is required to move someone back in terms of mass? It's interesting, when an unsuspecting person is flashed by a light source, they react to it, something about the sudden-ness that small photons (weighing very little) of light can "move" or "push" someone weighing the size of a human (in a gravitational field)... I think since mass is energy, it doesn't take much to displace the same thing, because it's of the same thing...
+
 * Note: Brain function corresponds to fluid dynamics.
 
 > "To divide a cube into two cubes, a fourth power, or in general any power whatever into two powers of the same denomination above the second is impossible, and I have assuredly found an admirable proof of this, but the margin is too narrow to contain it." - Pierre de Fermat (1601?-1665)
