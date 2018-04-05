@@ -1,4 +1,4 @@
-> Margin of error doesn't correspond to when, to time. Therefore, this graph doesn't correspond to supply (when) or demand (when)... https://en.wikipedia.org/wiki/Supply_and_demand
+> Margin of error doesn't correspond to when, to time. Therefore, this graph doesn't correspond to supply (when) or demand (when)... In short, it's disjunct. https://en.wikipedia.org/wiki/Supply_and_demand
 
 > I think there's no such thing as a parabola, and so the quadratic formula is a human construct based on legal agreements tediously arranged, and also the stock market exchange doesn't fluctuate in a parabola. I don't understand how a universally constant 3rd dimension effect supply and demand curve. https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)
 
