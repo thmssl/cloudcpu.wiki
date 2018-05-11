@@ -1,3 +1,5 @@
+* When I say that moral content doesn't correspond to moral law, I can also describe that moral law isn't compatible with the "essential nature" of these animals in regard how they are kept - https://financialtribune.com/articles/environment/74936/animal-abuse-bill-ready-for-reconsideration It's hard to say that these animals in their own nature live according to the same moral content described by and arranged by humans, even if these animals share some co-domain, meaning that they live next to us. I focus my attention on why this would mean mistreatment, and why they don't deserve this even though they are not humans.
+
 Gridlock - https://en.wikipedia.org/wiki/Gridlock
 
 * Note: I think we're all electrical puppets.
