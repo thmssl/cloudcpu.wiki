@@ -1,4 +1,4 @@
-* The change in flux must be different for camshaft sensors in cars due to weakened magnetism in the magnets inside the camshaft sensors. -https://www.youtube.com/watch?v=nGQbA2jwkWI
+* The change in flux must be different for camshaft sensors in cars due to weakened magnetism in the magnets inside the camshaft sensors. -https://youtu.be/nGQbA2jwkWI?t=695 11:35 (change in the magnetic field that produces current) 
 
 Note: "Several factors can weaken the magnetism in a magnet. If a magnet is stored close to heat, strong electrical currents, other magnets, or radiation, it can lose its strength. Additionally, high humidity can corrode neodymium magnets." - http://www.cmsmagnetics.com/basics.php
 
