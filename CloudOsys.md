@@ -1,4 +1,4 @@
-* The change in flux must be different for camshaft sensors in cars due to weakened magnetism in the magnets inside the camshaft sensors. -https://youtu.be/nGQbA2jwkWI?t=695 11:35 (change in the magnetic field that produces current) 
+* The change in flux must be different for camshaft sensors in cars due to weakened magnetism in the magnets inside the camshaft sensors. -https://youtu.be/nGQbA2jwkWI?t=695 11:35 (change in the magnetic field that produces current) Because the atoms must have changed orientation (polarity) therefore the surface area of the magnet has changed, canceling out some magnetism, and this corresponds to the angle gap of the cam phaser, that's the magnetic field.
 
 Note: "Several factors can weaken the magnetism in a magnet. If a magnet is stored close to heat, strong electrical currents, other magnets, or radiation, it can lose its strength. Additionally, high humidity can corrode neodymium magnets." - http://www.cmsmagnetics.com/basics.php
 
