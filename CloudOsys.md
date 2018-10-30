@@ -1,3 +1,5 @@
+* The thing about using oil pressure is that oil pressure drops when it gets hot/lean. Volts/EMF is certain. I've heard professional racers talk about that vq35de loses power when the engine gets hot. One solution is a bigger oil cooler to keep the temperature more steady, but I think the bigger underlying problem is how magnets are made with alloy to a precise point of threshold temperature when it looses magnetism. That's how rice cookers work. When the rice is done, the magnet gets heated to the point where it drops the switch.
+
 * I guess the maximum value can be known in advance by how many volts the coil is feeding or taking away from the battery, that's the part in the lecture for converting it into flux change... That's to know exactly what the camshaft is doing, apart from just oil pressure and the camshaft phaser gap it fills.
 
 * I think velocity depends on the path so Faraday has some kind of velocity while the other guy has 0 velocity.
