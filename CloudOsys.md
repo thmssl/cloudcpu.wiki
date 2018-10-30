@@ -1,3 +1,5 @@
+* I guess the maximum value can be known in advance by how many volts the coil is feeding or taking away from the battery, that's the part in the lecture for converting it into flux change...
+
 * I think velocity depends on the path so Faraday has some kind of velocity while the other guy has 0 velocity.
 
 Note: The solenoids, possibly made in China seem to work well, although the surface could have been machined flatter. There were scratches and small dents evenly throughout where the solenoid housing meets the engine head. However, they seem to work well. I plan to clean clean the OEM ones by disassembling it, and maybe replace the spring inside.
