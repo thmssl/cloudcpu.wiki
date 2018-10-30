@@ -1,3 +1,5 @@
+* I think velocity depends on the path so Faraday has some kind of velocity while the other guy has 0 velocity.
+
 Note: The solenoids, possibly made in China seem to work well, although the surface could have been machined flatter. There were scratches and small dents evenly throughout where the solenoid housing meets the engine head. However, they seem to work well. I plan to clean clean the OEM ones by disassembling it, and maybe replace the spring inside.
 
 * It would be nice to add a little on/off button to send a signal to tell the ecu to increase the lift duration to increase power, maybe, or to save mileage. The ECU can be reprogrammed by rewriting it and adding some code in the loop. 
