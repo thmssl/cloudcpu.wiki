@@ -1,3 +1,5 @@
+Note: The solenoids, possibly made in China seem to work well, although the surface could have been machined flatter. There were scratches and small dents evenly though out where the solenoid housing meets the engine head. However, they seem to work well. I plan to clean clean the OEM ones by disassembling it, and maybe replace the spring inside.
+
 * It would be nice to add a little on/off button to send a signal to tell the ecu to increase the lift duration to increase power, maybe, or to save mileage. The ECU can be reprogrammed by rewriting it and adding some code in the loop. 
 
 This is a little different, I think for the inductive type, a constant voltage feed is required to get a higher voltage signal, not the binary kind described here: https://www.linkedin.com/pulse/inductive-hall-effect-rpm-sensors-explained-kiril-mucevski ...This appears to be a coil to me: https://www.z1motorsports.com/front-timing-cover/nissan/used-vq35de-revup-vtc-cover-and-exhaust-cam-gear-p-10208.html
