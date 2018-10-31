@@ -1,4 +1,4 @@
-Note: The 1967 Ford Mustang had a prototype r-model Cobra intake manifold with the S1MS stamp, I also had the S2MS intake.
+Note: The 1967 Ford Mustang had a prototype r-model Cobra intake manifold with the S1MS stamp for the 289, I also had the S2MS intake.
 
 * That is the rate of air gap and the sensor is changing with a formula that may have rounding errors vs. getting just corresponding voltage signals per RPM. Increasing the duration of the lift with a corresponding increase speed for retarding and delay in sparks.
 
