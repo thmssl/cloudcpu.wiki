@@ -1,3 +1,5 @@
+Note: The 1967 Ford Mustang had a prototype r-model Cobra intake manifold with the S1MS stamp, I also had the S2MS intake.
+
 * That is the rate of air gap and the sensor is changing with a formula that may have rounding errors vs. getting just corresponding voltage signals per RPM. Increasing the duration of the lift with a corresponding increase speed for retarding and delay in sparks.
 
 * The thing about using oil pressure is that oil pressure drops when it gets hot/lean. Volts/EMF is certain. I've heard professional racers talk about that vq35de loses power when the engine gets hot. One solution is a bigger oil cooler to keep the temperature more steady, but I think the bigger underlying problem is how magnets are made with alloy to a precise point of threshold temperature when it looses magnetism. That's how rice cookers work. When the rice is done, the magnet gets heated to the point where it drops the switch.
