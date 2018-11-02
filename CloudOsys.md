@@ -1,4 +1,4 @@
-* If there are more species and life form on Earth now than thousands of years before, doesn't that mean we deplete more oxygen as more species are breathing?
+* If there are more species and life form on Earth now than thousands of years before, doesn't that mean we deplete more oxygen as more species are breathing? Since breathing is combustion, wouldn't that make the planet warmer?
 
 * Big Mac to measure against the dollar, I think. If all the cars on Earth converted to electric, there would be scarcity of electricity, I think and at some point the price will go up to the point that we would pay for electricity the same price we are paying gas. How would we pay for city lights, lights in our homes etc, if the price for electricity becomes expensive as gas? Wouldn't the government raise taxes and also the consumption etc raise and cause inflation and that because the divide between two commodities become obsolete?
 
