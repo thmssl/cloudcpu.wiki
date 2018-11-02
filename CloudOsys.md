@@ -1,3 +1,5 @@
+* Big Mac to measure against the dollar, I think. If all the cars on Earth converted to electric, there would be scarcity of electricity, I think and at some point the price will go up to the point that we would pay for electricity the same price we are paying gas. How would we pay for city lights, lights in our homes etc, if the price for electricity becomes expensive as gas? Wouldn't the government raise taxes and also the consumption etc raise and cause inflation and that because the divide between two commodities become obsolete?
+
 Note: The 1967 Ford Mustang had a prototype r-model Cobra intake manifold with the S1MS stamp for the 289, I also had the S2MS intake.
 
 * That is the rate of air gap and the sensor is changing with a formula that may have rounding errors vs. getting just corresponding voltage signals per RPM. Increasing the duration of the lift with a corresponding increase speed for retarding and delay in sparks.
