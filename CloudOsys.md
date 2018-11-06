@@ -1,3 +1,5 @@
+Note: Wu wei
+
 * How Hong Kong remains autonomous has a lot to do with Taoism, I think. Similarly, Singapore. Singapore is very important.
 
 Note: Each frame or event is variable timing. To do: the second player will be the cpu serving as a proxy through the cloud/server in the future.
