@@ -1,3 +1,5 @@
+* If the circumference has 0 velocity, how is it possible to get a ratio between the circumference and its diameter? For there to be a ratio, there needs to be a finite distance between the two things, I think. So then what is Pi?
+
 Note: Wu wei
 
 * How Hong Kong remains autonomous has a lot to do with Taoism, I think. Similarly, Singapore. Singapore is very important.
