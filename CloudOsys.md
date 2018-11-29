@@ -1,3 +1,5 @@
+Legacy of Wang Geon: https://en.wikipedia.org/wiki/Taejo_of_Goryeo
+
 Note: If the fan is spinning from the ceiling, the fan isn't displaced, the air is displaced. I'm sure the sun is getting displaced due to other things orbiting around it like an unbalanced engine. That's what I think, I could be wrong.
 
 * If the circumference has 0 velocity, how is it possible to get a ratio between the circumference and its diameter? For there to be a ratio, there needs to be a finite distance between the two things, I think. So then what is Pi?
