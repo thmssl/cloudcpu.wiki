@@ -1,3 +1,7 @@
+Deed: https://en.wikipedia.org/wiki/Deed
+
+Covenant: https://en.wikipedia.org/wiki/Covenant_(law)
+
 아가씨...?
 
 Ice Age: https://en.wikipedia.org/wiki/Louis_Agassiz
