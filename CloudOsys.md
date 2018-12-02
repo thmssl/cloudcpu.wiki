@@ -1,3 +1,7 @@
+아가씨...?
+
+Ice Age: https://en.wikipedia.org/wiki/Louis_Agassiz
+
 Conclusion: "Aloof" beings avoid thin ice and pit falls.
 
 Hypothesis: Siberian Huskies are able to run across the frozen ocean successfully since they are independent thinkers.
