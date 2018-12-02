@@ -1,3 +1,5 @@
+Hypothesis: Siberian Huskies are able to run across a frozen ocean successfully since they are independent thinkers.
+
 Grand Canyon: https://www.linkedin.com/pulse/canyonitis-seeing-evidence-ancient-egypt-grand-canyon-pharms-phd
 
 Holocene: https://en.wikipedia.org/wiki/List_of_volcanoes_in_Korea
