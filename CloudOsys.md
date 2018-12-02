@@ -1,3 +1,5 @@
+Grand Canyon: https://www.linkedin.com/pulse/canyonitis-seeing-evidence-ancient-egypt-grand-canyon-pharms-phd
+
 Holocene: https://en.wikipedia.org/wiki/List_of_volcanoes_in_Korea
 
 Peony flowers and painting: https://en.wikipedia.org/wiki/Queen_Seondeok_of_Silla
