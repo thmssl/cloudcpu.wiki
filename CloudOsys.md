@@ -1,3 +1,5 @@
+Conclusion: "Aloof" beings avoid thin ice and pit falls.
+
 Hypothesis: Siberian Huskies are able to run across the frozen ocean successfully since they are independent thinkers.
 
 Grand Canyon: https://www.linkedin.com/pulse/canyonitis-seeing-evidence-ancient-egypt-grand-canyon-pharms-phd
