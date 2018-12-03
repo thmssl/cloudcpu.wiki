@@ -1,3 +1,5 @@
+Koseki: https://en.wikipedia.org/wiki/Koseki
+
 호적: https://en.wikipedia.org/wiki/Hoju
 
 1333
