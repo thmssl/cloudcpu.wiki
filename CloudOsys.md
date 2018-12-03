@@ -1,3 +1,5 @@
+호적: https://en.wikipedia.org/wiki/Hoju
+
 1333
 
 Hōjō: https://en.wikipedia.org/wiki/Hōjō_clan
