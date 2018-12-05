@@ -1,4 +1,4 @@
-Vatican City Secret Archives: https://en.wikipedia.org/wiki/Vatican_Secret_Archives
+Vatican City Secret Archives index: https://en.wikipedia.org/wiki/Vatican_Secret_Archives
 
 Koseki: https://en.wikipedia.org/wiki/Koseki
 
