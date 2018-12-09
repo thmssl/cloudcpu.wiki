@@ -1,3 +1,5 @@
+(Disclaimer: This is from the perspective of having free will) I think it’s safe to assume that most people believe in free will, and many believe it’s the gift given by God. It requires some hubris to assume that God has the intention to arrange people in their places in society, stratified into different classes, races, economic, etc … And to conflate "man’s" intention to pursue whatever Good with God’s will is a mistake in reasoning. “All men are created equal” doesn’t imply that God has arranged this social stratification, the society that seems unjust, that there are rich and poor. It means that we are composed of the same things, atoms, and we breed as one species. I’m writing this because there are many ways to interpret: “All men are created equal…”
+
 Vatican City Secret Archives index: https://en.wikipedia.org/wiki/Vatican_Secret_Archives
 
 Koseki: https://en.wikipedia.org/wiki/Koseki
