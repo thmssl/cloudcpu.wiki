@@ -1,3 +1,5 @@
+薛德基, 德 translates to 덕 in korean meaning virtue, 基 translates to 기지 meaning wits in Korean.
+
 Nuclear Weapons: https://dalailamacenter.org/blog-post/western-women-can-come-rescue-world
 
 One thing that bothers me about Confucianism is that if it's too strict, it fails across cultures and importantly between different languages. Anyone who speaks Korean will realize this. That is, understanding someone's intention between handshakes compared to bowing. Even though a handshake is well intended, across cultures it could be a rude gesture, infuriating even. This is why Wonhyo's Essence-Function is important, to understand different form and different principles. Instilled in the Korean language is Seol Chong's rigorous principles. https://en.wikipedia.org/wiki/Seol_Chong
