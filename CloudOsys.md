@@ -1,3 +1,5 @@
+Note: Taekwondo Hyung pattern Won-Hyo, I think its function is reciprocity between two friends - "The only relationship where respect for elders isn't stressed was the friend to friend relationship, where mutual equal respect is emphasised instead." https://en.wikipedia.org/wiki/Confucianism
+
 Temple: https://en.wikipedia.org/wiki/Pyohunsa
 
 As I was young listening to these stories told by my grandmother, I thought she was exaggerating (like how old people are), and partly because of my modest lifestyle and upbringing)... I realize this now that she wasn't exaggerating, the scale of what she saw.
