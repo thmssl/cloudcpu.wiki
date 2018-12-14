@@ -1,3 +1,5 @@
+I once asked the CEO of Apple, "what is my relationship with Apple and the rest of the world..."
+
 If I were asked what is my relationship with Heaven this would be my response... 
 
 Note: If it wasn't for this guy (Taejo of Joseon) my birth wasn't necessary... However, the essence is a beautiful thing, I guess... I would have been born in a different body, under different but similar circumstances, the embodiment... However, the "I" would occupy the same family roots... different time ... etc ... same spirituality... https://en.wikipedia.org/wiki/Taejo_of_Joseon
