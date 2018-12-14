@@ -1,3 +1,5 @@
+Note: If it wasn't for this guy (Taejo of Joseon) my birth wasn't necessary... However, the essence is a beautiful thing, I guess... I would have been born in a different body, under different but similar circumstances, the embodiment... However, the "I" would occupy the same family roots... different time ... etc ... same spirituality... https://en.wikipedia.org/wiki/Taejo_of_Joseon
+
 Note: Taekwondo Hyung pattern Won-Hyo, I think its function is reciprocity between two friends - "The only relationship where respect for elders isn't stressed was the friend to friend relationship, where mutual equal respect is emphasised instead." https://en.wikipedia.org/wiki/Confucianism
 
 Temple: https://en.wikipedia.org/wiki/Pyohunsa
