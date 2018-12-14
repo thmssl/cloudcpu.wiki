@@ -1,4 +1,4 @@
-권중욱 was the one who worked on pouring sand onto shores in order to extend land. I think this is impressive because it changes the map... My grandmother used to tell me stories about during the time she was little, she saw the massive amounts of sand being poured, the line of Japanese workers that were paid daily, ...and how her father loved her very much, taking her to palaces, and her trips to China. I'm told she was his favorite child.
+권중욱 was the one who worked on pouring sand onto shores in order to extend land. I think this is impressive because it changes the map... My grandmother used to tell me stories about during the time when she was little, she saw the massive amounts of sand being poured, the line of Japanese workers that were paid daily, ...and how her father loved her very much, taking her to palaces, and her trips to China. I'm told she was his favorite child.
 
 薛德基, 德 translates to 덕 in korean meaning virtue, 基 translates to 기지 meaning wits in Korean.
 
