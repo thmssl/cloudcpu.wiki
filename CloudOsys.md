@@ -1,3 +1,7 @@
+Note: Uyghur Khaganate... economic influence over the entire Silk Road, the same bank account. https://en.wikipedia.org/wiki/Uyghur_Khaganate
+
+I was told by my father that I'm probably Latin. You know... a long time ago royals started mixing, intermarriage etc... which reminds me, the Romans were the first to use citizenship as a weapon...
+
 I once asked the CEO of Apple, "what is my relationship with Apple and the rest of the world..."
 
 If I were asked what is my relationship with Heaven this would be my response... 
