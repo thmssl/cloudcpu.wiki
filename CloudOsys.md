@@ -1,3 +1,5 @@
+Silk Road: https://www.morganstanley.com/ideas/china-belt-and-road
+
 Note: Uyghur Khaganate... economic influence over the entire Silk Road, the same bank account. https://en.wikipedia.org/wiki/Uyghur_Khaganate
 
 I was told by my father that I'm probably Latin. You know... a long time ago royals started mixing, intermarriage etc... which reminds me, the Romans were the first to use citizenship as a weapon...
