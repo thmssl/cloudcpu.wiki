@@ -1,3 +1,5 @@
+Temple: https://en.wikipedia.org/wiki/Pyohunsa
+
 As I was young listening to these stories told by my grandmother, I thought she was exaggerating (like how old people are), and partly because of my modest lifestyle and upbringing)... I realize this now that she wasn't exaggerating, the scale of what she saw.
 
 권중욱 was the one who worked on pouring sand onto shores in order to extend land. I think this is impressive because it changes the map... My grandmother used to tell me stories about during the time when she was little, she saw the massive amounts of sand being poured, the line of Japanese workers that were paid daily, ...and how her father loved her very much, taking her to palaces, and her trips to China. I'm told she was his favorite child.
