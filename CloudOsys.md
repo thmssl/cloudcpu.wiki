@@ -1,6 +1,6 @@
 Tarim Basin: https://en.wikipedia.org/wiki/Uyghur_Khaganate
 
-Note: 그러니까, 앞으로 벌고 뒤로 빚진다는 말이 있어.
+Note: 그러니까, 돈은 앞으로 벌고 뒤로 빚진다는 말이 있어.
 
 回鶻
 
