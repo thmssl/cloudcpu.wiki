@@ -1,3 +1,5 @@
+Tarim Basin: https://en.wikipedia.org/wiki/Uyghur_Khaganate
+
 Note: 그러닉가, 앞으로 벌고 뒤로 빚지다 는말이 있다.
 
 回鶻
