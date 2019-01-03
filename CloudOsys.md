@@ -1,3 +1,11 @@
+Chrono Trigger Timeline: https://chrono.fandom.com/wiki/Timeline_of_Chrono_Trigger
+
+Magnets, Bermuda, Triangle: https://en.wikipedia.org/wiki/Cuban_underwater_city
+
+Check out the puppet routine by Mr. Wiggles: https://www.youtube.com/watch?v=-m0nEifFkP0
+
+This drawing: https://www.instagram.com/p/BnzXTYin-hq/ corresponds to this music: https://www.youtube.com/watch?v=Yogh2aKJfBw ..."Hieroglyphics, Magazines, Boxes, Mr. Wiggles"
+
 Tarim Basin: https://en.wikipedia.org/wiki/Uyghur_Khaganate
 
 Note: 그러니까, 돈은 앞으로 벌고 뒤로 빚진다는 말이 있어.
