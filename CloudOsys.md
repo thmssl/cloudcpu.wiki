@@ -1,3 +1,5 @@
+Once upon a time: https://www.youtube.com/watch?v=To1hBeADNLc
+
 Chrono Trigger Timeline: https://chrono.fandom.com/wiki/Timeline_of_Chrono_Trigger
 
 Magnets, Bermuda, Triangle: https://en.wikipedia.org/wiki/Cuban_underwater_city
