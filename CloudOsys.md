@@ -1,3 +1,5 @@
+I think that's how people used to communicate in the desert, everything is far away, and so hieroglyphics is the abstraction and is a language. I believe they used morse code, and something little would be extremely bright in pitch black in the desert. I think they built the pyramid like that because of the wind or how else could a structure stand that tall. People still talk like this in orange suits to guide planes at the landing strip. And there is the Air Force Crew (Bboy) from Los Angeles. Also it implies the passage of time which tells a story about distant humans...
+
 Once upon a time: https://www.youtube.com/watch?v=To1hBeADNLc
 
 Chrono Trigger Timeline: https://chrono.fandom.com/wiki/Timeline_of_Chrono_Trigger
