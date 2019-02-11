@@ -1,3 +1,5 @@
+Sistine Chapel restoration: https://www.theregister.co.uk/2007/12/27/how_to_copyright_michelangelo/
+
 Michelangelo's sculpture: https://sputniknews.com/world/201711251059428956-florence-court-david-michelangelo-commerce/
 
 I think that's how people used to communicate in the desert, everything is far away, and so hieroglyphics is the abstraction and is a language. I believe they used morse code, and something little would be extremely bright in pitch black in the desert. I think they built the pyramid like that because of the wind or how else could a structure stand that tall without it ever collapsing, and landmark would be one of its functions. People still talk like this in orange suits to guide planes at the landing strip. And there is the Air Force Crew (Bboy) from Los Angeles. Also it implies the passage of time which tells a story about distant humans...
