@@ -1,3 +1,5 @@
+"House sends guns background check bill to the Senate with bipartisan support" - https://www.cnn.com/2019/02/27/politics/house-vote-gun-background-check/index.html
+
 This drawing at: https://www.instagram.com/p/BubZuJ-AmfT/ corresponds to this music at: https://www.youtube.com/watch?v=bSKiKtFkoBA (clean)
 
 This drawing at: https://www.instagram.com/p/BtmMQzjAvrV/ corresponds to this music at: https://www.youtube.com/watch?v=7Jj7DMS91h0
