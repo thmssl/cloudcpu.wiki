@@ -1,3 +1,7 @@
+Note: your eyes should twitch, use your eye muscles so it really filters out most of the light, and the last two figures are figure with batting wings and figure in a womb.
+
+Really squint your eyes and look at these: https://www.maurizio-barattucci.com/gallery
+
 "House sends guns background check bill to the Senate with bipartisan support" - https://www.cnn.com/2019/02/27/politics/house-vote-gun-background-check/index.html
 
 This drawing at: https://www.instagram.com/p/BubZuJ-AmfT/ corresponds to this music at: https://www.youtube.com/watch?v=bSKiKtFkoBA (clean)
