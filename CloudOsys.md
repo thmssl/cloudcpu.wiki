@@ -1,4 +1,6 @@
-This drawing at: https://www.instagram.com/p/Bu_Hys6AdL-/ corresponds to the Roman architecture at: https://en.wikipedia.org/wiki/Doric_order
+Aristotle's prime mover: https://en.wikipedia.org/wiki/Unmoved_mover
+
+This drawing at: https://www.instagram.com/p/Bu_Hys6AdL-/ corresponds to the Roman architecture at: https://en.wikipedia.org/wiki/Doric_order 
 
 Ch'uga-ryong (추가령/楸哥嶺): The lowest elevation at 1483 feet, last erupted during the Holocene, warm and a great heat source: https://en.wikipedia.org/wiki/List_of_volcanoes_in_Korea 
 
