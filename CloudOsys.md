@@ -1,3 +1,5 @@
+Polyglot & polymath: https://en.wikipedia.org/wiki/Sin_Sukju and multilingualism: https://en.wikipedia.org/wiki/Multilingualism#In_individuals
+
 Aristotle's prime mover: https://en.wikipedia.org/wiki/Unmoved_mover
 
 This drawing at: https://www.instagram.com/p/Bu_Hys6AdL-/ corresponds to the Roman architecture at: https://en.wikipedia.org/wiki/Doric_order 
