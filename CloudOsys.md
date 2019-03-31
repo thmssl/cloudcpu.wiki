@@ -1,3 +1,5 @@
+설총 at: https://en.wikipedia.org/wiki/Seol_Chong corresponds to this drawing at: https://www.instagram.com/p/Bvrh-ufgrzz/
+
 Polyglot & polymath: https://en.wikipedia.org/wiki/Sin_Sukju and multilingualism: https://en.wikipedia.org/wiki/Multilingualism#In_individuals
 
 Aristotle's prime mover: https://en.wikipedia.org/wiki/Unmoved_mover
