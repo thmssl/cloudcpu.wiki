@@ -1,4 +1,4 @@
-설총 at: https://en.wikipedia.org/wiki/Seol_Chong corresponds to this drawing at: https://www.instagram.com/p/Bvrl9Szg8KT/
+설총 at: https://en.wikipedia.org/wiki/Seol_Chong corresponds to this drawing at: https://www.instagram.com/p/Bvrmm3XgaOZ/
 
 Polyglot & polymath: https://en.wikipedia.org/wiki/Sin_Sukju and multilingualism: https://en.wikipedia.org/wiki/Multilingualism#In_individuals
 
