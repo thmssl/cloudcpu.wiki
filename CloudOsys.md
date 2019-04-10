@@ -1,3 +1,7 @@
+설 corresponds to to the character 薛 which translates to wormwood.
+
+Diet of Worms: https://en.wikipedia.org/wiki/Diet_of_Worms corresponds to this at: https://www.instagram.com/p/BUcH6rNlT5y/
+
 설총 at: https://en.wikipedia.org/wiki/Seol_Chong corresponds to this drawing at: https://www.instagram.com/p/Bvrmm3XgaOZ/
 
 Polyglot & polymath: https://en.wikipedia.org/wiki/Sin_Sukju and multilingualism: https://en.wikipedia.org/wiki/Multilingualism#In_individuals
