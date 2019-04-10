@@ -1,4 +1,4 @@
-설 corresponds to to the character 薛 which translates to wormwood.
+설 corresponds to the character 薛 which translates to wormwood.
 
 Diet of Worms: https://en.wikipedia.org/wiki/Diet_of_Worms corresponds to this at: https://www.instagram.com/p/BUcH6rNlT5y/
 
