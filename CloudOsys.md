@@ -1,3 +1,7 @@
+Note: Wonhyo wasn't born a monk.
+
+Persian Prince and Korean Princess - https://www.ancient-origins.net/myths-legends-asia/1500-year-old-love-story-between-persian-prince-and-korean-princess-could-rewrite-021896 and https://en.wikipedia.org/wiki/Silla
+
 Silla: https://en.wikipedia.org/wiki/Silla
 
 Julius Caesar: https://en.wikipedia.org/wiki/Julius_Caesar
