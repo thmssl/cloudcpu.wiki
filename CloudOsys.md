@@ -1,4 +1,4 @@
-This poem at: https://www.instagram.com/p/BVq030UFg7q/ translates to: "a seed that descended from the sky the roots of lovers... etc"
+The writing at: https://www.instagram.com/p/BVq030UFg7q/ translates to: "a seed that descended from the sky the roots of lovers... etc"
 
 Wormwood: "a woody shrub with a bitter aromatic taste, used, especially formerly, as an ingredient of vermouth and absinthe and in medicine."
 
