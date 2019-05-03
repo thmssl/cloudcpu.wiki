@@ -6,9 +6,10 @@ Therefore the characterization at: https://commons.wikimedia.org/wiki/File:Wonhy
 
 Note: Wonhyo (설사) wasn't born a monk.
 
-* Persian Prince and Korean Princess 
-* - https://www.ancient-origins.net/myths-legends-asia/1500-year-old-love-story-between-persian-prince-and-korean-* princess-could-rewrite-021896 and https://en.wikipedia.org/wiki/Silla
-* - http://www.koreaherald.com/view.php?ud=20130203000203
+Persian Prince and Korean Princess 
+- https://www.ancient-origins.net/myths-legends-asia/1500-year-old-love-story-between-persian-prince-and-korean-princess-could-rewrite-021896 
+- https://en.wikipedia.org/wiki/Silla
+- http://www.koreaherald.com/view.php?ud=20130203000203
 
 Silla: https://en.wikipedia.org/wiki/Silla
 
