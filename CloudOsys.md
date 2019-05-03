@@ -4,9 +4,11 @@ Abtin: https://en.wikipedia.org/wiki/Abtin
 
 Therefore the characterization at: https://commons.wikimedia.org/wiki/File:Wonhyo_and_Princess_Yosuk_characterized_as_Teddy_Bears_in_Gyeonju_Teddy_Bear_Museum.jpg
 
-Note: Wonhyo wasn't born a monk.
+Note: Wonhyo (설사) wasn't born a monk.
 
-Persian Prince and Korean Princess - https://www.ancient-origins.net/myths-legends-asia/1500-year-old-love-story-between-persian-prince-and-korean-princess-could-rewrite-021896 and https://en.wikipedia.org/wiki/Silla
+* Persian Prince and Korean Princess 
+* - https://www.ancient-origins.net/myths-legends-asia/1500-year-old-love-story-between-persian-prince-and-korean-* princess-could-rewrite-021896 and https://en.wikipedia.org/wiki/Silla
+* - http://www.koreaherald.com/view.php?ud=20130203000203
 
 Silla: https://en.wikipedia.org/wiki/Silla
 
