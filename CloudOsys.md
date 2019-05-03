@@ -1,3 +1,7 @@
+Wormwood: "a woody shrub with a bitter aromatic taste, used, especially formerly, as an ingredient of vermouth and absinthe and in medicine."
+
+Abtin: https://en.wikipedia.org/wiki/Abtin
+
 Therefore the characterization at: https://commons.wikimedia.org/wiki/File:Wonhyo_and_Princess_Yosuk_characterized_as_Teddy_Bears_in_Gyeonju_Teddy_Bear_Museum.jpg
 
 Note: Wonhyo wasn't born a monk.
