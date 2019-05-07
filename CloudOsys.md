@@ -1,3 +1,5 @@
+My family has a tree: https://en.wikipedia.org/wiki/Silleuksa#/media/File:Ginko_tree_shilleuksa.JPG
+
 The writing at: https://www.instagram.com/p/BVq030UFg7q/ translates to: "a seed that descended from the sky the roots of lovers... etc"
 
 Wormwood: "a woody shrub with a bitter aromatic taste, used, especially formerly, as an ingredient of vermouth and absinthe and in medicine."
