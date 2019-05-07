@@ -1,3 +1,5 @@
+Dinosaurs and Ginkgos trees: http://www.slate.com/articles/health_and_science/science/2016/10/why_we_still_plant_smelly_ginkgo_trees.html
+
 My family has a tree: https://en.wikipedia.org/wiki/Silleuksa#/media/File:Ginko_tree_shilleuksa.JPG
 
 The writing at: https://www.instagram.com/p/BVq030UFg7q/ translates to: "a seed that descended from the sky the roots of lovers... etc"
