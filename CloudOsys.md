@@ -1,3 +1,13 @@
+Education is not the same as schooling. “Don't let your boy's schooling interfere with his education" - Mark Twain
+
+Sherif, law enforcement that is. A long time ago those who fought to protect the land and people were equally the educated ones, and those who did no read nor write were farmers. Similarly, in Japan, Daimyos existed, and I strongly believe that those with the same traits are naturally inclined to law enforcement and army today. It takes a certain person of character and ability to be in the army, law enforcement, etc. In ancient Greece, the sword was the capital in terms of economics, and only those who fought were considered citizens. Ancient Rome were the first to use citizenship as a weapon by granting them to the land they consumed by offering protection. 
+
+"Come back with your shield - or on it" (Plutarch, Mor.241) was supposed to be the parting cry of mothers to their sons.
+
+Sans-serif: https://en.wikipedia.org/wiki/Sans-serif
+
+Sanskrit Alphabet: https://en.wikipedia.org/wiki/Edicts_of_Ashoka#/media/File:Brahmi_script_consonants_according_to_James_Prinsep_March_1838.jpg
+
 I think the primary function of the neck tie was to cover up buttons decoratively down middle of the shirt.
 
 When birds are born the first animal next to them that they see they consider their mother, and these can be any type of animal. They also kick eggs out of their nest and on to the floor for those that will not hatch as they know in advance that those eggs are not fertile.
