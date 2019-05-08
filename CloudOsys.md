@@ -6,7 +6,7 @@ In Korea there was Prince who had a father that got hit by a nuke, along with hi
 
 During that time, my grandfather didn't tolerate meddling with anyone below the state level. That is, anything that has to do with consumers, logos, etc. And Hitler turned that character into a Swastika which essentially looks like a logo. And buying and selling human beings is unacceptable. How can you buy and sell human beings turning them into commodity. Doesn't make sense.
 
-This photo: https://en.wikipedia.org/wiki/Jajang corresponds to this photo: https://www.instagram.com/p/BdQrsTSlhax/ because that fan i posses is carved from Siddhārtha Gautama (सिद्धार्थ गौतम) shin bones resembling the curvature in Sanskrit, therefore you take off your shoes when you enter this place: https://www.instagram.com/p/BdQsPWoF_1R/
+This photo: https://en.wikipedia.org/wiki/Jajang corresponds to this photo: https://www.instagram.com/p/BdQrsTSlhax/ because that fan I posses is carved from Siddhārtha Gautama (सिद्धार्थ गौतम) shin bones resembling the curvature in Sanskrit, therefore you take off your shoes when you enter this place: https://www.instagram.com/p/BdQsPWoF_1R/
 
 Notice the missing characters during the 3rd century B.C. to 900 A.D. that resembles a Swastika? I'm told by my father that he thought of baby names front and back. My grandfather registered my family name as Sul and not Seol which sounds more like the Korean pronunciation, and that is why only my family name is spelled Sul. He had a British accent and that would sound like Seol, but Americans pronounce it as an alcoholic beverage like soju.
 
