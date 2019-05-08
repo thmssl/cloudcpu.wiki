@@ -1,3 +1,21 @@
+The monk's name Jajang from the Silla Kim's house also sounds like lullaby in Korean.
+
+Julius Caesar used to have someone follow him around constantly to remind him, "You're only human..." and whatever that is, I inherited it. And the security around me is an unbroken continuation of that. Persia, the Pyramid, Cleopatra, Caesar, France, England, Germany, Uzbekistan, Lebanon, Iraq, Israel etc. They take very good care of me.
+
+In Korea there was Prince who had a father that got hit by a nuke, along with his Korean slaves...
+
+During that time, my grandfather didn't tolerate meddling with anyone below the state level. That is, anything that has to do with consumers, logos, etc. And Hitler turned that character into a Swastika which essentially looks like a logo. And buying and selling human beings is unacceptable. How can you buy and sell human beings turning them into commodity. Doesn't make sense.
+
+This photo: https://en.wikipedia.org/wiki/Jajang corresponds to this photo: https://www.instagram.com/p/BdQrsTSlhax/ because that fan i posses is carved from Siddhārtha Gautama (सिद्धार्थ गौतम) shin bones resembling the curvature in Sanskrit, therefore you take off your shoes when you enter this place: https://www.instagram.com/p/BdQsPWoF_1R/
+
+Notice the missing characters during the 3rd century B.C. to 900 A.D. that resembles a Swastika? I'm told by my father that he thought of baby names front and back. My grandfather registered my family name as Sul and not Seol which sounds more like the Korean pronunciation, and that is why only my family name is spelled Sul. He had a British accent and that would sound like Seol, but Americans pronounce it as an alcoholic beverage like soju.
+
+Time literally stops for me since the invention of the sun dial, the hour glass, and the Gregorian calendar.
+
+Adolf Hitler was a Great man as he managed place himself in history, by taking control over some area for a few years, and if he and I were to meet I would ask him: "모를 하던 집안 입이가?"
+
+Adolf Hitler sent Nietzsche to Tibet in order to study a religion called Buddhism, because Hitler thought a state cannot function without one, and blamed Christians for his struggle, and millions of Jews were killed. This really happed because there are Photographic evidence of the Holocaust. 
+
 Edicts of Ashoka: https://en.wikipedia.org/wiki/Edicts_of_Ashoka
 
 Education is not the same as schooling. “Don't let your boy's schooling interfere with his education" - Mark Twain
