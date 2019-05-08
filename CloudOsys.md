@@ -12,7 +12,7 @@ Notice the missing characters during the 3rd century B.C. to 900 A.D. that resem
 
 Time literally stops for me since the invention of the sun dial, the hour glass, and the Gregorian calendar.
 
-Adolf Hitler was a Great man as he managed place himself in history, by taking control over some area for a few years, and if he and I were to meet I would ask him: "모를 하던 집안 입이가?"
+Adolf Hitler was a Great man as he managed to place himself in history, by taking control over some area for a few years, and if he and I were to meet I would ask him: "모를 하던 집안 입이가?"
 
 Adolf Hitler sent Nietzsche to Tibet in order to study a religion called Buddhism, because Hitler thought a state cannot function without one, and blamed Christians for his struggle, and millions of Jews were killed. This really happed because there are Photographic evidence of the Holocaust. 
 
