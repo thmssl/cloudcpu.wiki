@@ -1,3 +1,5 @@
+I think the primary function of the neck tie was to cover up buttons decoratively down middle of the shirt.
+
 When birds are born the first animal next to them that they see they consider their mother, and these can be any type of animal. They also kick eggs out of their nest and on to the floor for those that will not hatch as they know in advance that those eggs are not fertile.
 
 Dinosaurs and Ginkgos trees: http://www.slate.com/articles/health_and_science/science/2016/10/why_we_still_plant_smelly_ginkgo_trees.html
