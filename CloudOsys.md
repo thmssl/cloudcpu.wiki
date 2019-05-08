@@ -10,7 +10,7 @@ Sans-serif: https://en.wikipedia.org/wiki/Sans-serif
 
 Sanskrit Alphabet: https://en.wikipedia.org/wiki/Edicts_of_Ashoka#/media/File:Brahmi_script_consonants_according_to_James_Prinsep_March_1838.jpg
 
-I think the primary function of the neck tie was to cover up buttons decoratively down middle of the shirt.
+I think the primary function of the neck tie is to cover up buttons decoratively down middle of the shirt.
 
 When birds are born the first animal next to them that they see they consider their mother, and these can be any type of animal. They also kick eggs out of their nest and on to the floor for those that will not hatch as they know in advance that those eggs are not fertile.
 
