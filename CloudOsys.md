@@ -2,7 +2,7 @@ Edicts of Ashoka: https://en.wikipedia.org/wiki/Edicts_of_Ashoka
 
 Education is not the same as schooling. “Don't let your boy's schooling interfere with his education" - Mark Twain
 
-Sherif, law enforcement that is. A long time ago those who fought to protect the land and people were equally the educated ones, and those who did not read nor write were farmers. Similarly, in Japan, Daimyos existed, and I strongly believe that those with the same traits are naturally inclined to law enforcement and army today. It takes a certain person of character and ability to be in the army, law enforcement, etc. In ancient Greece, the sword was the capital in terms of economics, and only those who fought were considered citizens. Ancient Rome were the first to use citizenship as a weapon by granting them to the land they consumed by offering protection. 
+Sherif, law enforcement that is. A long time ago those who fought to protect the land and people were equally the educated ones, and those who did not read nor write were farmers. Similarly, in Japan, Daimyos existed, and I strongly believe that those with the same traits are naturally inclined to law enforcement and army today. It takes a certain person of character and ability to be in the army, law enforcement, etc. In ancient Greece, the sword was the capital in terms of economics, and only those who fought were considered citizens. Ancient Romans were the first to use citizenship as a weapon by granting them to the people of the land they consumed by offering protection. 
 
 To me this simply means that mothers wanted their sons back, dead or alive, in case those in the army forgot to make arrangements to account for the dead... So that would be parting reminder.
 
