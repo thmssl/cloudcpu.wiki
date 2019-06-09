@@ -1,3 +1,7 @@
+This place at (50,55): https://en.wikipedia.org/wiki/Hudson_Yards_(development) corresponds to this song at: https://www.youtube.com/watch?v=_GZlJGERbvE
+ 
+https://www.rollcall.com/news/congress/caribbean-islands-becoming-hot-spots-for-chinese-investment
+
 I was thinking about centrifugal forces and how the earth rotates around the sun. This guy talks about how a boat can't sail faster than the wind unless we set the sail at an angle to go faster than wind. I think this relates to Einstein's train example. When atoms absorb energy and release a discrete unit as a photon then that unit is a lot less massive than the moving train. We can't expect the light source from the train is speed of light plus the speed of the train, because the photon should have mass proportional to the moving train and is a lot lighter in weight than the rest of the train so that small thing can't store as much momentum as energy, even in a vacuum, the temperature will effect it. And temperature does effect light even in a vacuum because this is how scientists freeze light. Also, I think the boat example relates to this in a way how light is released as energy. https://www.youtube.com/watch?v=FYtKqyjxVug
 
 Note: Static electricity from cat fur.
