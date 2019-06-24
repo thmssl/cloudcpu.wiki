@@ -1,3 +1,5 @@
+Note: https://www.wasabi-jpn.com/japanese-grammar/japanese-demonstratives/
+
 This place at (50,55): https://en.wikipedia.org/wiki/Hudson_Yards_(development) corresponds to this song at: https://www.youtube.com/watch?v=_GZlJGERbvE
  
 https://www.rollcall.com/news/congress/caribbean-islands-becoming-hot-spots-for-chinese-investment
