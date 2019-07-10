@@ -1,3 +1,5 @@
+The place mentioned by the woman is heaven (diplomatic immunity): https://www.youtube.com/watch?v=AULG4MoYxQk
+
 I've started this drawing 2 months ago, and as of today this personal drawing had lost much of its significant to me. This drawing at: http://www.aftermichelangelo.com corresponds to this music at: https://www.youtube.com/watch?v=766v4ZXWUcU [6/10/2019]
 
 RS Type Exhaust x2: https://www.youtube.com/watch?v=-DCfW1uQbps
