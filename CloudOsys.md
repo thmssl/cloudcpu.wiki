@@ -1,3 +1,5 @@
+I've started this drawing, 2 months ago, and as of today it has lost much of its meaning personal to me. This drawing at: http://www.aftermichelangelo.com corresponds to this music at: https://www.youtube.com/watch?v=766v4ZXWUcU [6/10/2019]
+
 RS Type Exhaust x2: https://www.youtube.com/watch?v=-DCfW1uQbps
 
 This place at (50,55): https://en.wikipedia.org/wiki/Hudson_Yards_(development) corresponds to this song at: https://www.youtube.com/watch?v=_GZlJGERbvE
