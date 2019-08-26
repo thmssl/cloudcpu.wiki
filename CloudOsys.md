@@ -1,3 +1,5 @@
+Gold Ax, Silver Ax(金斧头银斧头): http://folkency.nfm.go.kr/en/topic/detail/5747
+
 Sal tree: http://www.koreanbuddhism.net/bbs/board.php?bo_table=1010&wr_id=141
 
 The place mentioned by the woman is heaven (diplomatic immunity): https://www.youtube.com/watch?v=AULG4MoYxQk
