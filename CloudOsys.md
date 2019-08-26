@@ -1,3 +1,6 @@
+There is diplomatic immunity on that carpet: https://www.youtube.com/watch?v=hZ1Rb9hC4JY
+Either sovereign immunity or diplomatic immunity, or both probably overlap, depending on who's carpet, I think.  https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights
+
 Gold Ax, Silver Ax(金斧头银斧头): http://folkency.nfm.go.kr/en/topic/detail/5747
 
 Sal tree: http://www.koreanbuddhism.net/bbs/board.php?bo_table=1010&wr_id=141
