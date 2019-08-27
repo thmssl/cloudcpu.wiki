@@ -1,4 +1,4 @@
-The area on that carpet is country, or countries.
+The area on that carpet is a country, or countries.
 
 There is diplomatic immunity on that carpet: https://www.youtube.com/watch?v=hZ1Rb9hC4JY
 Either sovereign immunity or diplomatic immunity, or both probably overlap, depending on who's carpet, I think.  https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights
