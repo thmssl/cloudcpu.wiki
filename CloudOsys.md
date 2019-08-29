@@ -1,3 +1,8 @@
+Sphinx-lion of Thutmose III - https://en.wikipedia.org/wiki/Bronze_Age
+더듬어 - https://endic.naver.com/search.nhn?sLn=en&isOnlyViewEE=N&query=더듬어
+도마 - https://endic.naver.com/search.nhn?sLn=en&searchOption=all&query=도마
+Tomahawk - https://en.wikipedia.org/wiki/Tomahawk
+
 The area on that carpet is a country, or countries.
 
 There is diplomatic immunity on that carpet: https://www.youtube.com/watch?v=hZ1Rb9hC4JY
