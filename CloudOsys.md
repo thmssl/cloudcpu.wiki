@@ -1,3 +1,10 @@
+Saul, Soloman - 10 grand... (Holy Bible)
+Tarim Basin mummy: https://www.penn.museum/sites/expedition/ancient-mummies-of-the-tarim-basin/
+Moses
+Sphinx-lion of Thutmose III - https://en.wikipedia.org/wiki/Bronze_Age
+더듬어 - https://endic.naver.com/search.nhn?sLn=en&isOnlyViewEE=N&query=더듬어
+도마 - https://endic.naver.com/search.nhn?sLn=en&searchOption=all&query=도마
+Tomahawk - https://en.wikipedia.org/wiki/Tomahawk
 Sphinx-lion of Thutmose III - https://en.wikipedia.org/wiki/Bronze_Age
 더듬어 - https://endic.naver.com/search.nhn?sLn=en&isOnlyViewEE=N&query=더듬어
 도마 - https://endic.naver.com/search.nhn?sLn=en&searchOption=all&query=도마
