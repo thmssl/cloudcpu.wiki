@@ -1,3 +1,7 @@
+When I was in high school I met a Rabbi who showed me a really old torah.
+
+שָׁאוּל 
+
 Saul, Soloman - 10 grand... (Holy Bible)
 Tarim Basin mummy: https://www.penn.museum/sites/expedition/ancient-mummies-of-the-tarim-basin/
 Moses
