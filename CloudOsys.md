@@ -1,3 +1,5 @@
+Tie rod ends :/   ...   https://www.enjukuracing.com/products/tein-outer-tie-rods-nissan-350z-g35-discontinued.html
+
 After my father finished college he was a professional photographer and did the special effects for this movie: https://www.youtube.com/watch?v=VKrj1ymJzmo
 
 When I was in high school I met a Rabbi who showed me a really old torah.
