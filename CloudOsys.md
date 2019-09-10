@@ -1,3 +1,5 @@
+Silla is the only Korean kingdom to marry with the Japanese Imperial family. https://www.tripzilla.com/koreas-cherry-blossoms-2019-forecast/88888
+
 There's a tribe of Native Americans in Arizona who understand at least half of spoken Korean.
 
 Ancient things: https://en.wikipedia.org/wiki/Sacul,_El_Petén
