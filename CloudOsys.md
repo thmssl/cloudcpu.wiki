@@ -1,3 +1,7 @@
+There's a tribe of Native Americans in Arizona who understand at least half of spoken Korean.
+
+Ancient things: https://en.wikipedia.org/wiki/Sacul,_El_Petén
+
 Tie rod ends :/   ...   https://www.enjukuracing.com/products/tein-outer-tie-rods-nissan-350z-g35-discontinued.html
 
 After my father finished college he was a professional photographer and did the special effects for this movie: https://www.youtube.com/watch?v=VKrj1ymJzmo
