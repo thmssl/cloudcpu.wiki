@@ -1,3 +1,5 @@
+About existence and life: https://www.youtube.com/watch?v=q3SswSGw_Jo
+
 Dolmens and Mandolin daggers: https://en.wikipedia.org/wiki/Gojoseon
 
 Silla is the only Korean kingdom to marry with the Japanese Imperial family. https://www.tripzilla.com/koreas-cherry-blossoms-2019-forecast/88888
