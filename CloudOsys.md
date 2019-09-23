@@ -1,3 +1,6 @@
+있을 아 예 야: https://www.jewsforjudaism.org/knowledge/articles/chapter-29-called-out-of-egypt
+저 애루 살림
+
 About existence and life: https://www.youtube.com/watch?v=q3SswSGw_Jo
 
 Dolmens and Mandolin daggers: https://en.wikipedia.org/wiki/Gojoseon
