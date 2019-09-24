@@ -1,3 +1,5 @@
+가득: https://en.wikipedia.org/wiki/Twelve_Tribes_of_Israel
+
 있을 아 예 야: https://www.jewsforjudaism.org/knowledge/articles/chapter-29-called-out-of-egypt
 저 애루 살림
 
