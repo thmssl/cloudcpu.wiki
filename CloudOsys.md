@@ -1,3 +1,6 @@
+Funny things: https://books.google.com/books/about/Memoirs_of_a_Mangy_Lover.html?id=LYZZAAAAMAAJ 
+_Memoirs of a Mangy Lover_, or rather a mangy bitch of a lover, there once was : https://www.google.com/search?q=mangy&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwidscyvjP_kAhUaGDQIHW-cCL4Q_AUIESgB&biw=1440&bih=837
+
 가득: https://en.wikipedia.org/wiki/Twelve_Tribes_of_Israel
 
 있을 아 예 야: https://www.jewsforjudaism.org/knowledge/articles/chapter-29-called-out-of-egypt
