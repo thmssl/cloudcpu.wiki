@@ -1,3 +1,5 @@
+Parthenon: https://www.architecturerevived.com/how-greek-temples-correct-visual-distortion/#tilt
+
 Funny things: https://books.google.com/books/about/Memoirs_of_a_Mangy_Lover.html?id=LYZZAAAAMAAJ 
 _Memoirs of a Mangy Lover_, or rather a mangy bitch of a lover, there once was : https://www.google.com/search?q=mangy&client=safari&rls=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwidscyvjP_kAhUaGDQIHW-cCL4Q_AUIESgB&biw=1440&bih=837
 
