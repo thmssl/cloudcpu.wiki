@@ -1,3 +1,5 @@
+Rolls Royce grill is designed based on the parthenon. Bmw X6 rims with 6 clovers, etc...
+
 Parthenon: https://www.architecturerevived.com/how-greek-temples-correct-visual-distortion/#tilt
 
 Funny things: https://books.google.com/books/about/Memoirs_of_a_Mangy_Lover.html?id=LYZZAAAAMAAJ 
