@@ -1,3 +1,5 @@
+If look at the pillars there are separate. I think wood could have been used as bushings during building, then later burned them to get rid of them. "Greek fire," they were handy with the use of fire.
+
 Note: Deriving from the angle of the Parthenon, we can know how tall were the observers.
 
 Note: The bible makes sense from the perspective of state craft.
