@@ -1,4 +1,4 @@
-If look at the pillars there are separate. I think wood could have been used as bushings during building, then later burned them to get rid of them. "Greek fire," they were handy with the use of fire.
+If you look at the pillars they are separated by sections. I think wood could have been used as bushings at some point during building, then later burned to get rid of them. "Greek fire," they were handy with the use of fire.
 
 Note: Deriving from the angle of the Parthenon, we can know how tall were the observers.
 
