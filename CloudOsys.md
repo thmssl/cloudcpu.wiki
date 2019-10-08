@@ -1,3 +1,5 @@
+Statecraft: https://en.wikipedia.org/wiki/State_(polity)
+
 Tax-exempt: https://www.businessinsider.com/the-us-just-officially-recognized-the-satanic-temple-as-a-religion-2019-5
 
 64% of South Korea is forest, and Japan is 67%. North Korea is 41%. 53% would be forest for the two Koreas combined.
