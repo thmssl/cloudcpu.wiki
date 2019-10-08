@@ -1,3 +1,5 @@
+Tax-exempt: https://www.businessinsider.com/the-us-just-officially-recognized-the-satanic-temple-as-a-religion-2019-5
+
 64% of South Korea is forest, and Japan is 67%. North Korea is 41%. 53% would be forest for the two Koreas combined.
 
 If you look at the pillars they are separated by sections. I think wood could have been used as bushings at some point during building, then later burned to get rid of them. "Greek fire," they were handy with the use of fire.
