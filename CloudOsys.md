@@ -1,3 +1,5 @@
+재다 우리 거야라고 
+
 Note: The Legend of Zelda Link's Awakening
 
 나의 다 이 아이 신랑: https://www.instagram.com/p/B1srBtvBHEE/
