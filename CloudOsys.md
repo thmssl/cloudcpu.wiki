@@ -1,3 +1,5 @@
+In Korean tradition the wife's family provide household items like blankets and furniture.
+
 Statecraft: https://en.wikipedia.org/wiki/State_(polity)
 
 Tax-exempt: https://www.businessinsider.com/the-us-just-officially-recognized-the-satanic-temple-as-a-religion-2019-5
