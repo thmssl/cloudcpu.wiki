@@ -1,8 +1,14 @@
+Indonesian Election: https://www.abc.net.au/news/2019-04-12/indonesia-election-preman-gangs-back-their-candidates/10985156
+
+This is hittin you up in Indian: 다리마리간
+
+This is hittin you up: https://www.youtube.com/watch?v=uHCVmhB3b5M
+
 Indonesia PPP $3.76 Trillion (USD) GDP $1.1 Trillion (USD): https://en.wikipedia.org/wiki/Indonesia
 
 This is Wes Watson. In a warring situation he should teach, example how to survive in a prison, especially what to eat and keep healthy: https://www.youtube.com/channel/UCWUxLYGeeIKxxioUqL54Q8g
 
-다리마리간 (btw this is Indian)
+다리마리간
 
 재다 우리 거야라고 
 
