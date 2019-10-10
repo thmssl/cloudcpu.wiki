@@ -1,3 +1,5 @@
+Indonesia PPP $3.76 Trillion (USD) GDP $1.1 Trillion (USD): https://en.wikipedia.org/wiki/Indonesia
+
 This is Wes Watson. In a warring situation he should teach, example how to survive in a prison, especially what to eat and keep healthy: https://www.youtube.com/channel/UCWUxLYGeeIKxxioUqL54Q8g
 
 다리마리간
