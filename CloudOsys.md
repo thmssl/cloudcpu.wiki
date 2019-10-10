@@ -1,6 +1,6 @@
 Indonesian Election: https://www.abc.net.au/news/2019-04-12/indonesia-election-preman-gangs-back-their-candidates/10985156
 
-This is hittin you up in Indian: 다리마리간
+This is hittin you up in Indian: 다리마리간, 밴최다
 
 This is hittin you up: https://www.youtube.com/watch?v=uHCVmhB3b5M
 
