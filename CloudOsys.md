@@ -1,3 +1,7 @@
+Mucus travel upward from our lungs, trapping viruses and bacteria. We are all slugs on the low. Take away the teeth, bones, muscles, what do we eat?
+
+The human body is shaped like a donut. There's air and space between organs.
+
 Just a thought, should there be a balance? The rate of food intake and defecation... hrm... Constipation causes blurry vision. Carrots improve vision...
 
 Mucus is liquid.
