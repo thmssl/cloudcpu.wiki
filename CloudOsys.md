@@ -1,3 +1,5 @@
+Alcohol causes dehydration and the vapor isn't good. So no smoking and drinking. Either one or the other, but not both. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2081157/
+
 가래: https://www.medicalnewstoday.com/articles/324483.php
 
 Indonesian Election: https://www.abc.net.au/news/2019-04-12/indonesia-election-preman-gangs-back-their-candidates/10985156
