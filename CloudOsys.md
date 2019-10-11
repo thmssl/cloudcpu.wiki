@@ -1,3 +1,5 @@
+Mucus is liquid.
+
 Alcohol causes dehydration and the vapor isn't good. So no smoking and drinking. Either one or the other, but not both. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2081157/
 
 가래: https://www.medicalnewstoday.com/articles/324483.php
