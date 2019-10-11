@@ -1,3 +1,5 @@
+가래: https://www.medicalnewstoday.com/articles/324483.php
+
 Indonesian Election: https://www.abc.net.au/news/2019-04-12/indonesia-election-preman-gangs-back-their-candidates/10985156
 
 This is hittin you up in Indian: 다리마리간, 밴최다
