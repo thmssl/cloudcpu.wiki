@@ -1,3 +1,5 @@
+Just a thought, should there be a balance? The rate of food intake and defecation... hrm... Constipation causes blurry vision. Carrots improve vision...
+
 Mucus is liquid.
 
 Alcohol causes dehydration and the vapor isn't good. So no smoking and drinking. Either one or the other, but not both. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2081157/
