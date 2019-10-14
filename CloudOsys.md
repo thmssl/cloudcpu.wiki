@@ -1,6 +1,6 @@
-Many rabbit droppings.
+Many rabbit droppings. (100 pellets per day)
 
-Mucus travel upward from our lungs, trapping viruses and bacteria. We are all slugs on the low. Take away the teeth, bones, muscles, what do we eat?
+Mucus travel upward from our lungs, trapping viruses, bacteria, dust, and pollution. We are all slugs on the low. Take away the teeth, bones, muscles, what do we eat?
 
 The human body is shaped like a donut. There's air and space between organs.
 
