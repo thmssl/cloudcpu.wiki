@@ -1,3 +1,5 @@
+I want to wrap aerogel on cars... then invent some kind of polymer wax or something. https://www.youtube.com/watch?v=AeJ9q45PfD0
+
 Many rabbit droppings. (100 pellets per day)
 
 Mucus travel upward from our lungs, trapping viruses, bacteria, dust, and pollution. We are all slugs on the low. Take away the teeth, bones, muscles, what do we eat?
