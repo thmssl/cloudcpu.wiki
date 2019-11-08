@@ -10,7 +10,7 @@ Dangun turned a bear into woman. Lesson: If you behave like a human, you are hum
 
 My father used to tell me that my Great Grandfather worried about whether or not his beard is under the blanket when he sleeps. Psychologically it becomes a bigger problem thinking about such things.
 
-Note: My Korean name comes down traditional in a certain order.
+Note: My Korean name comes down traditionally in a certain order.
 
 Theory of Relativity, that inertial frames are all equally valid.... Then why is the future any more important than the past? It's really not.
 
