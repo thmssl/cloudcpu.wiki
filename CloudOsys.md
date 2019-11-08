@@ -1,3 +1,9 @@
+My father used to tell me that my Great Grandfather worried about whether or not his beard is under the blanket when he sleeps. Psychologically it becomes a bigger problem thinking about such things.
+
+Note: My Korean name comes down traditional in a certain order.
+
+Theory of Relativity, that inertial frames are all equally valid.... Then why is the future any more important than the past? It's really not.
+
 I want to wrap aerogel on cars... then invent some kind of polymer wax or something. https://www.youtube.com/watch?v=AeJ9q45PfD0
 
 Many rabbit droppings. (100 pellets per day)
