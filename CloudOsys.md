@@ -1,3 +1,7 @@
+지나간 일이야
+
+Dangun turned a bear into woman. Lesson: If you behave like a human, you are human. If you behave like an animal, you're an animal. Note: bears hibernate during winter, and a great heat source. And during spring you can befriend some cubs. https://en.wikipedia.org/wiki/Dangun
+
 My father used to tell me that my Great Grandfather worried about whether or not his beard is under the blanket when he sleeps. Psychologically it becomes a bigger problem thinking about such things.
 
 Note: My Korean name comes down traditional in a certain order.
