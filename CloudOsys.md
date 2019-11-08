@@ -1,3 +1,7 @@
+Seol Chong's pen name is Chong-ji
+
+Note: The sword named "Virtuous Contract" from Nier Automata
+
 Note: Past life, lost their way to Heaven. https://www.instagram.com/p/BVq06KilhJ0/
 
 지나간 일이야
