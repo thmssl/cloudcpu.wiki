@@ -1,3 +1,7 @@
+Music: https://www.youtube.com/watch?v=nDfukSPzuGE
+
+blood brothers: https://en.wikipedia.org/wiki/Blood_brother
+
 Seol Chong's pen name is Chong-ji
 
 Note: The sword named "Virtuous Contract" from Nier Automata
