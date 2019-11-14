@@ -1,4 +1,4 @@
-Yep. Radial nerve injury may be due to physical trauma, infection, or even exposure to toxins. It often causes numbness and tingling or burning pain. It can also be painless. The condition may cause weakness or difficulty moving your wrist, hand, or fingers. - https://www.healthline.com/health/radial-nerve-dysfunction
+Yep. "Radial nerve injury may be due to physical trauma, infection, or even exposure to toxins. It often causes numbness and tingling or burning pain. It can also be painless. The condition may cause weakness or difficulty moving your wrist, hand, or fingers." - https://www.healthline.com/health/radial-nerve-dysfunction
 
 Music: https://www.youtube.com/watch?v=nDfukSPzuGE
 
