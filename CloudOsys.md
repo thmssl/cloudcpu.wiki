@@ -1,3 +1,5 @@
+I have a strategy for integrating the two Koreas into one, and that which will be beneficial to all countries, but I believe there are much, much smarter people than myself who are working on this from both sides... https://en.wikipedia.org/wiki/Panmunjom_Declaration Note: Korean history didn't start form 625, and the dramas depicting kingdoms that you see on TV may seem like fairy tales, but those stories are still true. I'm living proof. In regard the the Korean war conflict, if I can swallow my own pride, so can all Koreans. It's not like my family members were exceptions from casualties. Maybe one day I'll share my story.
+
 Yep. "Radial nerve injury may be due to physical trauma, infection, or even exposure to toxins. It often causes numbness and tingling or burning pain. It can also be painless. The condition may cause weakness or difficulty moving your wrist, hand, or fingers." - https://www.healthline.com/health/radial-nerve-dysfunction
 
 Music: https://www.youtube.com/watch?v=nDfukSPzuGE
