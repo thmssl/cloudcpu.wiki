@@ -1,3 +1,11 @@
+In my country I'm considered a God, not "Jesus God," and this becomes Shinto, and the Japanese Emperor is similarly regarded as such. ...That poem about roots of two lovers, or rather the meaning being roots of a God, and I can believe I'm a descendent of Aphrodite, but I still can't believe I come from a pine cone... I can't believe I'm still alive, through all the perils and hardships... 
+
+Pine cone: https://en.wikipedia.org/wiki/Pinus_lambertiana
+
+Folklore: "In the Achomawi creation myth, Annikadel, the creator, makes one of the 'First People' by intentionally dropping a sugar pine seed in a place where it can grow. One of the descendants in this ancestry is Sugarpine-Cone man, who has a handsome son named Ahsoballache.[10]
+
+After Ahsoballache marries the daughter of To'kis the Chipmunk-woman, his grandfather insists that the new couple have a child. To this end, the grandfather breaks open a scale from a sugar pine cone, and secretly instructs Ahsoballache to immerse the scale's contents in spring water, then hide them inside a covered basket. Ahsoballache performs the tasks that night; at the next dawn, he and his wife discover the infant Edechewe near their bed."
+
 My father suggests I go meet Kim Jong-un personally about this, and I don't think he's joking.
 
 I have a strategy for integrating the two Koreas into one, and that which will be beneficial to all countries, but I believe there are much, much smarter people than myself who are working on this from both sides... https://en.wikipedia.org/wiki/Panmunjom_Declaration Note: Korean history didn't start form 625, and the dramas depicting kingdoms that you see on TV may seem like fairy tales, but those stories are still true. I'm living proof. In regard the the Korean war conflict, if I can swallow my own pride, so can all Koreans. It's not like my family members were exceptions from casualties. Maybe one day I'll share my story.
