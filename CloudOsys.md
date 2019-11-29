@@ -1,4 +1,4 @@
-My vision of the future is that since North and South Korea are both the most rich uranium/plutonium countries in the world, it will be useful for building nuclear power plants for clean energy use. Petro is still very important regardless.
+My vision of the future is that since the two Koreas are both the most rich uranium/plutonium countries in the world, it will be useful for building nuclear power plants for clean energy use. Petro is still very important regardless.
 
 There's something similar in India, bowls of food like rice or something are left outside of the house, the next morning the food is gone. A student living with the family witnessed this and asked, why is the bowl left outside? The reply was that the bowl was left outside for the Gods. Snuck out at night and saw a line of ants carrying the rice from the bowl. This keeps insects outside the home.
 
