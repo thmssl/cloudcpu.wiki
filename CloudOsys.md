@@ -1,4 +1,4 @@
-LE101, on the Fairladyz, it's Indian design.
+LE101, on the Fairladyz, it's Indian design. This car makes me happy.
 
 Therefore, I'm God of my people, a deity so to speak, of Silla Kingdom and Hojo Clan through their entrance into Heaven, and I live through their bloodline, and the Persian Kingdom, and שָׁאוּל. I inherited Michelangelo di Lodovico Buonarroti Simoni's talent, and my Grandmother used to say she loves it the most when I draw, and she used to tell me that she loves me in English, because that kind of language doesn't exist in Korean, originally, and it goes against Korean custom.
 
