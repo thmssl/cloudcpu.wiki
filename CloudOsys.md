@@ -1,3 +1,5 @@
+Technically, I'm not S. Korean so I guess I can visit North Korea as a citizen of United States, because North Korean law blocks any S. Korean and journalists. However, I believe I have a South Korean citizenship via Dooly, the green dinosaur, but I have to first step on the land and sign stuff, but doing that requires me to join the army because of the mandatory army drafting process of the South. However, after 38 years old I'm not required to join the South Korean army. A couple of days ago, North fired 2 missiles into the ocean. I believe it's friendly fire. Something like... the 21 gun salute.
+
 덕보을게 해~. 먹고가 해~.
 
 My vision of the future is that since the two Koreas are both the most uranium/plutonium rich countries in the world, it will be useful for building nuclear power plants for clean energy use. Petro is still very important regardless.
