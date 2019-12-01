@@ -1,3 +1,5 @@
+Note: Mitsubishi assembles planes. Lockheed Martin aircraft can be modified and resold. Hey modified and called a plane called Zero, during that time was the best plane in the world.
+
 Note: Japan can assemble a nuclear weapon within a day.
 
 Note: Albert Einstein's brain is still preserved.
