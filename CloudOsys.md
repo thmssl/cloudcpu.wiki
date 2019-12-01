@@ -1,3 +1,5 @@
+Note: Japan can assemble a nuclear weapon within a day.
+
 Note: Albert Einstein's brain is still preserved.
 
 Note: Albert Einstein was in Japan.
