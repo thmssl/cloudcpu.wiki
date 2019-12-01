@@ -1,3 +1,7 @@
+My father met John McCain in Japan when they were 15 years old something, when John McCain went there for training or something. They met around mouth Fuji, because my dad rode his bicycle up that mountain and around there they met. That photo on my instagram is John McCain, riding on horses. My grandmother used to tell me stories that they he loves certain dishes, meeyuk gook, and that he was tall and when he slept he feet extends out and into and out of the table. However, my father argues, his favorite dish is ugugee gook (cabbage kind). That yellow tie I'm wearing is one of very few items my Father brought from Korea. He told me it's his favorite tie.
+
+After 911 happened and US went there, my father told me, we spread American comic books all over there through a plane. This is during which time when China bought 7 Boeing 747 from the US. The Chinese are good at gesture. Think about it, they could have bought it from France, and other places, but why United States?
+
 Through a transmitter if you match the frequency it becomes electricity, and you can charge a car battery from far away without wires. Brain waves are electricity.
 
 Japan invented invisibility cloaking mechanism, and also Sony invented a device that reads minds priced at $9.99 per head set, to control video games (it's two way), but we built privacy around that.
