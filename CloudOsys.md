@@ -1,3 +1,9 @@
+Note: Albert Einstein's brain is still preserved.
+
+Note: Albert Einstein was in Japan.
+
+Note: Albert Einstein didn't believe Jews were the chosen people.
+
 38th parallel: https://en.wikipedia.org/wiki/38th_parallel_north
 
 LE101, on the Fairladyz, it's Indian design. This car makes me happy.
