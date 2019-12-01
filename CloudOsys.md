@@ -1,4 +1,4 @@
-Japan invented invisibility cloaking mechanism, and also Sony invented a device that reads minds priced at $9.99 per head set, to control video games, but we built privacy around that.
+Japan invented invisibility cloaking mechanism, and also Sony invented a device that reads minds priced at $9.99 per head set, to control video games (it's two way), but we built privacy around that.
 
 These: https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II
 
