@@ -2,7 +2,7 @@ Bullet point: Makaveli was born. I'm related to muthafukin Tupac Shakur.
 
 Bullet point: I was in diapers, my father installed sound system for drug dealers on Crenshaw. Stashed away 10K in my diaper bag. 
 
-1 Dreamstone: https://github.com/thmssl/cloudcpu/wiki/CloudOsys/_edit Note: my grandmother used to tell me I was born looking like a frog, and that I was in the incubator for a long time. My father used to tell me I was delivered by a big FAT FAT black lady. No joke. Check 50 cent video.
+1 Dreamstone: https://chrono.fandom.com/wiki/Timeline_of_Chrono_Trigger Note: my grandmother used to tell me I was born looking like a frog, and that I was in the incubator for a long time. My father used to tell me I was delivered by a big FAT FAT black lady. No joke. Check 50 cent video.
 
 Before John McCain died, I asked my father if he still had contact with him, and my father replied that "he would send him a plane."
 
