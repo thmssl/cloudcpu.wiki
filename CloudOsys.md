@@ -1,3 +1,5 @@
+This Korean Hip Hop, 차이가: https://www.youtube.com/watch?v=YqQVOIwMY2I
+
 Bullet point: Makaveli was born. I'm related to muthafukin Tupac Shakur.
 
 Bullet point: I was in diapers, my father installed sound system for drug dealers on Crenshaw. Stashed away 10K in my diaper bag. 
