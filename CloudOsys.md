@@ -1,3 +1,5 @@
+"Nature and purpose": https://en.wikipedia.org/wiki/Mathematical_proof
+
 Cubes, negative numbers: https://medium.com/cantors-paradise/famous-diophantine-equations-84073467d366
 
 This Korean Hip Hop, 차이가: https://www.youtube.com/watch?v=YqQVOIwMY2I
