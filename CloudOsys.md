@@ -1,3 +1,5 @@
+Cubes, negative numbers: https://medium.com/cantors-paradise/famous-diophantine-equations-84073467d366
+
 This Korean Hip Hop, 차이가: https://www.youtube.com/watch?v=YqQVOIwMY2I
 
 Bullet point: Makaveli was born. I'm related to muthafukin Tupac Shakur.
