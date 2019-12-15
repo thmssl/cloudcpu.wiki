@@ -1,3 +1,7 @@
+Therefore I think the Pythagorean theorem tells the relationship between the hypothenuse and the two sides, but relationships alone tells us nothing about the actual values in relation to one another. So the Pythagorean theorem tells us nothing about what the thing actually is, and its relationship to nature.
+
+This is why if it is countable then it is surjective (in the case for the Pythagorean theorem). If it's not countable, then it's not bijective and not surjective. And it follows that the Pythagorean theorem must not be bijective, since surjection implies a smaller infinite set.
+
 Ribet - https://www.youtube.com/watch?v=UTCScjoPymA
 
 I thought about an algorithm for picking numbers and how the choices could relate to Cantor's diagonal argument. Let's say there exists positive integer solutions n>2 for Fermat's Last Theorem and this is a set containing infinite number of solutions. If there exists any positive solutions for n>2, then I think we can show at least two things. 1. We can show that the product is not the same as the sum of its parts, that the product of something is not the same as its summation, and that the theorem must count the same things. 2. By induction we show that for every non-integer choice n>2, there is no corresponding integer solution for n>2 that is bijective and this implies the isomorphism part. Then, like Cantor's diagonal argument, by this logic it would make the set containing a possible integer solution uncountable. If one set is uncountable, then it would take exactly 0 choices.
