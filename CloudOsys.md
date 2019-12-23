@@ -1,4 +1,4 @@
-So to narrow down the Macbook display issue, the problem arises instantly only when i do the following>
+So to narrow down the Macbook display issue, the problem arises instantly only when i do the following:
 1. Scroll a page.
 2. Switch between full screen apps.
 
