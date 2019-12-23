@@ -1,3 +1,5 @@
+Somewhere on the OS code if battery is < 100%, when the GPU might drains the power, the OS code loops around to connect the battery toggling the on and off UI. There's good chance Apple didn't even write this code, could be open source. You know how Linux command line starts the X windows GUI. It's better if it's a software issue, b/c since companies would rather not have a factory recall, and I'm sure it won't be a hardware issue because hardware companies have their own tools to test all of their circuits CAD design.
+
 So to narrow down the Macbook display issue, the problem arises instantly only when i do the following:
 1. Scroll a page.
 2. Switch between full screen apps.
