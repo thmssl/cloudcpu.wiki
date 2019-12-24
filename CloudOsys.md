@@ -1,3 +1,5 @@
+Note: Also the auto-brightness may be causing it, camera.
+
 Note: The iPhone blinks first, then the OS so I think this must be due to the OS scanning/searching devices.
 
 Note: if I'm charing through a hub, and have two devices connected it toggles 4 times, 2n+1.
