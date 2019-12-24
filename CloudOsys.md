@@ -1,3 +1,5 @@
+Note: If I have 7-20 Apple homepages open with Safari, the checkbox doesn't matter.
+
 Note: Also the auto-brightness may be causing it, camera.
 
 Note: The iPhone blinks first, then the OS so I think this must be due to the OS scanning/searching devices.
