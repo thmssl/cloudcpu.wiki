@@ -1,3 +1,7 @@
+Download: https://www.nest-simulator.org/download/
+
+Nest: https://thenextweb.com/artificial-intelligence/2018/03/22/theres-an-algorithm-to-simulate-our-brains-too-bad-no-computer-can-run-it/
+
 Note: If I have 7-20 Apple homepages open with Safari, the checkbox doesn't matter.
 
 Note: Also the auto-brightness may be causing it, camera.
