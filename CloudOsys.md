@@ -1,3 +1,5 @@
+History of "computers" : https://www.quora.com/How-long-have-computers-been-around
+
 Wireless two-way was done hundreds of years ago...
 
 Headset: https://www.youtube.com/watch?v=bposG6XHXvU
