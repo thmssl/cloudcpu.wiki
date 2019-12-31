@@ -1,3 +1,7 @@
+Wireless two-way was done hundreds of years ago...
+
+Headset: https://www.youtube.com/watch?v=bposG6XHXvU
+
 Download: https://www.nest-simulator.org/download/
 
 Nest: https://thenextweb.com/artificial-intelligence/2018/03/22/theres-an-algorithm-to-simulate-our-brains-too-bad-no-computer-can-run-it/
