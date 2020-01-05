@@ -1,3 +1,5 @@
+The Earth is mostly water, and so is the human body. Full moon effects gravity, and causes waves in ocean and effect the human body. People become moody during full moon. That's where Werewolves come from... I learned this in high school during a lecture on beowulf. This was Catholic education.
+
 배 요 워 - 배워요 - 용
 
 Beowulf: https://answersingenesis.org/dinosaurs/were-dragons-real/
