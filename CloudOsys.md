@@ -1,3 +1,9 @@
+배 요 워 - 배워요 - 용
+
+Beowulf: https://answersingenesis.org/dinosaurs/were-dragons-real/
+
+가,야! : http://nationalatlas.ngii.go.kr/pages/page_1417.php
+
 잘 시집 종이 종외 차이
 
 Music: https://www.youtube.com/watch?v=VqZP2y2fm-8
