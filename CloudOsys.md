@@ -1,3 +1,5 @@
+A long time ago, Ireland was the most educated place on Earth. When visited the Getty Museum for a college trip, there was a section devoted to showing these old Bibles with intricate gold inlays that decorated the pages.  This reminds me of the Voynich manuscript, and the Korean character used ㅈ. 
+
 The Earth is mostly water, and so is the human body. The full moon effects gravity, and cause waves in the ocean and effect the human body. People become moody during the full moon. That's where Werewolves come from... I learned this in high school during a lecture on Beowulf. This was Catholic education.
 
 배 요 워 - 배워요 - 용
