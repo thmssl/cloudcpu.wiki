@@ -1,3 +1,29 @@
+Sapphire
+Al2O3 Aluminum oxide, Corundum
+Specific Heat Capacity: 0.850 J/g-°C
+
+Ruby
+Al2O3, Alumina, Corundum
+Specific Heat Capacity: 0.750 J/g-°C
+
+Amethyst
+Silicon Dioxide
+Specific heat Capacity‎: ‎1.0 J/g-K
+
+Boron
+Specific heat Capacity: 1.02 J/g K
+
+Diamond
+Specific heat Capacity: 0.5091 J/g K
+
+Cubic Zirconium
+ZrO2, Zirconium
+Specific heat Capacity: 0.27 J/g K (however it's much more dense than diamond)
+
+Blue Diamond
+Specific Heat Capacity: 0.765 J/g K
+Note: Specific heat of Boron plus specific heat of Diamond divided by 2
+
 A long time ago, Ireland was the most educated place on Earth. When visited the Getty Museum for a college trip, there was a section devoted to showing these old Bibles with intricate gold inlays that decorated the pages.  This reminds me of the Voynich manuscript, and the Korean character used ㅈ. 
 
 The Earth is mostly water, and so is the human body. The full moon effects gravity, and cause waves in the ocean and effect the human body. People become moody during the full moon. That's where Werewolves come from... I learned this in high school during a lecture on Beowulf. This was Catholic education.
