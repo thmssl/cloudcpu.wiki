@@ -1,3 +1,5 @@
+Specific heat of heterogeneous mixtures: https://thermtest.com/thermal-resources/rule-of-mixtures
+
 Sapphire
 Al2O3 Aluminum oxide, Corundum
 Specific Heat Capacity: 0.850 J/g-°C
