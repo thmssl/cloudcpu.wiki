@@ -18,7 +18,13 @@ Specific heat Capacity: 0.5091 J/g K
 
 Cubic Zirconium
 ZrO2, Zirconium
-Specific heat Capacity: 0.27 J/g K (however it's much more dense than diamond)
+Specific heat Capacity: 0.400 J/g K (however it's much more dense than diamond)
+
+Zirconium
+Specific heat Capacity: 0.27 J/g K 
+
+Oxygen
+Specific heat Capacity: 0.92 J/g K
 
 Blue Diamond
 Specific Heat Capacity: 0.765 J/g K
