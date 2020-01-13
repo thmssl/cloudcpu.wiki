@@ -1,3 +1,7 @@
+Blue diamonds with repeating unit Boron.
+
+Thermal conductivity of plastic deformations in red diamonds could relate to this: https://www.researchgate.net/post/Does_thermal_conductivity_depend_on_the_orientation_of_plane_of_the_substrates
+
 Specific heat of heterogeneous mixtures: https://thermtest.com/thermal-resources/rule-of-mixtures
 
 Sapphire
