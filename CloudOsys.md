@@ -1,3 +1,7 @@
+The result is that in death we all stop breathing anyway, having healthy lungs or not. Imagine having healthy lungs and being unable to breathe. As time goes by... The average lifespan of a "healthy person" was 45 just 100 years ago. There were a lot of disease. Modern medicine is one reason why we live so long today.
+
+City dweller's lungs: https://www.medicalmuseum.mil/index.cfm?p=exhibits.past.visiblyhuman.page_03
+
 Blue diamonds with repeating unit Boron.
 
 Thermal conductivity of plastic deformations in red diamonds could relate to this: https://www.researchgate.net/post/Does_thermal_conductivity_depend_on_the_orientation_of_plane_of_the_substrates
