@@ -1,3 +1,5 @@
+Favipiravir: https://www.wired.com/story/japan-is-racing-to-test-a-drug-to-treat-covid-19/
+
 The result is that in death we all stop breathing anyway, having healthy lungs or not. Imagine having healthy lungs and being unable to breathe. As time goes by... The average lifespan of a "healthy person" was 45 just 100 years ago. There were a lot of disease. Modern medicine is one reason why we live so long today.
 
 City dweller's lungs: https://www.medicalmuseum.mil/index.cfm?p=exhibits.past.visiblyhuman.page_03
