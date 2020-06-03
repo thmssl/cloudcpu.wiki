@@ -1,4 +1,4 @@
-A Tale of two Cities
+A Tale of Two Cities
 
 Distributive Justice: Robert Nozick (ultra-minimal state) https://en.wikipedia.org/wiki/Robert_Nozick
 https://www.libertarianism.org/blog/arguments-libertarianism-nozick-vs-anarchists
