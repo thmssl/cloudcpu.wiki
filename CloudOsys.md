@@ -1,3 +1,8 @@
+A Tale of two Cities
+
+Distributive Justice: Robert Nozick (ultra-minimal state) https://en.wikipedia.org/wiki/Robert_Nozick
+https://www.libertarianism.org/blog/arguments-libertarianism-nozick-vs-anarchists
+
 Music: https://www.youtube.com/watch?v=4VIaX9Ea6cU
 
 Favipiravir: https://www.wired.com/story/japan-is-racing-to-test-a-drug-to-treat-covid-19/
