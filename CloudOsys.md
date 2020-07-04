@@ -1,3 +1,5 @@
+나는 모던게 좀 서툴러야 좋아... maladroit...
+
 Causes for threats in using the personal and public/political identities of people between state shifts through surviving records of family genealogy. This explains why the majority of people do not know much about their family origin. Pages 100-101
 
 -https://books.google.com/books?id=2HzUDwAAQBAJ&pg=PA100&lpg=PA100&dq=jokbo+vs+hojok&source=bl&ots=1qJxojkAh5&sig=ACfU3U0TSnfARjA_zX1zgGE-JpgGNK_mIw&hl=en&sa=X&ved=2ahUKEwiozaWmxrLqAhVuGjQIHYU6Dk8Q6AEwAHoECAoQAQ#v=onepage&q=jokbo%20vs%20hojok&f=false
