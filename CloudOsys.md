@@ -1,3 +1,7 @@
+나 설사 해서 저ㅓㅓㅓ 길거리에: https://www.instagram.com/p/CCVT70EB0EC/
+
+Kamakura Shogunate is a hereditary title that came straight down to me 야외 write about me like I'm dead 저리 가야. - https://althistory.fandom.com/wiki/True_Japan_(Mongol_World)
+
 나 돈없을게야 길거리에
 
 Music: https://www.youtube.com/watch?v=xWi8nDUjHGA Dil Chori 길거리에 - 이리저리살다오 개 야 외 길거리에 길거리에
