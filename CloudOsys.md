@@ -1,4 +1,4 @@
-장보고가 해~ https://www.youtube.com/watch?v=k1pRDIY2Nys:
+장보고가 해~ https://www.youtube.com/watch?v=k1pRDIY2Nys
 
 진지 잡숫씀: https://www.instagram.com/p/Be9PdY0l7bp/
 
