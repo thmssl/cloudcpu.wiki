@@ -4,7 +4,7 @@ Music: https://www.youtube.com/watch?v=xWi8nDUjHGA Dil Chori 길거리에 - 이�
 
 Music: https://www.youtube.com/watch?v=ufJ4xXKLq5Q Tera Mera Pyar 
 
-난 모든게 좀 서툴른게 좋아... maladroit...
+난 모등게 좀 서툴른게 좋아... maladroit...
 
 Causes for threats in using the personal and public/political identities of people between state shifts through surviving records of family genealogy. This explains why the majority of people do not know much about their family origin. Pages 100-101
 
