@@ -2,6 +2,8 @@ out-sourcing war...
 
 게내들이 재값격이나 알고 사껫서?
 
+Translation into modern Korean: "These village F.O.B/Country people ignorant of city life were conned in the big city, that's why I'm saying they were hustled on the streets before going off to die by Kamikaze."
+
 오래전에 그촌놈의 자식들 아주큰 도시에서 사기 당했다오 길거리에, 그러닉까 내말은 털린다음에 가죽어다내 사기군 소굴로통에... [ translation of the first part: "Long ago, the children of his village were bought in a very big city. On the street." translation of the second part: "I mean, after I robbed, I took my skin off and bought it." translation of both parts combined: "The children of his village were bought in a very big city a long time ago." ]
 
 장보고가 해~ https://www.youtube.com/watch?v=k1pRDIY2Nys
