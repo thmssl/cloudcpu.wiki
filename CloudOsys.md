@@ -1,3 +1,5 @@
+오래전에 그촌놈의 자식들 아주큰 도시에서 사기 당했다오 길거리에, 그러닉까 내말은 털린다음에 가죽어다내 사기군 소굴로통에...
+
 장보고가 해~ https://www.youtube.com/watch?v=k1pRDIY2Nys
 
 진지 잡숫씀: https://www.instagram.com/p/Be9PdY0l7bp/
