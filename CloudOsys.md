@@ -1,6 +1,6 @@
 내팔 이리올쌔
 
-다 쓰릴 끼리 길거리에 
+다 쓰릴 끼리 꺼리어
 
 When someone have an abrasion for example when you hit the floor, from fighting scrapes and burns: https://dict.naver.com/search.nhn?dicQuery=쓰릴&query=쓰릴&target=dic&ie=utf8&query_utf=&isOnlyViewEE=
 
