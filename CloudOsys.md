@@ -1,3 +1,5 @@
+Immanuel Kant's practical deliberation at: https://www.britannica.com/topic/practical-reason corresponds this post at: https://www.instagram.com/p/CB_uFnuhcSJ/
+
 내팔 이리올쌔
 
 다 쓰릴 끼리 꺼리에
