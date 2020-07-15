@@ -18,7 +18,7 @@
 
 달력에아들이씨다박에 진개꼴랑해도 나이너머닮게
 
-두비양씨도매력없게닮게 야외길거리에 길거리에
+두비양씨도매력없게닮게 다 쓰릴 끼리 꺼리에
 
 Immanuel Kant's practical deliberation at: https://www.britannica.com/topic/practical-reason corresponds to this post at: https://www.instagram.com/p/CB_uFnuhcSJ/
 
