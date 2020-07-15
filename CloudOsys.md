@@ -1,3 +1,25 @@
+술물거리가 또길가하니 빌릴래도와이 내애뿐 아니
+
+라그로가다 야로내 애개나깔두 만만이
+
+밀린여자애아사라 견디면 니둘아사라
+
+내주거리에두바다 곁길로빌릴라반다
+
+이리저리 살다오게 야외 길거리에 길거리에
+
+내몸에傷잇겠 독이야외 길거리에
+
+옷만이대리자 넌쓸를끼 쓸를끼반
+
+엄마이새상의귀아까운 
+
+마흔다시 애미달리오게 야외길거리에
+
+달력에아들이씨다박에 진개꼴랑해도 나이너머닮게
+
+두비양씨도매력없게닮게 야외길거리에 길거리에
+
 Immanuel Kant's practical deliberation at: https://www.britannica.com/topic/practical-reason corresponds to this post at: https://www.instagram.com/p/CB_uFnuhcSJ/
 
 내팔 이리올쌔
