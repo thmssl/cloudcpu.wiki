@@ -460,7 +460,7 @@ This drawing at: https://www.instagram.com/p/Bu_Hys6AdL-/ corresponds to the Rom
 
 Ch'uga-ryong (추가령/楸哥嶺): The lowest elevation at 1483 feet, last erupted during the Holocene, warm and a great heat source: https://en.wikipedia.org/wiki/List_of_volcanoes_in_Korea 
 
-38.33°N 127.33°E - https://tools.wmflabs.org/geohack/geohack.php?pagename=List_of_volcanoes_in_Korea&params=38.33_N_127.33_E_type:mountain
+38.33°N 127.33°E - https://geohack.toolforge.org/geohack.php?pagename=List_of_volcanoes_in_Korea&params=38.33_N_127.33_E_type:mountain
 
 Note: your eyes should twitch, use your eye muscles so it really filters out most of the light, and the last two figures are figure with batting wings and figure in a womb.
 
