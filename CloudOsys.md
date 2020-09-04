@@ -6,7 +6,7 @@ Deformation: https://aip.scitation.org/doi/abs/10.1063/1.1714462?journalCode=jap
 
 Exception: https://www.thoughtco.com/diamond-a-conductor-607583
 
-술물거리가 또길가하니 빌릴래도와이 내애뿐 아니
+술먹거래나 또길가하니 빌릴래도와이 내애뿐 아니
 
 (신)라그로가다 야로내 애개나깔두 만만이
 
