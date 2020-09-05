@@ -1,3 +1,5 @@
+Wonhyo, essence-function: https://en.wikipedia.org/wiki/Essence-Function
+
 40% of the world's dolmens are found in Korea: https://en.wikipedia.org/wiki/List_of_Dolmens
 
 This post at: https://www.instagram.com/p/CEb2Eenh0yC/ corresponds to the lyrics at: https://www.youtube.com/watch?v=GpwEYK-YTe0 (The music video is missing the 3rd verse unlike the version found at Apple Music. Note: Idu script)
