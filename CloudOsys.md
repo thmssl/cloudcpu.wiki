@@ -44,7 +44,7 @@
 
 > 샹래못가 매대라도 
 
-> 야리예야 효자되레
+> 야리예야 재 효자되레
 
 > tere bina dil mera lagda na - https://www.youtube.com/watch?v=rGA02-0R7rg
 
