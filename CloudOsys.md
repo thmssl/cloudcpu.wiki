@@ -99,7 +99,7 @@
 
 > 뼈알애되 눈깔애닮매
 
-> 여리예또 媽래 모봐?
+> 여리예또 媽라 모봐?
 
 
 > 잇은 자근 돈 새긴 부자 되레 
@@ -127,8 +127,6 @@
 > 애나대래 다른씨냐? 애피야새 
 
 > 몰라데 물이연 좋하새
-
-
 
 > tere bina dil mera lagda na - https://www.youtube.com/watch?v=rGA02-0R7rg
 
