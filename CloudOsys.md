@@ -14,7 +14,7 @@
 
 > 너나 어을룬 가래나 여리야 야리외?
 
-납치데 덤비데 때리 이애, 애이 날라 손이 야외? 골라가 보라 까라대 매대 발이손이야 외? https://www.youtube.com/watch?v=T7JQHM5Leao
+납치데 덤비데 때리 이애, 애이 날라 손이 야외? 골라가 보알라 까라대 매대 발이손이야 외? https://www.youtube.com/watch?v=T7JQHM5Leao
 
 > 잇은 자근 돈 새긴 부자 되라 
 
