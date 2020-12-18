@@ -1,3 +1,9 @@
+애이 다 라 벌 다
+
+애 다 벌 다
+
+그러니 돈 벌 https://en.wikipedia.org/wiki/Æthelberht_of_Kent
+
 Royal decree
 
 > 니여자배 니여자비
