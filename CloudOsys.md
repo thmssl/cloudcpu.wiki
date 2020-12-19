@@ -43,7 +43,7 @@ Royal decree
 
 > There’s diplomatic immunity on that ice: https://www.youtube.com/watch?v=lfKTgZgCPlE
 
-외가 그립 아니 하리 대래 길러 사매 좋대래 
+외가 그립 아니 하리 대래 길러 사매 좋대래 잔소리 외?
 
 내말빚 하니 대빚 아니 그래뒤길로 빌리라 반다
 
