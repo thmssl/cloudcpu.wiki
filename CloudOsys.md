@@ -1,3 +1,5 @@
+자 부터라媽아이씨 이집으로 잇으라예야 피난 https://en.wikipedia.org/wiki/Ptolemaic_Kingdom
+
 아 라 가 사 나 다 라
 
 Alexander made it illegal to marry one's own race. He divided his Empire knowing it will fall. I think he didn't want to give the empire to his enemies inside his own army. Divide and conquer. 
