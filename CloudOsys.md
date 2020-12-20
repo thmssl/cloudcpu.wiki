@@ -1,3 +1,9 @@
+Alexander made it illegal to marry one's own race. He divided his Empire knowing it will fall. I think he didn't want to give the empire to his enemies inside his own army. Divide and conquer. 
+
+Hanukkah: https://en.wikipedia.org/wiki/Hanukkah
+
+새로운씨 라 니하누가? 말라배트러저리야 야리외
+
 존나혼나 대눈깔
 난저 글 아이 씨
 술애마라 맡다 그리 전해야
