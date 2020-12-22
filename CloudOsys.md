@@ -30,6 +30,7 @@ Hanukkah: https://en.wikipedia.org/wiki/Hanukkah
 존나혼나 대눈깔
 난저 글 아이 씨
 술애마라 맡다 그리 전해야
+나 술애마라 맡다 하라 마라 그리 전해야
 
 가나다라마바사아차카타 파타하 카타카나 히라가나
 
