@@ -27,7 +27,7 @@ Alexander made it illegal to marry one's own race. He divided his Empire knowing
 
 Hanukkah: https://en.wikipedia.org/wiki/Hanukkah
 
-새로운씨다 라 니하누가? 말라배트러저리야 야리외
+새로운씨다 라 니하누? 말라배트러저리야 야리외
 
 존나혼나 대눈깔
 난저 글 아이 씨
