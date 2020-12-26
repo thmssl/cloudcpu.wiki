@@ -14,7 +14,7 @@
 
 > 닷새 두새 발해 빌려 솟재 눈이야?
 
-> 자게  배다  오야 저울로 봐을데 https://www.youtube.com/watch?v=dCmp56tSSmA
+> 자게  배다  오야 저울로 봤을데 https://www.youtube.com/watch?v=dCmp56tSSmA
 
 대리뒤 그피리 그사무뒤 외媽하 씨 아마 까 라되야 https://www.youtube.com/watch?v=cXUndHRKmXQ
 
