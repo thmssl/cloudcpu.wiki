@@ -1,4 +1,4 @@
-알의 알위 알의 뒤로만게다 알 라 하 니 아이 설 媽 배로두 고객야 https://www.youtube.com/watch?v=XiBcKIa6lxw
+알의 알위 알의 뒤로망가다 알 라 하 니 아이 설 媽 배로두 고객야 https://www.youtube.com/watch?v=XiBcKIa6lxw
 
 알의 알의 알이 우라지게도 많다 https://en.wikipedia.org/wiki/Arirang
 
