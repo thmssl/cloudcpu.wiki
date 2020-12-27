@@ -1,3 +1,7 @@
+알의 알위 알의 뒤로만게다 알 라 하 니 https://www.youtube.com/watch?v=XiBcKIa6lxw
+
+알의 알의 알이 우라지게도 많다 https://en.wikipedia.org/wiki/Arirang
+
 > 봐매 닮어 오회 재주 빨리 오회 까리 내주비되 
 
 > 오회 새애미알 사댁 오히 새애 비뿐애
