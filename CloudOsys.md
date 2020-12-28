@@ -1,3 +1,5 @@
+KBS 역사스페셜 – 천 년 전 이 땅에 또 다른 문자가 있었다 https://www.youtube.com/watch?v=rEcOR-Sc2Ac
+
 알의 알위 알의 뒤로망가다 알 라 하 이 니 아이 설 媽 배로두 고객야 저두 헛쓰 더쓴 애갈 봐라 오 아리 https://www.youtube.com/watch?v=XiBcKIa6lxw
 
 알의 알의 알이 우라지게도 많다 https://en.wikipedia.org/wiki/Arirang
