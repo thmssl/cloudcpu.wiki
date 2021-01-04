@@ -52,7 +52,7 @@ KBS 역사스페셜 – 천 년 전 이 땅에 또 다른 문자가 있었다 ht
 
 > 닷새 두새 발해 빌려 솟재 눈이야?
 
-> 자게  배다  오야 저울로 봤을 때 https://www.youtube.com/watch?v=dCmp56tSSmA
+> 자게  배다  戶야 저울로 봤을 때 https://www.youtube.com/watch?v=dCmp56tSSmA
 
 대리뒤 그피리 그사무뒤 외媽하 씨 아마 까 라되야 https://www.youtube.com/watch?v=cXUndHRKmXQ
 
