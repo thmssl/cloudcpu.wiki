@@ -1,3 +1,5 @@
+The total 3.35 million-square-meter individual land, 827.8 acres? is $4.6 trillion USD https://pulsenews.co.kr/view.php?year=2019&no=366621
+
 > 哈 雅 噸 나 이 재다 육씰 이야기야
 
 > 부채님 닮아 대야 밤낮 멍 그리 안자 잇게
